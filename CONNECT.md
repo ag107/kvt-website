@@ -77,7 +77,7 @@
 
 ```sh
 sh scripts/gh-pull.sh                 # забрать TASK.md из main
-sh scripts/gh-pull.sh <путь>          # забрать любой файл (старое — в _work/archive/*.bak)
+sh scripts/gh-pull.sh <путь>          # забрать любой файл (старое — в site_v2/sonnet/_work/archive/*.bak)
 sh scripts/gh-sync.sh --dry-run       # показать, что уйдёт в репозиторий
 sh scripts/gh-sync.sh                 # отправить REPORT.md, handoff.md, листы, CSS
 sh scripts/gh-upload.sh <файл>        # медиа для Tilda (raw-ссылка в выводе)

@@ -17,6 +17,7 @@
 # --- корень: карта связки и обмен заданиями
 CLAUDE.md
 CONNECT.md
+ARCHITECT.md
 TASK.md
 REPORT.md
 

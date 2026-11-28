@@ -1,0 +1,262 @@
+/* КВ-Техно v2 · свой CSS
+   Правила: site_v2/sonnet/00_ПРАВИЛА.md, раздел 6а (ред. 26.11): селектор — #rec оригинала блока,
+   имя uc-kv-… — только в комментарии к правилу; перебивать !important шаблона и скрывать цену можно.
+   Каждое правило: класс · номер блока · чего нет в настройках · дата.
+   Этот файл главный; в Tilda его копия целиком — «Настройки сайта» → «Пользовательские CSS-стили» → «Редактировать CSS»,
+   дописана в конец к CSS v1 (v1 не тронут).
+*/
+
+/* uc-kv-menu-chat · кнопка чата из кода чата, это НЕ класс Tilda; на телефоне её заменил пункт
+   «Стоимость» в ME503 · 26.11 */
+#kvchat-fab { display: none !important; }
+
+/* uc-kv-header-bar · 1272_3 · полоса 64 px: шаблон сам ставит 15 px сверху и снизу вокруг логотипа,
+   из-за этого полоса 80 px; убираем паддинги и держим высоту · 26.11 */
+#rec6228804601 .tmenu-mobile__container { height: 64px !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+
+/* uc-kv-header-bar · 1272_3 · логотип: в SVG viewBox 200×90 рисунок занимает 8…80.5 по высоте,
+   пустые поля сверху и снизу обрезаем, чтобы при высоте 40 px подпись оставалась читаемой · 26.11 */
+#rec6228804601 img { clip-path: inset(8.9% 0 10.5% 0); }
+
+/* uc-kv-menu-cards · 858 · разделы /menu: 3 в ряд, на телефоне 2; карточка #F4F5F7,
+   радиус 20/16, внутри 20/16, картинка 1:1, подпись Unbounded 400 15 #14213D; 24/24 · 26.11 */
+#rec6292656301 { padding-top: 24px !important; padding-bottom: 24px !important; }
+#rec6292656301 .t858__container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1160px; margin: 0 auto; padding: 0; }
+#rec6292656301 .t858__container::before,
+#rec6292656301 .t858__container::after { display: none !important; }
+#rec6292656301 .t858__col { width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important; float: none !important; }
+#rec6292656301 .t858__inner-col { background: #F4F5F7; border-radius: 20px; box-shadow: none !important; }
+#rec6292656301 .t858__wrap { padding: 20px; }
+#rec6292656301 .t858__bgimg { width: 100% !important; height: auto !important; aspect-ratio: 1 / 1; margin-bottom: 12px !important; background-size: cover; }
+#rec6292656301 .t-card__title { font-family: Unbounded; font-weight: 400; font-size: 15px; color: #14213D; }
+@media screen and (max-width: 640px) {
+  #rec6292656301 .t858__container { grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 0 20px; width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; padding-left: 20px !important; padding-right: 20px !important; margin: 0 !important; }
+  #rec6292656301 .t858__wrap { padding: 16px; }
+  #rec6292656301 .t858__inner-col { border-radius: 16px; }
+  #rec6292656301 .t858__bgimg { margin-bottom: 12px !important; }
+}
+
+/* uc-kv-menu-search · 838 · отступ сверху = высота полосы 64 + 16, чтобы поле не уходило под полосу · 26.11 */
+#rec6228805601 { padding-top: 80px !important; }
+
+/* uc-kv-menu-search · 838 · подсказка «Найти услугу»: Manrope 500 16 #666F81, в настройках только цвет текста · 26.11 */
+#rec6228805601 input::placeholder,
+#rec6228805601 .t-input::placeholder { font-family: Manrope; font-weight: 500; font-size: 16px; color: #666F81; opacity: 1; }
+
+/* uc-kv-menu-list · 846 · список — серая карточка: фон #F4F5F7, радиус 14, внутри 16 px,
+   на телефоне по краям экрана 20 px (как карточки каталога), на компьютере 1160 по сетке каталога;
+   строка 52 px, линия #E5E5E5 только между строками, шеврон справа · 26.11 */
+#rec6228805801 .t846__container,
+#rec6228807101 .t846__container {
+  width: auto !important;
+  max-width: 1160px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0 16px !important;
+  background: #F4F5F7;
+  border-radius: 14px;
+}
+@media screen and (max-width: 960px) {
+  #rec6228805801 .t846__container,
+  #rec6228807101 .t846__container { margin: 0 20px; }
+}
+#rec6228805801 .t846__col,
+#rec6228807101 .t846__col { display: flex; align-items: center; height: 52px; box-sizing: border-box; margin: 0; padding: 0; border-bottom: 1px solid #E5E5E5; }
+#rec6228805801 .t846__col:last-child,
+#rec6228807101 .t846__col:last-child { border-bottom: 0; }
+#rec6228805801 .t846__col > .t-card__col,
+#rec6228807101 .t846__col > .t-card__col { flex: 1 1 auto; width: auto; min-width: 0; }
+#rec6228805801 .t846__textwrapper,
+#rec6228807101 .t846__textwrapper { min-height: 0; padding-left: 0 !important; }
+#rec6228805801 .t846__col::after,
+#rec6228807101 .t846__col::after { content: ""; flex: 0 0 auto; width: 8px; height: 8px; margin: 0 0 0 12px; border-top: 1px solid #B9BFCC; border-right: 1px solid #B9BFCC; transform: rotate(45deg); }
+
+/* uc-kv-menu-list · 846 · ритм: между группами 16; вторая группа — последний блок страницы,
+   внизу отступ не меньше высоты ME503 (70 px) · 26.11 */
+#rec6228805801 { padding-top: 0 !important; padding-bottom: 16px !important; }
+#rec6228807101 { padding-top: 0 !important; padding-bottom: 24px !important; }
+@media screen and (max-width: 640px) {
+  #rec6228807101 { padding-bottom: 80px !important; }
+}
+
+/* uc-kv-header-bar · 1272_3 copy on SYS · header · height 64 and 40px visible logo:
+   template adds 15+15 around the logo, SVG has empty top/bottom fields · 26.11 */
+#rec6271695701 .tmenu-mobile__container { height: 64px !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+#rec6271695701 img { clip-path: inset(8.9% 0 10.5% 0); }
+
+/* uc-kv-footer-map · 977 · слева контакты 300 px, справа 4 равные колонки; в шаблоне table-раскладка
+   и соцсети справа от колонок, в настройках этого нет · 26.11 */
+#rec6271139601 .t977__wrapper { display: grid; grid-template-columns: 300px 1fr; grid-template-areas: "left map" "socials map"; column-gap: 56px; row-gap: 16px; align-items: start; max-width: 1160px; margin-left: auto; margin-right: auto; }
+#rec6271139601 .t977__wrapper::before,
+#rec6271139601 .t977__wrapper::after { display: none !important; }
+#rec6271139601 .t977__col_left { grid-area: left; float: none; width: auto; max-width: none; margin: 0; }
+#rec6271139601 .t977__col_center { grid-area: map; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 32px; width: auto; text-align: left; }
+#rec6271139601 .t977__col-inner { display: block; float: none; width: auto; max-width: none; margin: 0; }
+#rec6271139601 .t977__col_right { grid-area: socials; width: auto; margin: 0; }
+#rec6271139601 .t977__socials { width: auto; margin: 0; }
+#rec6271139601 .t977__logo { width: 180px; max-width: 100%; }
+#rec6271139601 .t977__text { margin-top: 28px; }
+
+/* uc-kv-footer-contacts · 977 · телефон 22 Unbounded, почта 15 белая, адрес/часы 14 #B9BFCC, кнопка янтарём;
+   в rich text поля всё это одним текстом · 26.11 */
+#rec6271139601 .t977__text a.uc-kv-footer-phone { display: block; margin: 0 0 8px; color: #fff; font-family: Unbounded; font-weight: 500; font-size: 22px; line-height: 1.2; }
+#rec6271139601 .t977__text a.uc-kv-footer-mail { display: block; margin: 0 0 18px; color: #fff; font-family: Manrope; font-weight: 500; font-size: 15px; }
+#rec6271139601 .t977__text p { margin: 0 0 8px; color: #B9BFCC; font-family: Manrope; font-weight: 400; font-size: 14px; line-height: 1.55; }
+/* ВАЖНО: цвета кнопки подвала прописаны вручную (#FCA311 / #14213D) и не обновятся
+   при смене стиля KV · Кнопка на тёмном (ey9VSDPlI1g): в 977 нет поля кнопки, это ссылка в rich text. 26.11 */
+#rec6271139601 .t977__text a.uc-kv-footer-btn { display: inline-block; margin-top: 16px; padding: 0 24px; border-radius: 14px; background: #FCA311; color: #14213D; font-family: Unbounded; font-weight: 500; font-size: 15px; line-height: 44px; text-align: center; }
+#rec6271139601 .t977__text a.uc-kv-footer-btn:hover { background: #F09A0C; }
+
+/* uc-kv-footer-groups · 977 · две группы в колонке: заголовок Unbounded 400 15 белый, ссылки Manrope 400 14
+   #B9BFCC, между группами 28, между ссылками 8; цвет ссылок в шаблоне с !important · 26.11 */
+#rec6271139601 .t977__descr h4 { margin: 0 0 12px; color: #fff; font-family: Unbounded; font-weight: 400; font-size: 15px; line-height: 1.3; }
+#rec6271139601 .t977__descr ul { margin: 0 0 28px; padding: 0; }
+#rec6271139601 .t977__descr ul:last-child { margin-bottom: 0; }
+#rec6271139601 .t977__descr li { display: block; margin: 0 0 8px; }
+#rec6271139601 .t977__descr li:last-child { margin-bottom: 0; }
+#rec6271139601 .t977__descr a { display: inline; margin: 0; color: #B9BFCC !important; font-family: Manrope; font-weight: 400; font-size: 14px; line-height: 1.4; text-decoration: none; }
+#rec6271139601 .t977__descr a:hover { color: #fff !important; }
+
+/* uc-kv-footer-links · 977 · глобальный стиль ссылок даёт янтарную box-shadow вместо подчёркивания;
+   в подвале подчёркивания нет · 26.11 */
+#rec6271139601 .t977__descr a,
+#rec6271139601 .t977__text a { box-shadow: none !important; border-bottom: 0 !important; }
+
+/* uc-kv-footer-socials · 977 · соцсети под контактами: плитка 36 × 36, радиус 10, фон rgba(255,255,255,.08) · 26.11 */
+#rec6271139601 .t977__socials .t-sociallinks__wrapper { display: flex; gap: 10px; margin: 0; padding: 0; list-style: none; }
+#rec6271139601 .t977__socials .t-sociallinks__item { height: auto; margin: 0; }
+#rec6271139601 .t977__socials .t-sociallinks__item a { display: flex; align-items: center; justify-content: center; width: 36px !important; height: 36px !important; border-radius: 10px; background: rgba(255,255,255,.08); }
+#rec6271139601 .t977__socials .t-sociallinks__svg { width: 20px; height: 20px; }
+
+/* uc-kv-footer-mobile · 977 · 360: сначала контакты и кнопка, соцсети, затем карта сайта в 2 колонки;
+   в шаблоне 2 колонки только 480–960, ниже 420 — одна; перебиваем · 26.11 */
+@media screen and (max-width: 640px) {
+  #rec6271139601 .t977__wrapper { display: flex; flex-direction: column; padding-left: 20px; padding-right: 20px; }
+  #rec6271139601 .t977__col_left { order: 1; max-width: none; margin: 0; padding-top: 0 !important; }
+  #rec6271139601 .t977__col_right { order: 2; width: auto; margin: 20px 0 0; }
+  #rec6271139601 .t977__col_center { order: 3; display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; margin-top: 24px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.12); width: auto; text-align: left; }
+  #rec6271139601 .t977__col-inner { display: block !important; float: none !important; width: auto !important; max-width: none; margin: 0 0 28px !important; }
+  #rec6271139601 .t977__logo { width: 160px; }
+  #rec6271139601 .t977__descr h4 { font-size: 14px; }
+  #rec6271139601 .t977__descr a { font-size: 14px; }
+}
+
+/* uc-kv-footer-legal · 106 · линия сверху rgba(255,255,255,.12), от неё 24; текст 13 #B9BFCC до 860,
+   строка доверия 15/500 белая, звезда янтарём; в настройках только один размер · 26.11 */
+#rec6271145201 .t-col_12 { border-top: 1px solid rgba(255,255,255,.12); padding-top: 24px; }
+#rec6271145201 .t-text { max-width: 860px; color: #B9BFCC; font-family: Manrope; font-weight: 400; font-size: 13px; line-height: 1.55; }
+#rec6271145201 .t-text p { margin: 0 0 6px; }
+#rec6271145201 .t-text p:first-child { margin: 0 0 16px; color: #fff; font-family: Manrope; font-weight: 500; font-size: 15px; line-height: 1.5; }
+#rec6271145201 .t-text p:first-child a { color: #fff !important; text-decoration: none; }
+#rec6271145201 .t-text a { color: #B9BFCC !important; text-decoration: underline; text-decoration-color: rgba(255,255,255,.3); text-underline-offset: 3px; }
+#rec6271145201 .t-text a:hover { color: #fff !important; }
+
+/* uc-kv-footer-legal-links · 106 · убираем янтарную box-shadow глобальных ссылок, оставляем тихое подчёркивание · 26.11 */
+#rec6271145201 .t-text a { box-shadow: none !important; border-bottom: 0 !important; }
+
+/* uc-kv-header-me500a · 1261_0 · выпадающие списки разделов: пункт Manrope 500 15 #14213D,
+   строка 40, hover #F4F5F7 радиус 8, панель радиус 12 / внутренний отступ 8 / тень; «Все услуги» — линия · 26.11 */
+#rec6226999501 { --menusub-radius: 12px; --menusub-shadow: 0 8px 24px rgba(20,33,61,.08), 0 1px 3px rgba(20,33,61,.06); --menusub-width: 300px; --menusub-bg: #FFFFFF; --menusub-border: none; --menusub-text-color: #14213D; }
+#rec6226999501 .t-menusub__menu { padding: 8px; border-radius: 12px !important; border: none; background: #FFFFFF; max-width: 300px; box-shadow: 0 8px 24px rgba(20,33,61,.08), 0 1px 3px rgba(20,33,61,.06) !important; }
+#rec6226999501 .t1261__list-item .t-menusub { padding: 0 !important; }
+#rec6226999501 .t-menusub__content { padding: 0; }
+#rec6226999501 .t-menusub__list { margin: 0; padding: 0; }
+#rec6226999501 .t-menusub__list-item { margin: 0; padding: 0; }
+#rec6226999501 a.t-menusub__link-item { display: flex; align-items: center; height: 40px; padding: 0 8px; border-radius: 8px; font-family: Manrope; font-weight: 500; font-size: 15px; line-height: 1; color: #14213D; }
+#rec6226999501 a.t-menusub__link-item:hover { background: #F4F5F7; }
+#rec6226999501 .t-menusub__list-item:has(> a.t-menusub__link-item[href="/ekspertiza-avtomobiley"]),
+#rec6226999501 .t-menusub__list-item:has(> a.t-menusub__link-item[href="/ocenka-dlya-nasledstva"]) { position: relative; margin-top: 8px; padding-top: 8px; }
+#rec6226999501 .t-menusub__list-item:has(> a.t-menusub__link-item[href="/ekspertiza-avtomobiley"])::before,
+#rec6226999501 .t-menusub__list-item:has(> a.t-menusub__link-item[href="/ocenka-dlya-nasledstva"])::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: #E5E5E5; }
+#rec6226999501 a.t-menusub__link-item[href="/ekspertiza-avtomobiley"],
+#rec6226999501 a.t-menusub__link-item[href="/ocenka-dlya-nasledstva"] { color: #37425A; }
+
+/* uc-kv-header-me500a · 1261_0 · поиск тише: рамка #E5E5E5, подсказка Manrope 400 15 #666F81,
+   без разделителя между полем и кнопкой, иконка #666F81; под шапкой линия вместо тени · 26.11 */
+#rec6226999501 .t1261__search-input { border-color: #E5E5E5 !important; border-right-color: #E5E5E5 !important; border-right-width: 0 !important; font-family: Manrope; font-size: 15px; }
+#rec6226999501 .t1261__search-input::placeholder { font-family: Manrope; font-weight: 400; font-size: 15px; color: #666F81 !important; opacity: 1; }
+#rec6226999501 .t1261__catalog-search .t1261__search-button.t-btnflex.t-btnflex_type_button2 { border-top-color: #E5E5E5 !important; border-right-color: #E5E5E5 !important; border-bottom-color: #E5E5E5 !important; border-left-color: #E5E5E5 !important; border-left-width: 0 !important; border-left-style: none !important; background: #FFFFFF !important; }
+#rec6226999501 .t1261__search-button .t-btnflex__icon { --icon: url('https://static.tildacdn.com/tila6562-3238-4761-b634-393933333434/search-gray.svg') !important; }
+#rec6226999501 .t1261__panel { box-shadow: none !important; border-bottom: 1px solid #E5E5E5; }
+
+/* uc-kv-shared-advantages · 844 · карточки #F4F5F7, радиус 20, без тени, внутри 24; на 360 поля 20 · 27.11 */
+#rec6295551001 .t844__col {
+  background-color: #F4F5F7;
+  border-radius: 20px;
+  box-shadow: none;
+  border: 0;
+  padding: 24px;
+  box-sizing: border-box;
+}
+@media screen and (max-width: 960px) {
+  #rec6295551001 .t844__col {
+    width: calc(100% - 40px) !important;
+    margin: 0 20px 20px !important;
+    padding: 24px !important;
+  }
+  #rec6295551001 .t844__col:last-child { margin-bottom: 0 !important; }
+}
+
+/* uc-kv-shared-figure · 1034 · один пункт на всю ширину, число и подпись слева, линия скрыта · 27.11 */
+#rec6296376201 .t1034__col {
+  float: none !important;
+  display: block !important;
+  width: calc(100% - 40px) !important;
+  max-width: 1160px !important;
+  margin-left: 20px !important;
+  margin-right: 20px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+#rec6296376201 .t1034__title,
+#rec6296376201 .t1034__text { text-align: left !important; }
+#rec6296376201 .t1034__divider { display: none !important; }
+#rec6296376201 .t1034__text { max-width: 760px; }
+
+/* uc-kv-shared-steps · 948 · цифра номера Unbounded 500 · 27.11 */
+#rec6296414501 .t948__number {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 500;
+}
+
+/* uc-kv-shared-steps · 948 · карточки по содержимому, внутри 24, без пустого низа; на 360 зазор 20 · 27.11 */
+#rec6296414501 .t948__row { align-items: flex-start; }
+#rec6296414501 .t948__content { height: auto !important; }
+#rec6296414501 .t948__textwrapper { height: auto !important; padding: 24px !important; }
+#rec6296414501 .t948__descr { margin-bottom: 0 !important; }
+@media screen and (min-width: 961px) {
+  #rec6296414501 .t948__col { margin-bottom: 0 !important; }
+}
+@media screen and (max-width: 960px) {
+  #rec6296414501 .t948__col { margin-bottom: 20px !important; }
+  #rec6296414501 .t948__col:last-child { margin-bottom: 0 !important; }
+}
+
+/* uc-kv-shared-figure · 106 · 24 px от карточек шагов · 27.11 */
+#rec6296446401 { padding-top: 24px !important; }
+#rec6296446401 .t004 { padding-top: 0 !important; }
+
+/* uc-kv-shared-advantages · 844 · заголовок карточки — 12 px до текста · 27.11 */
+#rec6295551001 .t844__col .t-card__title { margin-bottom: 12px !important; }
+
+/* uc-kv-shared-docs-list · 106 · 8 px между строками списка документов; строки — отдельные <p> · 27.11 */
+#rec6302131001 .t-text p,
+#rec6302138201 .t-text p,
+#rec6302265801 .t-text p,
+#rec6302279001 .t-text p { margin: 0 0 8px; }
+#rec6302131001 .t-text p:last-child,
+#rec6302138201 .t-text p:last-child,
+#rec6302265801 .t-text p:last-child,
+#rec6302279001 .t-text p:last-child { margin-bottom: 0; }
+
+/* uc-kv-shared-docs-tabs · 1281 · на 1440 вкладки по левому краю заголовка (колонка 640 px от края контента 1160) · 27.11 */
+@media screen and (min-width: 961px) {
+  #rec6302125401 .t1281__col,
+  #rec6302255901 .t1281__col { width: 640px; margin-left: max(20px, calc((100% - 1160px) / 2)); margin-right: 0; }
+}
+
+/* uc-kv-shared-docs-tabs · 1281 · на 360 обе вкладки целиком, без обрезки справа · 27.11 */
+@media screen and (max-width: 640px) {
+  #rec6302125401 .t1281__title,
+  #rec6302255901 .t1281__title { padding-left: 10px; padding-right: 10px; }
+}

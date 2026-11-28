@@ -1,7 +1,7 @@
 #!/bin/sh
-# Отправляет текстовые артефакты проекта в репозиторий ag107/kvt-website.
-# Состав — scripts/repo-manifest.txt; изменённые файлы находятся сравнением
-# с текущей версией в ветке main (без git).
+# Отправляет текстовые артефакты проекта в репозиторий ag107/kvt-website —
+# единственный канал обмена. Состав — scripts/repo-manifest.txt; изменённые
+# файлы находятся сравнением с текущей версией в ветке main (без git).
 #
 # Использование:
 #   sh scripts/gh-sync.sh --dry-run   # только показать, что уйдёт
@@ -10,7 +10,8 @@
 # Что НЕ уходит:
 #   - TASK.md, ARCHITECT.md, site_v2/sonnet/build/ — их пишет архитектор,
 #     исполнитель забирает через gh-pull.sh и не перезаписывает;
-#   - картинки, сканы, скриншоты, архивы — для Tilda только через gh-upload.sh.
+#   - картинки, сканы, скриншоты, архивы — для Tilda только через gh-upload.sh
+#     (без GH_PATH они попадают в media/<имя>).
 #
 # Токен — из .env.local (GITHUB_TOKEN), в вывод не попадает.
 
@@ -19,7 +20,6 @@ set -eu
 OWNER_REPO="ag107/kvt-website"
 BRANCH="main"
 API_BASE="https://api.github.com/repos/${OWNER_REPO}/contents"
-PACK="_repo_pack"
 # Файлы архитектора: исполнитель их только забирает (gh-pull.sh), не отправляет.
 ARCH_OWNED="TASK.md ARCHITECT.md site_v2/sonnet/build/"
 
@@ -43,6 +43,8 @@ if [ -z "${GITHUB_TOKEN:-}" ]; then
   exit 1
 fi
 
+. ./scripts/lib-manifest.sh
+
 urlencode() {
   if command -v python3 >/dev/null 2>&1; then
     python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1]))' "$1"
@@ -51,20 +53,18 @@ urlencode() {
   fi
 }
 
-echo "== Сборка пакета"
-sh scripts/repo-pack.sh --quiet
+FILES=$(mktemp)
+REMOTE=$(mktemp)
+trap 'rm -f "$FILES" "$REMOTE"' EXIT
 
-TMP=$(mktemp)
-trap 'rm -f "$TMP"' EXIT
+echo "== Выборка по манифесту"
+manifest_files > "$FILES"
+printf 'Файлов: %s, %s КБ\n' "$MANIFEST_COUNT" "$(( (MANIFEST_BYTES + 1023) / 1024 ))"
 
 NEW=0
 SAME=0
 TOTAL=0
 FAILED=0
-FILES=$(mktemp)
-trap 'rm -f "$TMP" "$FILES"' EXIT
-
-find "$PACK" -type f -print | sed "s:^${PACK}/::" | sort > "$FILES"
 
 while IFS= read -r REL_PATH; do
   SKIP=0
@@ -78,17 +78,16 @@ while IFS= read -r REL_PATH; do
     continue
   fi
 
-  SRC="${PACK}/${REL_PATH}"
   REL=$(urlencode "$REL_PATH")
-  SZ=$(wc -c < "$SRC" | tr -d ' ')
+  SZ=$(wc -c < "$REL_PATH" | tr -d ' ')
 
-  HTTP=$(curl -s -o "$TMP" -w '%{http_code}' \
+  HTTP=$(curl -s -o "$REMOTE" -w '%{http_code}' \
     -H "Authorization: Bearer ${GITHUB_TOKEN}" \
     -H "Accept: application/vnd.github.raw" \
     -H "X-GitHub-Api-Version: 2022-11-28" \
     "${API_BASE}/${REL}?ref=${BRANCH}") || HTTP="000"
 
-  if [ "$HTTP" = "200" ] && cmp -s "$TMP" "$SRC"; then
+  if [ "$HTTP" = "200" ] && cmp -s "$REMOTE" "$REL_PATH"; then
     SAME=$((SAME + 1))
     continue
   fi
@@ -104,7 +103,7 @@ while IFS= read -r REL_PATH; do
     continue
   fi
 
-  if GH_PATH="$REL_PATH" GH_QUIET=1 sh scripts/gh-upload.sh "$SRC"; then
+  if GH_QUIET=1 sh scripts/gh-upload.sh "$REL_PATH"; then
     printf '+  %s (%s б)\n' "$REL_PATH" "$SZ"
     NEW=$((NEW + 1))
     TOTAL=$((TOTAL + SZ))

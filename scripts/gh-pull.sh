@@ -8,7 +8,7 @@
 #   sh scripts/gh-pull.sh site_v2/sonnet/00_ПРАВИЛА.md
 #
 # Если локальная версия отличается, прежняя сохраняется в
-# _work/archive/<имя>.<ГГГГ-ММ-ДД_ЧЧММ>.bak — история версий без git.
+# site_v2/sonnet/_work/archive/<имя>.<ГГГГ-ММ-ДД_ЧЧММ>.bak — история без git.
 #
 # Токен — из .env.local (GITHUB_TOKEN), в вывод не попадает.
 
@@ -76,11 +76,12 @@ if [ -f "$TARGET" ] && cmp -s "$TMP" "$TARGET"; then
 fi
 
 if [ -f "$TARGET" ]; then
-  mkdir -p _work/archive
+  BACKUP_DIR="site_v2/sonnet/_work/archive"
+  mkdir -p "$BACKUP_DIR"
   BASE=$(basename "$TARGET")
   STAMP=$(date +%Y-%m-%d_%H%M)
-  cp -p "$TARGET" "_work/archive/${BASE}.${STAMP}.bak"
-  echo "Прежняя версия: _work/archive/${BASE}.${STAMP}.bak"
+  cp -p "$TARGET" "${BACKUP_DIR}/${BASE}.${STAMP}.bak"
+  echo "Прежняя версия: ${BACKUP_DIR}/${BASE}.${STAMP}.bak"
 fi
 
 mkdir -p "$(dirname "$TARGET")"

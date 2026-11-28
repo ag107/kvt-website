@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>КВ-Техно · образец подвала v2 · 26.11</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Unbounded;src:url(U.ttf);font-weight:400 600}
+@font-face{font-family:Manrope;src:url(M.ttf);font-weight:400 700}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#DADDE3;font-family:Manrope,sans-serif;padding:40px 0 80px}
+a{color:inherit;text-decoration:none}
+.note{max-width:1440px;margin:40px auto 14px;padding:0 15px;font:500 14px/1.5 Manrope;color:#37425A}
+.note b{color:#14213D;font-weight:600}
+.frame{width:1440px;margin:0 auto;background:#14213D;color:#fff}
+.w{width:1160px;margin:0 auto}
+.tag{display:inline-block;font:600 11px Manrope;color:#14213D;background:#FCA311;border-radius:4px;padding:2px 6px;margin-bottom:10px}
+
+/* блок 1 · 977: слева логотип и контакты, справа 4 колонки карты сайта */
+.b977{padding:80px 0 48px}
+.b977 .w{display:grid;grid-template-columns:300px 1fr;gap:56px}
+.logo{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.logo svg{width:44px;height:44px}
+.logo .n{font:500 21px/1 Unbounded}
+.logo .s{font:500 11px/1.2 Manrope;color:#B9BFCC;margin-top:5px}
+.tel{font:500 22px/1.2 Unbounded;display:block;margin-bottom:8px}
+.mail{font:500 15px Manrope;color:#fff;display:block;margin-bottom:18px}
+.c p{font:400 14px/1.55 Manrope;color:#B9BFCC}
+.c p+p{margin-top:8px}
+.soc{display:flex;gap:10px;margin:20px 0 24px}
+.soc a{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.08);display:grid;place-items:center;font:600 12px Manrope;color:#fff}
+.btn{display:inline-block;background:#FCA311;color:#14213D;font:500 14px/44px Unbounded;padding:0 24px;border-radius:10px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.g+.g{margin-top:28px}
+.g h4{font:400 15px/1.3 Unbounded;color:#fff;margin-bottom:12px}
+.g a{display:block;font:400 14px/1.4 Manrope;color:#B9BFCC;margin-bottom:8px}
+.g a:hover{color:#fff}
+
+/* блок 2 · 106: доверие и юридическая часть */
+.b106{padding:0 0 40px}
+.b106 .w{border-top:1px solid rgba(255,255,255,.12);padding-top:24px}
+.trust{font:500 15px Manrope;color:#fff;margin-bottom:16px}
+.trust i{color:#FCA311;font-style:normal}
+.legal p{font:400 13px/1.55 Manrope;color:#B9BFCC;max-width:860px}
+.legal p+p{margin-top:6px}
+.legal u{text-decoration-color:rgba(255,255,255,.3);text-underline-offset:3px}
+
+/* телефон */
+.phone{width:360px;margin:0 auto;background:#14213D;color:#fff;border-radius:24px;overflow:hidden;box-shadow:0 0 0 10px #1c2333}
+.phone .w{width:auto;padding:0 20px}
+.phone .b977{padding:56px 0 32px}
+.phone .b977 .w{display:block}
+.phone .cols{grid-template-columns:1fr 1fr;gap:28px 20px;margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.12)}
+.phone .g h4{font-size:14px}
+.phone .g a{font-size:14px}
+.phone .btn{display:block;text-align:center;line-height:48px}
+.phone .b106{padding-bottom:100px}
+.phone .trust{font-size:14px}
+.tab{height:68px;background:#fff;border-top:1px solid #E5E5E5;display:grid;grid-template-columns:repeat(4,1fr);color:#37425A;font:600 11px Manrope;align-items:center;text-align:center}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="gear" viewBox="0 0 48 48"><path d="M24 4l3 5 6-2 1 6 6 1-2 6 5 3-5 3 2 6-6 1-1 6-6-2-3 5-3-5-6 2-1-6-6-1 2-6-5-3 5-3-2-6 6-1 1-6 6 2z" fill="#8B5CF6"/><circle cx="24" cy="24" r="7" fill="#14213D"/></symbol></svg>
+
+<p class="note"><b>1440.</b> Два блока на одном тёмном фоне: <b>977</b> (логотип, контакты, 4 колонки карты сайта — в колонке может быть несколько групп с заголовками, как у Apple и IKEA) и <b>106</b> (доверие, реквизиты, оговорки, cookie). Жёлтые метки — номер блока Tilda, на сайте их нет.</p>
+<div class="frame">
+  <section class="b977"><div class="w">
+    <div class="c">
+      <span class="tag">977 · левая часть</span>
+      <div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div>
+      <a class="tel">+7 495 822 32 02</a>
+      <a class="mail">start@kv-techno.ru</a>
+      <p>Локомотивный проезд, 21с5, офис 605, Москва, 127238</p>
+      <p>Офис: пн–чт 9:00–18:00, пт 9:00–17:00</p>
+      <div class="soc"><a>VK</a><a>Max</a></div>
+      <a class="btn">Узнать стоимость</a>
+    </div>
+    <div>
+      <span class="tag">977 · 4 колонки</span>
+      <div class="cols">
+        <div>
+          <div class="g"><h4>Экспертиза</h4><a>Независимая экспертиза</a><a>После ДТП</a><a>Качество ремонта</a><a>Залив квартиры</a><a>Для суда</a><a>Автотехническая</a><a>Трасологическая</a></div>
+          <div class="g"><h4>Рецензии</h4><a>На экспертизу</a><a>На отчёт об оценке</a></div>
+        </div>
+        <div>
+          <div class="g"><h4>Оценка</h4><a>Независимая оценка</a><a>Ущерб</a><a>Рыночная стоимость авто</a><a>Для наследства</a><a>Для суда</a><a>Транспорт</a><a>При банкротстве</a><a>Доли и акции</a></div>
+        </div>
+        <div>
+          <div class="g"><h4>Компаниям и ИП</h4><a>Работа с компаниями</a><a>Грузовики и автобусы</a><a>Спецтехника</a><a>Сельхозтехника</a><a>Оборудование</a></div>
+          <div class="g"><h4>Юристы</h4><a>Автоюристы</a><a>Страховые споры</a><a>Споры с автосервисом</a></div>
+        </div>
+        <div>
+          <div class="g"><h4>Компания</h4><a>О компании</a><a>Документы</a><a>Отзывы</a><a>Примеры работ</a><a>Оплата и гарантии</a><a>Цены</a><a>Работа у нас</a><a>Контакты</a></div>
+          <div class="g"><h4>Полезное</h4><a>Блог</a><a>Мало выплатили по ОСАГО</a><a>Виновник без ОСАГО</a><a>Акт о заливе</a></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+  <section class="b106"><div class="w">
+    <span class="tag">106</span>
+    <p class="trust"><i>★</i> 5,0 · 78 отзывов на Яндекс Картах · Реестр экспертов-техников Минюста № 4126</p>
+    <div class="legal">
+      <p>ООО «КВ-Техно» · ОГРН 1057747551180 · ИНН 7733547608 · 125476, Москва, ул. Василия Петушкова, д. 17 · <u>Политика конфиденциальности</u></p>
+      <p>Цены носят информационный характер и не являются публичной офертой. Материалы сайта не являются юридической консультацией.</p>
+      <p>[Текст про cookie — дословно из подвала v1, со ссылкой на политику]</p>
+      <p>© 2021–2026 ООО «КВ-Техно»</p>
+    </div>
+  </div></section>
+</div>
+
+<p class="note" style="margin-top:56px"><b>360.</b> Сначала контакты и кнопка, затем карта сайта <b>в 2 колонки</b> (CSS по #rec 977) — ссылки не прячем, они нужны поисковику. Внизу — ME503.</p>
+<div class="phone">
+  <section class="b977"><div class="w">
+    <div class="c">
+      <div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div>
+      <a class="tel">+7 495 822 32 02</a>
+      <a class="mail">start@kv-techno.ru</a>
+      <p>Локомотивный проезд, 21с5, офис 605, Москва, 127238</p>
+      <p>Офис: пн–чт 9:00–18:00, пт 9:00–17:00</p>
+      <div class="soc"><a>VK</a><a>Max</a></div>
+      <a class="btn">Узнать стоимость</a>
+    </div>
+    <div class="cols">
+      <div><div class="g"><h4>Экспертиза</h4><a>Независимая экспертиза</a><a>После ДТП</a><a>Качество ремонта</a><a>Залив квартиры</a><a>Для суда</a><a>Автотехническая</a><a>Трасологическая</a></div><div class="g"><h4>Рецензии</h4><a>На экспертизу</a><a>На отчёт об оценке</a></div></div>
+      <div><div class="g"><h4>Оценка</h4><a>Независимая оценка</a><a>Ущерб</a><a>Рыночная стоимость авто</a><a>Для наследства</a><a>Для суда</a><a>Транспорт</a><a>При банкротстве</a><a>Доли и акции</a></div></div>
+      <div><div class="g"><h4>Компаниям и ИП</h4><a>Работа с компаниями</a><a>Грузовики и автобусы</a><a>Спецтехника</a><a>Сельхозтехника</a><a>Оборудование</a></div><div class="g"><h4>Юристы</h4><a>Автоюристы</a><a>Страховые споры</a><a>Споры с автосервисом</a></div></div>
+      <div><div class="g"><h4>Компания</h4><a>О компании</a><a>Документы</a><a>Отзывы</a><a>Примеры работ</a><a>Оплата и гарантии</a><a>Цены</a><a>Работа у нас</a><a>Контакты</a></div><div class="g"><h4>Полезное</h4><a>Блог</a><a>Мало выплатили по ОСАГО</a><a>Виновник без ОСАГО</a><a>Акт о заливе</a></div></div>
+    </div>
+  </div></section>
+  <section class="b106"><div class="w">
+    <p class="trust"><i>★</i> 5,0 · 78 отзывов на Яндекс Картах<br>Реестр экспертов-техников Минюста № 4126</p>
+    <div class="legal">
+      <p>ООО «КВ-Техно» · ОГРН 1057747551180 · ИНН 7733547608 · 125476, Москва, ул. Василия Петушкова, д. 17 · <u>Политика конфиденциальности</u></p>
+      <p>Цены носят информационный характер и не являются публичной офертой. Материалы сайта не являются юридической консультацией.</p>
+      <p>[Текст про cookie — дословно из v1]</p>
+      <p>© 2021–2026 ООО «КВ-Техно»</p>
+    </div>
+  </div></section>
+  <div class="tab"><span>Позвонить</span><span>Стоимость</span><span>Цены</span><span>Меню</span></div>
+</div>
+</body>
+</html>

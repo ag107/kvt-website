@@ -1,28 +1,25 @@
 #!/bin/sh
-# Собирает «пакет для архитектора» — плоскую копию текстовых артефактов
-# проекта в папку _repo_pack/ с сохранением путей.
+# РЕЗЕРВНЫЙ инструмент. В рабочем цикле НЕ используется: обмен идёт только
+# через репозиторий ag107/kvt-website. Оставлен на случай, если понадобится
+# отдать текстовую копию проекта одним архивом.
 #
-# Зачем: локальная папка проекта ~28 МБ (скриншоты, сканы, архивы), а
-# архитектору в браузере нужны только правила, листы, CSS и отчёты (~0,5 МБ).
-# Папку _repo_pack можно подключить/загрузить целиком вместо проекта.
+# Собирает _repo_pack/ — копию текстовых артефактов с сохранением путей.
 #
 # Использование:
-#   sh scripts/repo-pack.sh            # собрать _repo_pack/ и показать состав
-#   sh scripts/repo-pack.sh --quiet    # только итог (для gh-sync.sh)
-#   sh scripts/repo-pack.sh --zip      # ещё и _repo_pack.zip (одним файлом)
+#   sh scripts/repo-pack.sh            # собрать и показать состав
+#   sh scripts/repo-pack.sh --quiet    # только итог
+#   sh scripts/repo-pack.sh --zip      # ещё и _repo_pack.zip
 #
-# Список файлов — scripts/repo-manifest.txt. Лимиты: 1 МБ на файл, 2 МБ всего.
+# Список и лимиты — scripts/repo-manifest.txt (проверяет scripts/lib-manifest.sh).
 
 set -eu
 
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 
-OUT="_repo_pack"
-MANIFEST="scripts/repo-manifest.txt"
-MAX_FILE_BYTES=1048576
-MAX_TOTAL_BYTES=2097152
+. ./scripts/lib-manifest.sh
 
+OUT="_repo_pack"
 QUIET=0
 ZIP=0
 for ARG in "$@"; do
@@ -33,78 +30,13 @@ for ARG in "$@"; do
   esac
 done
 
-if [ ! -f "$MANIFEST" ]; then
-  echo "ОШИБКА: нет $MANIFEST" >&2
-  exit 1
-fi
+FILES=$(mktemp)
+trap 'rm -f "$FILES"' EXIT
 
-TMP=$(mktemp -d)
-trap 'rm -rf "$TMP"' EXIT
+manifest_files > "$FILES"
+TOTAL=$MANIFEST_BYTES
+N=$MANIFEST_COUNT
 
-INC="$TMP/include"
-EXCL="$TMP/exclude"
-ALL="$TMP/all"
-FILES="$TMP/files"
-
-# 1. Исключения (строки с «!»), без хвостового слэша.
-sed -n 's/^!//p' "$MANIFEST" | sed 's:/*$::' > "$EXCL"
-
-# 2. Включения: комментарии и пустые строки отбрасываем.
-sed -e 's/#.*//' -e 's/[[:space:]]*$//' -e '/^!/d' -e '/^$/d' "$MANIFEST" > "$INC"
-
-: > "$ALL"
-while IFS= read -r p; do
-  if [ -d "$p" ]; then
-    find "$p" -type f -print >> "$ALL"
-  elif [ -f "$p" ]; then
-    printf '%s\n' "$p" >> "$ALL"
-  else
-    echo "ОШИБКА: в манифесте путь не найден: $p" >&2
-    exit 1
-  fi
-done < "$INC"
-
-sort -u "$ALL" > "$TMP/sorted"
-
-# 3. Фильтр: только текст, без исключённых папок, с контролем размера.
-: > "$FILES"
-TOTAL=0
-N=0
-while IFS= read -r f; do
-  case "$f" in
-    *.md|*.html|*.css|*.csv|*.txt|*.json|*.js|*.sh|*.py) ;;
-    *) continue ;;
-  esac
-
-  SKIP=0
-  while IFS= read -r ex; do
-    case "$f" in
-      "$ex"/*) SKIP=1 ;;
-    esac
-  done < "$EXCL"
-  if [ "$SKIP" = 1 ]; then
-    continue
-  fi
-
-  SZ=$(wc -c < "$f" | tr -d ' ')
-  if [ "$SZ" -gt "$MAX_FILE_BYTES" ]; then
-    echo "ОШИБКА: $f — $SZ б, больше лимита $MAX_FILE_BYTES б." >&2
-    echo "        Похоже, в манифест попал бинарь. Поправь $MANIFEST." >&2
-    exit 1
-  fi
-
-  TOTAL=$((TOTAL + SZ))
-  N=$((N + 1))
-  printf '%s\n' "$f" >> "$FILES"
-done < "$TMP/sorted"
-
-if [ "$TOTAL" -gt "$MAX_TOTAL_BYTES" ]; then
-  echo "ОШИБКА: пакет $TOTAL б, больше лимита $MAX_TOTAL_BYTES б." >&2
-  echo "        Проверь $MANIFEST." >&2
-  exit 1
-fi
-
-# 4. Сборка.
 if [ "$OUT" != "_repo_pack" ]; then
   echo "ОШИБКА: неожиданное имя папки вывода" >&2
   exit 1

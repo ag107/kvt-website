@@ -8,7 +8,8 @@
 #   sh scripts/gh-sync.sh             # отправить
 #
 # Что НЕ уходит:
-#   - TASK.md — его пишет архитектор, исполнитель не перезаписывает;
+#   - TASK.md, ARCHITECT.md, site_v2/sonnet/build/ — их пишет архитектор,
+#     исполнитель забирает через gh-pull.sh и не перезаписывает;
 #   - картинки, сканы, скриншоты, архивы — для Tilda только через gh-upload.sh.
 #
 # Токен — из .env.local (GITHUB_TOKEN), в вывод не попадает.
@@ -19,7 +20,8 @@ OWNER_REPO="ag107/kvt-website"
 BRANCH="main"
 API_BASE="https://api.github.com/repos/${OWNER_REPO}/contents"
 PACK="_repo_pack"
-ALWAYS_SKIP="TASK.md"
+# Файлы архитектора: исполнитель их только забирает (gh-pull.sh), не отправляет.
+ARCH_OWNED="TASK.md ARCHITECT.md site_v2/sonnet/build/"
 
 DRY=0
 case "${1:-}" in
@@ -65,12 +67,16 @@ trap 'rm -f "$TMP" "$FILES"' EXIT
 find "$PACK" -type f -print | sed "s:^${PACK}/::" | sort > "$FILES"
 
 while IFS= read -r REL_PATH; do
-  case "$REL_PATH" in
-    "$ALWAYS_SKIP")
-      echo "=  ${REL_PATH} — не трогаю (его пишет архитектор)"
-      continue
-      ;;
-  esac
+  SKIP=0
+  for A in $ARCH_OWNED; do
+    case "$REL_PATH" in
+      "$A"|"$A"*) SKIP=1 ;;
+    esac
+  done
+  if [ "$SKIP" = 1 ]; then
+    echo "=  ${REL_PATH} — не трогаю (пишет архитектор; забрать: sh scripts/gh-pull.sh ${REL_PATH})"
+    continue
+  fi
 
   SRC="${PACK}/${REL_PATH}"
   REL=$(urlencode "$REL_PATH")

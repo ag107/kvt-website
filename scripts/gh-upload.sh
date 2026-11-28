@@ -52,7 +52,13 @@ for FILE in "$@"; do
 
   # путь в репозитории: по умолчанию совпадает с путём файла на диске,
   # GH_PATH позволяет положить файл в другую точку репозитория.
-  TARGET="${GH_PATH:-$FILE}"
+  # Картинки и PDF без GH_PATH кладём в media/<имя>: эту папку архитектор не читает.
+  case "$FILE" in
+    *.jpg|*.jpeg|*.png|*.webp|*.gif|*.svg|*.pdf|*.JPG|*.JPEG|*.PNG)
+      TARGET="${GH_PATH:-media/$(basename "$FILE")}" ;;
+    *)
+      TARGET="${GH_PATH:-$FILE}" ;;
+  esac
   REL=$(urlencode "$TARGET")
   API_URL="${API_BASE}/${REL}"
 

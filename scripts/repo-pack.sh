@@ -9,6 +9,7 @@
 # Использование:
 #   sh scripts/repo-pack.sh            # собрать _repo_pack/ и показать состав
 #   sh scripts/repo-pack.sh --quiet    # только итог (для gh-sync.sh)
+#   sh scripts/repo-pack.sh --zip      # ещё и _repo_pack.zip (одним файлом)
 #
 # Список файлов — scripts/repo-manifest.txt. Лимиты: 1 МБ на файл, 2 МБ всего.
 
@@ -23,11 +24,14 @@ MAX_FILE_BYTES=1048576
 MAX_TOTAL_BYTES=2097152
 
 QUIET=0
-case "${1:-}" in
-  --quiet) QUIET=1 ;;
-  "") ;;
-  *) echo "Использование: sh scripts/repo-pack.sh [--quiet]" >&2; exit 2 ;;
-esac
+ZIP=0
+for ARG in "$@"; do
+  case "$ARG" in
+    --quiet) QUIET=1 ;;
+    --zip) ZIP=1 ;;
+    *) echo "Использование: sh scripts/repo-pack.sh [--quiet] [--zip]" >&2; exit 2 ;;
+  esac
+done
 
 if [ ! -f "$MANIFEST" ]; then
   echo "ОШИБКА: нет $MANIFEST" >&2
@@ -113,6 +117,13 @@ done < "$FILES"
 
 KB=$(( (TOTAL + 1023) / 1024 ))
 printf 'Пакет: %s/ — файлов %s, %s КБ\n' "$OUT" "$N" "$KB"
+
+if [ "$ZIP" = 1 ]; then
+  rm -f "${OUT}.zip"
+  zip -qr "${OUT}.zip" "$OUT"
+  ZKB=$(du -k "${OUT}.zip" | awk '{print $1}')
+  printf 'Архив: %s.zip — %s КБ\n' "$OUT" "$ZKB"
+fi
 
 if [ "$QUIET" = 0 ]; then
   while IFS= read -r f; do

@@ -1,0 +1,517 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Превью T2 · ДТП · Ночь и янтарь</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7FA;--card:#fff;--ink:#0E1230;--ink2:#4B5070;--mute:#8A8FA8;--line:#E1E3EC;--acc:#5B4BFF;--acc2:#4A3BE0;--tint:#EEEDFF;--tintink:#3B2FCC;--ok:#1A7F4B;--dark:#0E1230;--dark2:#AEB3CC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Golos Text",system-ui,sans-serif}
+.w{max-width:1200px;margin:0 auto;padding:0 40px}
+.sec{padding:120px 0}
+.sec+.sec{padding-top:0}
+h1{font-weight:500;font-size:56px;line-height:1.04;letter-spacing:-.02em;margin:0 0 24px;max-width:15ch}
+h2{font-weight:500;font-size:40px;line-height:1.1;letter-spacing:-.01em;margin:0 0 48px;max-width:20ch}
+h3{font-weight:500;font-size:20px;line-height:1.3;margin:0 0 8px}
+p{margin:0}
+.lead{font-size:20px;color:var(--ink2);max-width:34ch}
+.t2{color:var(--ink2)}.t3{color:var(--mute);font-size:14px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;height:56px;padding:0 28px;border-radius:999px;background:var(--acc);color:#fff;font-weight:500}
+.btn:hover{background:var(--acc2);text-decoration:none}
+.card{background:var(--card);border-radius:20px;padding:32px}
+.mark{position:relative}
+.mark::before{content:attr(data-m);position:absolute;top:-30px;left:0;font-size:12px;color:#9A6B00;background:#FFF4D6;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.mark.new::before{color:var(--ok);background:#E3F4EA}
+.mark.shared::before{color:var(--ink2);background:#E9EAF0}
+/* header */
+.hdr{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.hdr .w{display:flex;align-items:center;gap:32px;height:72px}
+.logo{font-weight:500;font-size:20px;letter-spacing:-.01em}
+.menu{display:flex;gap:28px;color:var(--ink2);font-size:15px}
+.hdr .sp{flex:1}.hdr .tel{font-size:15px}
+.hdr .btn{height:44px;padding:0 20px;font-size:15px}
+/* hero */
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center;padding:96px 0 120px}
+.hero .acts{display:flex;gap:28px;align-items:center;margin:40px 0 48px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line);padding-top:24px;max-width:640px}
+.facts b{display:block;font-weight:500;font-size:20px}
+.facts span{color:var(--ink2);font-size:14px}
+.doc{background:var(--card);border-radius:20px;padding:36px 32px;box-shadow:0 1px 2px rgba(14,18,48,.04);transform:rotate(-1.2deg)}
+.doc .hd{font-size:13px;color:var(--mute);margin-bottom:18px}
+.doc .ttl{font-weight:500;font-size:18px;margin-bottom:22px}
+.doc .row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.doc .row span:last-child{color:var(--ink2)}
+.doc .sign{margin-top:26px;display:flex;justify-content:space-between;align-items:end;font-size:13px;color:var(--mute)}
+.doc .stamp{width:64px;height:64px;border:1.5px solid var(--acc);border-radius:50%;opacity:.5}
+.doc-note{font-size:13px;color:var(--mute);margin-top:14px}
+/* benefits */
+.ben{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ico{width:24px;height:24px;border:1.5px solid var(--acc);border-radius:7px;margin-bottom:28px}
+.ben p{color:var(--ink2);font-size:15px}
+/* variants */
+.var{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.var .card{display:flex;flex-direction:column;gap:12px}
+.var .pr{margin-top:auto;padding-top:20px;font-size:20px;font-weight:500}
+.under{margin-top:32px;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;color:var(--ink2)}
+/* stat + steps */
+.ss{display:grid;grid-template-columns:4fr 8fr;gap:64px;align-items:start}
+.big{font-size:96px;line-height:1;letter-spacing:-.03em;color:var(--acc);font-weight:500}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.num{font-size:40px;color:var(--mute);font-weight:500;line-height:1;margin-bottom:24px}
+.steps3 p{color:var(--ink2);font-size:15px}
+/* expert */
+.exp{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:center}
+.ph{aspect-ratio:1;border-radius:20px;background:#E9EAF0;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px}
+.quote{font-size:24px;line-height:1.35;max-width:28ch;margin:20px 0}
+/* get */
+.get{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.get p{color:var(--ink2);font-size:15px}
+.prep{margin-top:32px;color:var(--ink2)}
+/* photo */
+.photo{background:var(--tint);border-radius:20px;padding:56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.photo p{color:var(--ink2);max-width:52ch;margin-top:12px}
+.pill{display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:999px;border:1.5px solid var(--acc);color:var(--acc);font-weight:500;background:#fff}
+/* route */
+.route{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--acc)}
+.route>div{padding:28px 28px 0 0}
+.route .dot{width:12px;height:12px;border-radius:50%;background:var(--acc);margin:-35px 0 24px}
+.route p{color:var(--ink2);font-size:15px;margin-bottom:14px}
+.route a{font-size:15px}
+/* docs */
+.docs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.thumb{height:160px;border-radius:12px;background:#F0F1F5;margin-bottom:20px;display:flex;align-items:flex-end;padding:14px;color:var(--mute);font-size:12px}
+/* faq */
+.faq{max-width:820px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 48px 24px 0;font-size:18px;font-weight:500;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:30px;width:10px;height:10px;border-right:1.5px solid var(--acc);border-bottom:1.5px solid var(--acc);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);top:34px}
+details p{color:var(--ink2);padding:0 48px 24px 0}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* law */
+.law{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 64px}
+.law p{font-family:Literata,Georgia,serif;font-size:18px;line-height:1.6}
+.law span{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+/* reviews */
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev .card p{color:var(--ink2)}
+.stars{color:var(--ink);margin-bottom:32px}
+/* links */
+.links2{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.ll a{display:block;padding:16px 0;border-top:1px solid var(--line);color:var(--ink)}
+.ll a:hover{color:var(--acc);text-decoration:none}
+/* seo */
+.seo{max-width:720px;font-family:Literata,Georgia,serif;font-size:18px;line-height:1.7;color:var(--ink)}
+.seo p+p{margin-top:1em}
+.seo details{border:0}.seo summary{font-family:"Golos Text",sans-serif;font-size:16px;color:var(--acc);padding:16px 0 0;font-weight:500}
+.seo summary::after{display:none}
+.seo details p{padding:0;color:var(--ink);margin-top:1em}
+/* cta */
+.cta{background:var(--dark);color:#fff;border-radius:28px;padding:72px;display:grid;grid-template-columns:5fr 6fr;gap:64px}
+.cta h2{color:#fff;margin-bottom:16px}
+.cta .t{color:var(--dark2)}
+.cta ul{list-style:none;padding:0;margin:32px 0;color:var(--dark2)}
+.cta li{padding:6px 0}
+.chat{background:#fff;border-radius:20px;padding:28px;color:var(--ink)}
+.chat .b{background:#F0F1F5;border-radius:16px;padding:14px 16px;display:inline-block;margin-bottom:16px}
+.chat .opts{display:flex;flex-wrap:wrap;gap:8px}
+.chat .opts span{border:1.5px solid var(--acc);color:var(--acc);border-radius:999px;padding:8px 16px;font-size:15px}
+/* footer */
+.ftr{background:var(--dark);color:var(--dark2);margin-top:120px;padding:72px 0 40px;font-size:14px}
+.fcols{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-bottom:56px}
+.fcols b{color:#fff;font-weight:500;display:block;margin-bottom:16px;font-size:15px}
+.fcols div span{display:block;padding:4px 0}
+.fbot{border-top:1px solid #262B4D;padding-top:24px;line-height:1.7}
+.notebar{background:#FFF4D6;font-size:14px;padding:10px 0;color:#5A4500}
+@media(max-width:900px){
+ .w{padding:0 20px}.sec{padding:80px 0}h1{font-size:36px}h2{font-size:28px;margin-bottom:32px}
+ .hero,.ss,.exp,.links2,.cta,.photo{grid-template-columns:1fr}.hero{padding:56px 0 80px;gap:48px}
+ .ben,.var,.steps3,.get,.docs,.rev,.route,.law,.fcols{grid-template-columns:1fr}
+ .facts{grid-template-columns:1fr}.menu,.hdr .tel{display:none}.big{font-size:56px}.cta{padding:32px}.photo{padding:32px}
+ .route{border-top:0;border-left:1.5px solid var(--acc);padding-left:24px}.route .dot{margin:0 0 12px -31px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+ 
+.heroimg{position:relative}
+.shot{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,#DADDE7,#C9CDDB);display:flex;align-items:center;justify-content:center;text-align:center;padding:40px;color:#5F6480;font-size:15px}
+.chip{position:absolute;left:-28px;bottom:40px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 1px 2px rgba(14,18,48,.06);max-width:260px}
+.chip b{display:block;font-weight:500}.chip span{color:var(--ink2);font-size:14px}
+.entry{margin-top:20px;background:var(--card);border-radius:20px;padding:32px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.big2{font-size:24px;font-weight:500;margin-bottom:8px}
+.arts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.art{color:var(--ink);display:flex;flex-direction:column;gap:12px;min-height:150px}
+.art:hover{text-decoration:none;box-shadow:0 0 0 1.5px var(--acc)}
+.pages{display:flex;gap:20px;overflow:auto;padding-bottom:8px}
+.pg{flex:0 0 200px;aspect-ratio:1/1.41;background:#fff;border-radius:8px;border:1px solid var(--line);display:flex;align-items:flex-end;padding:14px;color:var(--mute);font-size:13px}
+.certs{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.ct{aspect-ratio:1/1.3;background:#fff;border-radius:8px;border:1px solid var(--line);display:flex;align-items:flex-end;padding:12px;color:var(--mute);font-size:12px}
+.ask{margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;max-width:820px}
+.ask p{color:var(--ink2)}
+.fab{display:none}
+@media(max-width:900px){.entry{grid-template-columns:1fr}.arts,.certs{grid-template-columns:1fr 1fr}.chip{left:16px;bottom:16px}
+.fab{display:flex;position:fixed;left:20px;right:20px;bottom:16px;height:52px;border-radius:999px;background:var(--acc);color:#fff;align-items:center;justify-content:center;font-weight:500;z-index:9}}
+ 
+.ctaz{background:#ECF2FA;padding:96px 0 72px;margin-top:120px}
+.ctahd{max-width:640px;margin-bottom:32px}.ctahd h2{font-size:32px;margin-bottom:12px}
+.ctaph{margin-top:24px;color:var(--mute);font-size:14px}.ctaph a{color:var(--ink2);text-decoration:underline}
+#kvchat{--kc-ink:#15171a;--kc-muted:#5f6670;--kc-line:#1c1f23;--kc-soft:#e3e6ea;--kc-bot:#f1f3f5;--kc-accent:#3557e0;--kc-accent-soft:#eef2ff;--kc-cta:#ffe74c;--kc-ok:#2fb54a;font-family:'Golos Text',sans-serif;color:var(--kc-ink);font-size:16px;line-height:1.5;max-width:860px;margin:0 20px 0 max(20px,calc((100% - 1160px)/2))}
+#kvchat *{box-sizing:border-box}
+#kvchat .kc-chat{border:1px solid var(--kc-line);border-radius:16px;background:#fff;display:flex;flex-direction:column;height:min(680px,82vh);overflow:hidden}
+#kvchat .kc-head{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--kc-soft)}
+#kvchat .kc-dot{width:8px;height:8px;border-radius:50%;background:var(--kc-ok)}
+#kvchat .kc-head span{color:var(--kc-muted);font-size:14px}
+#kvchat .kc-restart{margin-left:8px;background:none;border:0;color:var(--kc-muted);font:inherit;font-size:14px}
+.kc-switch{margin-left:auto;display:flex;gap:4px;background:#FFF4D6;border-radius:8px;padding:3px}
+.kc-switch button{border:0;background:none;font:inherit;font-size:12px;padding:3px 8px;border-radius:6px;color:#5A4500;cursor:pointer}
+.kc-switch button.on{background:#fff}
+#kvchat .kc-log{flex:1;overflow-y:auto;padding:20px 18px 8px;display:flex;flex-direction:column;gap:10px}
+#kvchat .kc-log>*{flex-shrink:0}
+#kvchat .kc-row{display:flex;gap:10px;align-items:flex-end}
+#kvchat .kc-avatar{width:30px;height:30px;border-radius:50%;background:var(--kc-ink);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700;flex:none}
+#kvchat .kc-bubble{font-family:Literata,Georgia,serif;background:var(--kc-bot);border-radius:16px 16px 16px 4px;padding:10px 14px;max-width:min(560px,82%);white-space:pre-line}
+#kvchat .kc-me{justify-content:flex-end}#kvchat .kc-me .kc-bubble{background:var(--kc-accent);color:#fff;border-radius:16px 16px 4px 16px;font-family:inherit}
+#kvchat .kc-pills{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin:4px 0 6px 40px}
+#kvchat .kc-pill{font:inherit;font-size:15px;background:#fff;color:var(--kc-accent);border:1px solid var(--kc-accent);border-radius:999px;padding:8px 16px}
+#kvchat .kc-pill.kc-main{background:var(--kc-accent);color:#fff;font-weight:600}
+#kvchat .kc-price,#kvchat .kc-form{margin-left:40px;border:1px solid var(--kc-line);border-radius:14px;padding:16px 18px;max-width:min(520px,calc(100% - 40px));background:#fff}
+#kvchat .kc-form{border-color:var(--kc-soft);padding:16px}
+#kvchat .kc-label{color:var(--kc-muted);font-size:14px;margin:0}
+#kvchat .kc-var{padding:10px 0;border-top:1px solid var(--kc-soft);display:flex;justify-content:space-between;gap:10px}
+#kvchat .kc-eq{font-size:13px;color:var(--kc-muted)}
+#kvchat .kc-note{font-size:13px;color:var(--kc-muted);margin:10px 0 0}
+#kvchat .f{display:grid;gap:10px}#kvchat .f label{font-size:13px;color:var(--kc-muted)}
+#kvchat .f input{width:100%;font:inherit;border:1px solid #d5d9e0;border-radius:8px;padding:10px 12px;margin-top:4px}
+#kvchat .f .up{border:1px dashed #c5cad3;border-radius:8px;padding:14px;text-align:center;font-size:14px;color:var(--kc-muted)}
+#kvchat .f .sb{background:#2fc6f6;color:#fff;border:0;border-radius:8px;padding:12px;font:inherit;font-weight:600}
+#kvchat .kc-composer{display:flex;gap:8px;border-top:1px solid var(--kc-soft);padding:10px 12px;margin:0}
+#kvchat .kc-input{flex:1;font:inherit;font-size:15px;border:0;padding:8px 6px}
+#kvchat .kc-send{font:inherit;font-size:14px;border:1px solid var(--kc-soft);background:#fff;border-radius:10px;padding:6px 14px}
+@media(max-width:560px){#kvchat{margin:0 12px}#kvchat .kc-chat{height:min(780px,calc(100dvh - 8px))}#kvchat .kc-pills,#kvchat .kc-price,#kvchat .kc-form{margin-left:0;max-width:100%}#kvchat .kc-avatar{display:none}}
+ 
+/* ===== стиль «Ночь и янтарь, аккуратнее» — Design.md 23.11 ===== */
+:root{--bg:#FFFFFF;--card:#FFFFFF;--ink:#14213D;--ink2:#37425A;--mute:#666F81;--line:#E5E5E5;--acc:#FCA311;--acc2:#F09A0C;--tint:#E5E5E5;--tintink:#14213D;--dark:#14213D;--dark2:#B9BFCC}
+body{font-family:Manrope,system-ui,sans-serif;background:#fff;color:#14213D}
+h1,h2,h3,.big,.num,.facts b,.big2,.logo,.chip b{font-family:Unbounded,sans-serif;font-weight:500}
+h1{font-size:42px;line-height:1.08;letter-spacing:-.01em;max-width:15ch}
+h2{font-size:32px;line-height:1.12;letter-spacing:-.01em}
+h3{font-size:19px;line-height:1.3}
+.lead{font-size:18px;color:#37425A}
+a{color:#14213D;text-decoration:underline;text-decoration-color:#FCA311;text-underline-offset:4px;text-decoration-thickness:2px}
+a:hover{text-decoration-color:#14213D}
+.btn,.art,.pill,.fab,.ll a{text-decoration:none}
+.btn{background:#FCA311;color:#14213D;border-radius:14px;height:52px;padding:0 26px;font-weight:700;font-size:16px}
+.btn:hover{background:#F09A0C;text-decoration:none}
+.hdr .btn{border-radius:10px;height:42px;font-size:14px;padding:0 16px}
+.hdr{background:#fff;border-bottom:1px solid #E5E5E5}
+.menu,.hdr .tel{color:#37425A}
+.hero{background:#E5E5E5;border-radius:24px;padding:64px 56px;margin-top:24px;margin-bottom:56px;max-width:1200px}
+h2{max-width:none}
+.hero .lead{color:#37425A}
+.facts{border-top:0;padding-top:0;gap:12px;max-width:none}
+.facts>div{background:#fff;border-radius:14px;padding:16px 18px}
+.facts b{font-size:22px;margin-bottom:2px}
+.facts span{color:#37425A}
+.shot{border-radius:20px;background:linear-gradient(160deg,#D3D6DC,#C3C7CF);color:#37425A}
+.chip{border-radius:14px}
+.card{border:1px solid #E5E5E5;border-radius:20px;background:#fff}
+.ico{border-color:#14213D;border-radius:8px}
+.entry{background:#E5E5E5;border-radius:20px}
+.big2{font-size:22px}
+.big{color:#14213D;font-size:64px}
+.num{color:#666F81;font-size:32px}
+.ph{background:#E5E5E5;border-radius:20px;color:#666F81}
+.quote{font-family:Manrope,sans-serif;font-size:20px;color:#14213D}
+.photo{background:#E5E5E5;border-radius:24px}
+.pill{border:1.5px solid #14213D;color:#14213D;border-radius:14px;background:#fff;font-weight:600}
+.pill:hover{border-color:#FCA311}
+.route{border-top:1.5px solid #14213D}
+.route .dot{background:#14213D}
+.art{color:#14213D}
+.art:hover{box-shadow:none;border-color:#14213D}
+.art .t3{color:#666F81}
+.pg,.ct{border-color:#E5E5E5;border-radius:8px}
+summary::after{border-color:#14213D!important}
+details{border-color:#E5E5E5!important}
+.law p{font-family:Manrope,sans-serif;font-size:17px;line-height:1.7}
+.law span{color:#666F81}
+.stars{color:#FCA311}
+.seo{font-family:Manrope,sans-serif;font-size:17px;line-height:1.7;color:#14213D}
+.seo summary{font-family:Manrope,sans-serif;color:#14213D;text-decoration:underline;text-decoration-color:#FCA311;text-underline-offset:4px;text-decoration-thickness:2px}
+.t2{color:#37425A}.t3{color:#666F81}
+.ctaz{background:#E5E5E5}
+.ctahd h2{font-size:32px}
+.ftr{background:#14213D;color:#B9BFCC}
+.fbot{border-color:rgba(185,191,204,.2)}
+.fab{background:#FCA311;color:#14213D;border-radius:14px;font-weight:700}
+.notebar{background:#FEF0D3;color:#14213D}
+@media(max-width:900px){.hero{padding:32px 22px;border-radius:24px}h1{font-size:30px}h2{font-size:26px}.big{font-size:44px}}
+ 
+/* ===== проба 23.11: тёмно-синий как фон чаще; янтарная кнопка только на тёмно-синем ===== */
+.btn{background:#14213D;color:#FFFFFF}
+.btn:hover{background:#22325A}
+.hero .btn,.entry .btn,.photo .btn,.photo .pill{background:#FCA311;color:#14213D;border:0}
+.hero .btn:hover,.entry .btn:hover,.photo .pill:hover{background:#F09A0C}
+.hero{background:#14213D;color:#FFFFFF}
+.hero h1{color:#FFFFFF}
+.hero .lead{color:rgba(255,255,255,.74)}
+.hero a:not(.btn){color:#FFFFFF;text-decoration-color:#FCA311}
+.facts>div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.facts b{color:#FFFFFF}.facts span{color:rgba(255,255,255,.7)}
+.shot{background:linear-gradient(160deg,#24345A,#1A2848);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.6)}
+.entry{background:#14213D;color:#FFFFFF}
+.entry .big2{color:#FFFFFF}.entry .t2{color:rgba(255,255,255,.74)}
+.photo{background:#14213D;color:#FFFFFF}
+.photo h2{color:#FFFFFF}.photo p{color:rgba(255,255,255,.74)}
+.photo .pill{height:52px;padding:0 26px;border-radius:14px;font-weight:700}
+.fab{background:#14213D;color:#FFFFFF}
+.hero .chip,.hero .chip b{color:#14213D}.hero .chip span{color:#37425A}
+ 
+/* ===== проба 2: обложка светлая, карточки приглушённые, текст на янтаре белый ===== */
+.hero{background:#EEF0F3;color:#14213D}
+.hero h1{color:#14213D}
+.hero .lead{color:#37425A}
+.hero a:not(.btn){color:#14213D;text-decoration-color:#FCA311}
+.hero .btn{background:#14213D;color:#FFFFFF}
+.hero .btn:hover{background:#22325A}
+.facts>div{background:#FFFFFF;border:0}
+.facts b{color:#14213D}.facts span{color:#37425A}
+.shot{background:linear-gradient(160deg,#D9DDE4,#C9CED7);border:0;color:#37425A}
+.card,.art{background:#F4F5F7;border:0}
+.art:hover{background:#ECEEF2}
+.pg,.ct{background:#F4F5F7;border:0}
+.entry .btn,.photo .pill{color:#14213D}
+ 
+/* ===== проба 3: все карточки приглушённые, FAQ и закон — карточками ===== */
+.chat{background:#fff}
+.faq{max-width:880px;display:flex;flex-direction:column;gap:10px}
+.faq details{background:#F4F5F7;border:0!important;border-radius:16px;padding:0 24px}
+.faq details[open]{background:#EEF0F3}
+.faq summary{font-family:Manrope,sans-serif;font-weight:700;font-size:17px;color:#14213D;padding:22px 52px 22px 0}
+.faq summary::after{border:0!important;width:30px;height:30px;border-radius:50%;background:#14213D;transform:none!important;top:18px!important;right:0;
+ background-image:linear-gradient(#fff,#fff),linear-gradient(#fff,#fff);background-size:12px 2px,2px 12px;background-position:center;background-repeat:no-repeat}
+.faq details[open] summary::after{background-size:12px 2px,0 0}
+.faq details p{color:#37425A;font-size:16px;line-height:1.7;padding:0 52px 24px 0;max-width:70ch}
+.ask{max-width:880px}
+.law2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lw{background:#F4F5F7;border-radius:16px;padding:22px 24px}
+.lw .norm{display:inline-block;font-size:13px;font-weight:700;color:#14213D;background:#FFFFFF;border-radius:8px;padding:4px 10px;margin-bottom:12px}
+.lw p{margin:0;font-size:17px;line-height:1.5;font-weight:600;color:#14213D}
+@media(max-width:900px){.law2{grid-template-columns:1fr}}
+</style></head><body><div class="notebar"><div class="w">Превью T2 · ДТП · проба 3: все карточки приглушённые, FAQ и «Что говорит закон» — карточками, текст на янтаре тёмный · подписи над блоками: общий / изменено / новое · чат — макет в его реальных размерах и своих цветах, переключатель «Начало / Цена / Форма» только для превью · фото, отзывы и страницы образца — заглушки</div></div>
+ 
+<header class="hdr"><div class="w">
+<div class="logo">КВ-Техно</div>
+<nav class="menu"><span>Экспертиза</span><span>Оценка</span><span>Бизнесу</span><span>Цены</span><span>О компании</span></nav>
+<div class="sp"></div><div class="tel">+7 495 822 32 02</div><a class="btn" href="#chat">Узнать стоимость</a>
+</div></header>
+ 
+<main>
+<section class="w hero">
+ <div class="mark" data-m="Обложка · изменено: живое фото вместо документа, факты без повторов">
+  <h1>Независимая экспертиза и оценка ущерба автомобиля после ДТП</h1>
+  <p class="lead">Эксперт осмотрит машину, в том числе скрытые повреждения, и посчитает, сколько можно потребовать со страховой и виновника.</p>
+  <div class="acts"><a class="btn" href="#chat">Узнать стоимость</a><a href="#photo">Сначала показать фото эксперту</a></div>
+  <div class="facts">
+   <div><b>Гарантия</b><span>приёма заключения в суде</span></div>
+   <div><b>100+</b><span>экспертиз в месяц</span></div>
+   <div><b>★ 5,0</b><span>на Яндекс Картах, 78 отзывов</span></div>
+  </div>
+ </div>
+ <div class="heroimg">
+  <div class="shot">[фото: эксперт на осмотре в сервисе — машина на подъёмнике, снят бампер, дневной свет; своё, со съёмки]</div>
+  <div class="chip"><b>Скрытые повреждения</b><span>осматриваем под бампером и на подъёмнике</span></div>
+ </div>
+</section>
+ 
+<section class="sec w mark shared" data-m="Преимущества ×4 · общий · изменено: «почему мы», без повторов с «Что получаете»">
+ <div class="ben">
+  <div class="card"><div class="ico"></div><h3>Эксперт, а не фотограф</h3><p>На осмотр приезжает эксперт-техник и сам решает, что проверить.</p></div>
+  <div class="card"><div class="ico"></div><h3>Любой транспорт</h3><p>Легковые, мотоциклы, грузовики, автобусы и спецтехника.</p></div>
+  <div class="card"><div class="ico"></div><h3>Для людей и компаний</h3><p>Договор, оплата по счёту и закрывающие документы для организаций.</p></div>
+  <div class="card"><div class="ico"></div><h3>Выезд по Москве и области</h3><p>Ежедневно 9:00–20:00. В пределах МКАД выезд входит в стоимость.</p></div>
+ </div>
+</section>
+ 
+<section class="sec w mark" data-m="Варианты заключения · изменено: без итоговых сумм, вход — выезд и осмотр">
+ <h2>Варианты заключения</h2>
+ <div class="var">
+  <div class="card"><h3>Для страховой</h3><p class="t2">Проверяем расчёт страховой по Единой методике Банка России — когда выплата по ОСАГО кажется заниженной.</p></div>
+  <div class="card"><h3>Для виновника</h3><p class="t2">Считаем ремонт по рыночным ценам на новые детали — чтобы требовать разницу сверх ОСАГО.</p></div>
+  <div class="card"><h3>Для страховой и виновника</h3><p class="t2">Два заключения, когда спор с обоими. Осмотр один, документы разные.</p></div>
+ </div>
+ <div class="entry">
+  <div><p class="big2">Начинаете с выезда и осмотра — 6 000 ₽</p><p class="t2">Эксперт считает ущерб по обеим методикам и называет обе суммы. Какое заключение нужно, решаете после; остальное — при выдаче заключения.</p></div>
+  <a class="btn" href="#chat">Узнать стоимость для своей машины</a>
+ </div>
+ <p class="t3" style="margin-top:16px">Легковой автомобиль в пределах МКАД. Другие машины и услуги — на странице <a href="/prices">«Цены»</a>.</p>
+</section>
+ 
+<section class="sec w mark shared" data-m="Цифра + 3 шага · общий">
+ <div class="ss">
+  <div><div class="big">75 %</div><p class="t2" style="margin-top:16px;max-width:24ch">дел решаются без суда: страховая или виновник платят после заключения и претензии</p></div>
+  <div class="steps3">
+   <div><div class="num">1</div><h3>Ситуация в чате</h3><p>Выбираете, что случилось, — видите стоимость и порядок оплаты.</p></div>
+   <div><div class="num">2</div><h3>Выезд и осмотр</h3><p>Эксперт приезжает в выбранное время и фиксирует все повреждения.</p></div>
+   <div><div class="num">3</div><h3>Заключение</h3><p>Документ для претензии и суда. Суммы — после расчёта.</p></div>
+  </div>
+ </div>
+</section>
+ 
+<section class="sec w mark" data-m="Что получаете · только результат работы">
+ <h2>Что получаете</h2>
+ <div class="get">
+  <div><div class="ico"></div><h3>Акт осмотра</h3><p>Все повреждения, в том числе скрытые</p></div>
+  <div><div class="ico"></div><h3>Фототаблица</h3><p>Снимки по методике, в приложении к заключению</p></div>
+  <div><div class="ico"></div><h3>Две суммы</h3><p>По ОСАГО и по рыночным ценам</p></div>
+  <div><div class="ico"></div><h3>Заключение за 5 дней</h3><p>Рабочих, после осмотра. Электронная копия входит</p></div>
+ </div>
+ <p class="prep"><b style="font-weight:500;color:var(--ink)">Что подготовить:</b> СТС, документ о ДТП и расчёт страховой, если он уже есть.</p>
+</section>
+ 
+<section class="sec w mark shared" data-m="Эксперт · общий">
+ <div class="exp">
+  <div class="ph">фото 1:1</div>
+  <div><h3 style="font-size:24px">Виктор Канушин</h3><p class="t2">Эксперт-техник, руководитель КВ-Техно · реестр Минюста № 4126 · 17 лет в экспертизе, 7 — в страховых компаниях</p>
+  <p class="quote">«Считаю по методикам и подписываю своим именем. Заключение должно устоять в суде.»</p><a href="/about-company">О компании</a></div>
+ </div>
+</section>
+ 
+<section class="sec w" id="photo">
+ <div class="photo mark" data-m="Проверка по фото">
+  <div><h2 style="margin:0">Проверка по фото</h2><p>Пришлите фото машины целиком и расчёт страховой — эксперт бесплатно скажет, нужен ли осмотр. Ответ на следующий рабочий день.</p></div>
+  <a class="pill" href="#chat">Показать фото эксперту</a>
+ </div>
+</section>
+ 
+<section class="sec w mark new" data-m="Как получить возмещение · новое · Tilda «Этапы»">
+ <h2>Как получить возмещение</h2>
+ <div class="route">
+  <div><div class="dot"></div><h3>Страховая</h3><p>Выплачивает деньги или выдаёт направление на ремонт. С направлением покажите машину сервису.</p></div>
+  <div><div class="dot"></div><h3>Экспертиза</h3><p>Если выплаты мало на ремонт — эксперт считает ущерб по ОСАГО и по рынку.</p></div>
+  <div><div class="dot"></div><h3>Претензия</h3><p>Страховой — если спор по ОСАГО, виновнику — разница до рыночной цены ремонта.</p></div>
+  <div><div class="dot"></div><h3>Финуполномоченный или суд</h3><p>Со страховой — сначала финансовый уполномоченный, с виновником — сразу суд.</p></div>
+ </div>
+ <div style="margin-top:48px"><a class="btn" href="#chat">Начать с осмотра</a></div>
+</section>
+ 
+<section class="sec w mark new" data-m="Статьи · отдельный блок сразу после этапов · Tilda «Карточки»">
+ <h2>Подробнее о каждом шаге</h2>
+ <div class="arts">
+  <a class="card art" href="#"><span class="t3">Страховая</span><h3>Страховая насчитала мало по ОСАГО: что делать</h3></a>
+  <a class="card art" href="#"><span class="t3">Экспертиза</span><h3>Как проходит независимая экспертиза после ДТП</h3></a>
+  <a class="card art" href="#"><span class="t3">Претензия</span><h3>Претензия и суд со страховой по ОСАГО</h3></a>
+  <a class="card art" href="#"><span class="t3">Виновник</span><h3>Возмещение ущерба после ДТП без учёта износа</h3></a>
+  <a class="card art" href="#"><span class="t3">Оформление</span><h3>Как описать обстоятельства ДТП в извещении</h3></a>
+  <a class="card art" href="#"><span class="t3">Без полиса</span><h3>ДТП без ОСАГО у виновника: как получить ущерб</h3></a>
+ </div>
+</section>
+ 
+<section class="sec w mark shared" data-m="Образец заключения · общий, готовый блок">
+ <h2>Образец заключения</h2>
+ <div class="pages"><div class="pg">стр. 1 · титул</div><div class="pg">акт осмотра</div><div class="pg">фототаблица</div><div class="pg">расчёт</div><div class="pg">выводы</div></div>
+ <p class="t2" style="margin-top:24px">65 страниц в оригинале. Листайте фрагменты: осмотр, расчёт, выводы.</p>
+</section>
+ 
+<section class="sec w mark shared" data-m="Сертификаты и реестр · общий, готовый блок">
+ <h2>Сертификаты и реестр</h2>
+ <div class="certs"><div class="ct">выписка из реестра № 4126</div><div class="ct">AudaPadWeb</div><div class="ct">обстоятельства ДТП</div><div class="ct">стоимость ремонта</div><div class="ct">трасология</div><div class="ct">техсостояние</div></div>
+</section>
+ 
+<section class="sec w mark" data-m="Частые вопросы · изменено: полные ответы, без лишних цен">
+ <h2>Частые вопросы</h2>
+ <div class="faq">
+  <details open><summary>Стоит ли делать независимую экспертизу, если страховая уже насчитала?</summary><p>Да, в двух случаях. Если страховая могла не учесть детали или скрытые повреждения, заключение по ОСАГО покажет, сколько она должна доплатить. Если выплаты мало на ремонт, заключение по рынку нужно, чтобы требовать разницу с виновника. Когда повреждены одна-две детали и всё видимое учтено, пересчёт по ОСАГО обычно даёт ту же сумму — тогда подойдёт перерасчёт калькуляции страховой на рыночные цены, по документам.</p></details>
+  <details><summary>Когда обращаться за экспертизой: до решения страховой или после?</summary><p>После осмотра страховой и до ремонта. Удобнее всего осматривать, когда машину ставят в ремонт: скрытые повреждения видны, а за разбор в сервисе отдельно платить не нужно. Письменное заключение заказывайте после решения страховой: пока деньги не пришли и соглашение не подписано, она вправе выдать направление на ремонт вместо выплаты.</p></details>
+  <details><summary>Подписал соглашение или страховая уже перевела деньги — есть ли смысл?</summary><p>Если соглашение подписано, со страховой сумма закрыта, а разницу до рыночной стоимости ремонта можно требовать с виновника — для этого нужно заключение по рынку. Если страховая перевела сумму без соглашения и вы с ней не согласны, возвращать деньги не нужно: закажите экспертизу и направьте претензию на доплату.</p></details>
+  <details><summary>Где осматривать машину и можно ли сначала по фото?</summary><p>Сначала пришлите фото — эксперт бесплатно скажет, есть ли признаки скрытых повреждений и где лучше осматривать; ответ — на следующий рабочий день. Видимые повреждения осматриваем у дома или на парковке, скрытые — в сервисе, где можно снять бампер или обшивку и поднять машину на подъёмник; удобнее всего там, где машину будут ремонтировать. Эксперт снимает только легкосъёмные накладки, бампер и обшивку снимает сервис — его работы оплачиваются отдельно. Можно осмотреть в нашем сервисе-партнёре: это отдельная организация, за ремонт отвечает она.</p></details>
+  <details><summary>Нужно ли звать виновника на осмотр?</summary><p>Это по желанию. Если виновник и страховая заранее извещены о дате и месте осмотра, в суде им сложнее спорить с перечнем повреждений. Телеграмму отправим сами: за 3 дня до осмотра, если виновник зарегистрирован в том же регионе, где пройдёт осмотр, и за 5 дней — если в другом.</p></details>
+  <details><summary>Ущерб больше 400 000 ₽ — что делать?</summary><p>По ОСАГО страховая платит до 400 000 ₽. Остаток до рыночной стоимости ремонта требуют с виновника — для этого нужно заключение по рынку. Если машину признали тотальной, к нему добавляют расчёт годных остатков.</p></details>
+  <details><summary>Сколько делается экспертиза после ДТП?</summary><p>Осмотр занимает до 45 минут. Заключение — в течение 5 рабочих дней после осмотра; как только готов расчёт, сразу сообщаем результат. Если нужно быстрее, договоримся о срочной экспертизе.</p></details>
+  <details><summary>Кто оплачивает независимую экспертизу при ДТП?</summary><p>Экспертизу оплачивает заказчик, в два этапа: при выезде и осмотре и при выдаче заключения. Эти расходы включают в претензию к страховой или требование к виновнику и взыскивают вместе с ущербом. Для суда сохраните договор и чек — в чеке указан номер договора.</p></details>
+  <details><summary>Примут ли заключение в суде?</summary><p>Да, даём гарантию приёма заключения в суде. Заключение готовит эксперт-техник из государственного реестра № 4126 по методикам Минюста и Банка России. Его используют в суде и у финансового уполномоченного.</p></details>
+ </div>
+ <div class="ask"><p>Не нашли свой вопрос? Задайте его в чате — ответит эксперт.</p><a class="btn" href="#chat">Задать вопрос</a></div>
+</section>
+ 
+<section class="sec w mark" data-m="Что говорит закон · проверка юриста">
+ <h2>Что говорит закон</h2>
+ <div class="law2"><div class="lw"><span class="norm">Положение Банка России № 755-П</span><p>Выплату по ОСАГО считают по Единой методике, с износом деталей.</p></div><div class="lw"><span class="norm">ст. 15, 1064, 1072 ГК РФ · Пленум ВС № 31, п. 63–65</span><p>Разницу до реальной стоимости ремонта возмещает виновник.</p></div><div class="lw"><span class="norm">ст. 12 Закона об ОСАГО</span><p>Потерпевший вправе провести независимую экспертизу.</p></div><div class="lw"><span class="norm">п. 14 ст. 12 Закона об ОСАГО</span><p>Стоимость экспертизы входит в убытки, которые возмещает страховая.</p></div></div>
+</section>
+ 
+<section class="sec w mark shared" data-m="Отзывы · общий, готовый блок">
+ <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:48px"><h2 style="margin:0">Отзывы</h2><a href="#">Все отзывы на Яндекс Картах</a></div>
+ <div class="rev">
+  <div class="card"><div class="stars">★★★★★</div><p>[текст отзыва дословно с Яндекс Карт]</p><p class="t3" style="margin-top:24px">Ольга Комарова · 07.02.2025</p></div>
+  <div class="card"><div class="stars">★★★★★</div><p>[текст отзыва дословно с Яндекс Карт]</p><p class="t3" style="margin-top:24px">Александр П. · 12.03.2025</p></div>
+  <div class="card"><div class="stars">★★★★★</div><p>[текст отзыва дословно с Яндекс Карт]</p><p class="t3" style="margin-top:24px">Анастасия · 12.08.2025</p></div>
+ </div>
+</section>
+ 
+<section class="sec w mark" data-m="Смежные услуги · отдельный блок · Tilda «Карточки»">
+ <h2>Смежные услуги</h2>
+ <div class="var">
+  <a class="card art" href="#"><h3>Утрата товарной стоимости</h3><p class="t2">Сколько машина потеряла в цене после ДТП</p></a>
+  <a class="card art" href="#"><h3>Качество ремонта</h3><p class="t2">Если ремонт по ОСАГО сделали плохо</p></a>
+  <a class="card art" href="#"><h3>Ущерб без ДТП</h3><p class="t2">Упало дерево, яма, вандализм</p></a>
+ </div>
+ <p style="margin-top:24px"><a href="/ekspertiza-avtomobiley">Все услуги по автомобилям</a></p>
+</section>
+ 
+<section class="sec w mark" data-m="SEO-текст · 2 абзаца видны, остальное «Читать дальше»">
+ <h2>Независимая экспертиза автомобиля после ДТП в Москве</h2>
+ <div class="seo">
+  <p>Независимая экспертиза автомобиля после ДТП нужна, когда выплаты по ОСАГО мало на ремонт или ущерб требуют с виновника. Страховая считает ущерб по Единой методике: цены из справочников, детали — с учётом износа, поэтому выплата обычно меньше того, что выставляет сервис.</p>
+  <p>Оценка ущерба автомобиля после ДТП начинается с осмотра. Независимый эксперт приезжает во двор, на стоянку или в сервис и фиксирует повреждения — видимые и скрытые под бампером и обшивкой.</p>
+  <details><summary>Читать дальше</summary>
+   <p>После осмотра эксперт считает ущерб по двум методикам: по ОСАГО — чтобы проверить выплату страховой, и по рыночным ценам — для требования к виновнику. Вы получаете обе суммы и решаете, какое заключение нужно. В заключении — акт осмотра, фототаблица, расчёт и выводы, подпись эксперта-техника из реестра № 4126.</p>
+   <p>Автоэкспертиза после аварии проходит по Москве и Московской области — для легковых, мотоциклов, грузовиков, автобусов и спецтехники, для частных клиентов и организаций. С заключением направляют претензию в страховую или виновнику, а если платить отказываются — идут в суд.</p>
+  </details>
+ </div>
+</section>
+ 
+<section class="ctaz mark shared" id="chat" data-m="CTA с чатом · общий подвал · 3 блока Tilda: текст → чат (2×T123) → текст">
+ <div class="w">
+  <div class="ctahd">
+   <h2>Узнать стоимость</h2>
+   <p class="t2">Ответьте на несколько вопросов — покажем цену для вашей машины и порядок оплаты. Без звонка, личные данные не нужны.</p>
+  </div>
+ </div>
+ <div id="kvchat"><section class="kc-chat" aria-label="Расчёт стоимости">
+  <header class="kc-head"><span class="kc-dot"></span><div><strong>КВ-Техно</strong><br><span>отвечает сразу</span></div>
+   <span class="kc-switch"><button type="button" data-s="a" class="on">Начало</button><button type="button" data-s="b">Цена</button><button type="button" data-s="c">Форма</button></span>
+   <button class="kc-restart" type="button">Начать заново</button></header>
+  <div class="kc-log" id="kclog"></div>
+  <form class="kc-composer" onsubmit="return false"><input class="kc-input" placeholder="Напишите вопрос…"><button class="kc-send" type="button">Отправить</button></form>
+ </section></div>
+ <div class="w"><p class="ctaph">Удобнее голосом — <a href="tel:+74958223202">+7 495 822 32 02</a>, пн–чт 9:00–18:00, пт 9:00–17:00</p></div>
+</section>
+</main>
+ 
+<footer class="ftr mark shared" data-m="Подвал · общий"><div class="w">
+ <div class="fcols">
+  <div><b>Экспертиза</b><span>После ДТП</span><span>Качество ремонта</span><span>Залив</span><span>Рецензия</span><span>Для суда</span></div>
+  <div><b>Оценка</b><span>Автомобиль</span><span>Для наследства</span><span>Для суда</span><span>Техника и оборудование</span></div>
+  <div><b>Компания</b><span>О компании</span><span>Примеры работ</span><span>Публикации</span><span>Гарантии</span><span>Оплата и доставка</span><span>Работа у нас</span></div>
+  <div><b>Контакты</b><span>Локомотивный проезд, 21с5, офис 605, Москва</span><span style="color:#fff">+7 495 822 32 02</span><span>start@kv-techno.ru</span><span>Офис пн–чт 9:00–18:00, пт 9:00–17:00</span><span>Выезд ежедневно 9:00–20:00 по записи</span></div>
+ </div>
+ <div class="fbot">★ 5,0 · 78 отзывов на Яндекс Картах · реестр экспертов-техников № 4126<br>ООО «КВ-Техно» · ОГРН 1057747551180 · ИНН 7733547608 · Политика конфиденциальности<br>Цены носят информационный характер и не являются публичной офертой · © 2021–2026</div>
+</div></footer>
+<a class="fab" href="#chat">Узнать стоимость</a>
+<script>
+(function(){
+const B=(t)=>'<div class="kc-row"><div class="kc-avatar">КВ</div><div class="kc-bubble">'+t+'</div></div>';
+const M=(t)=>'<div class="kc-row kc-me"><div class="kc-bubble">'+t+'</div></div>';
+const P=(a,m)=>'<div class="kc-pills">'+a.map((x,i)=>'<button class="kc-pill'+(m&&i==0?' kc-main':'')+'" type="button">'+x+'</button>').join('')+'</div>';
+const intro=B('Здравствуйте! Это КВ-Техно — независимая экспертиза и оценка ущерба. Посчитаем стоимость за пару минут, контакты для этого не нужны.\nВы обращаетесь от организации или для себя?');
+const S={
+a:intro+P(['От организации','Для себя']),
+b:intro+M('Для себя')+B('Что у вас случилось?')+M('ДТП с другой машиной')+B('Страховая уже приняла решение?')+M('Выплатила, но мало')+B('Какая марка?')+M('Kia Rio, 2019')+B('Выезд и осмотр — заключение выберете после осмотра.')+'<div class="kc-price"><p class="kc-label">Экспертиза после ДТП</p><p class="kc-note">Заключение выберете после осмотра</p><div class="kc-var"><span>По рынку</span><b>12 000 ₽</b></div><div class="kc-eq">6 000 ₽ при выезде + 6 000 ₽ при выдаче заключения</div><div class="kc-var"><span>По ОСАГО</span><b>12 000 ₽</b></div><div class="kc-var"><span>Два заключения</span><b>18 000 ₽</b></div><p class="kc-note">Если заключение не понадобится — заплатите только за выезд и осмотр.</p></div>'+P(['Оформить заявку','Сначала показать фото эксперту','Подробнее об услуге']),
+c:intro+M('Для себя')+B('…')+B('Последний шаг — контакты. Менеджер перезвонит и подтвердит время осмотра.')+'<div class="kc-form"><div class="f"><label>Имя<input></label><label>Телефон*<input></label><label>Почта*<input></label><label>На кого оформить договор?*<input placeholder="ФИО заказчика"></label><div class="up">Фото и документы — перетащите файлы</div><button class="sb" type="button">Отправить</button></div></div>'+P(['Продолжить чат'],1)
+};
+const log=document.getElementById('kclog');
+function go(k){log.innerHTML=S[k];log.scrollTop=k=='a'?0:log.scrollHeight;document.querySelectorAll('.kc-switch button').forEach(b=>b.classList.toggle('on',b.dataset.s==k));}
+document.querySelectorAll('.kc-switch button').forEach(b=>b.onclick=()=>go(b.dataset.s));go('a');
+})();
+</script></body></html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>КВ-Техно · образец шапки v2 · 25.11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Unbounded;src:url(U.ttf);font-weight:400 600}
+@font-face{font-family:Manrope;src:url(M.ttf);font-weight:400 700}
+:root{
+  --navy:#14213D; --amber:#FCA311; --line:#E5E5E5; --field:#EEF0F3; --soft:#F4F5F7;
+  --ink2:#37425A; --ink3:#666F81; --ink4:#B9BFCC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#DADDE3;font-family:Manrope,sans-serif;color:var(--navy);padding:40px 0 80px}
+a{color:inherit;text-decoration:none}
+.note{max-width:1440px;margin:56px auto 16px;padding:0 15px;font:500 14px/1.5 Manrope;color:var(--ink2)}
+.note b{font-weight:600;color:var(--navy)}
+.frame{width:1440px;margin:0 auto;background:#fff;position:relative;overflow:hidden}
+.frame.tall{height:720px}
+.frame .page{padding:48px 15px;color:var(--ink4);font:500 14px Manrope}
+
+/* ряд 1 */
+.r1{height:52px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 15px}
+.r1 nav{display:flex;gap:28px}
+.r1 nav a{font:500 14px/1 Manrope;color:var(--ink3)}
+.r1 .sp{flex:1}
+.r1 .tel{font:600 15px/1 Manrope;color:var(--navy);margin-right:28px}
+.btn-dark{height:40px;padding:0 24px;border-radius:10px;background:var(--navy);color:#fff;font:500 14px/40px Unbounded;display:inline-block}
+.r1 .btn-dark{height:38px;line-height:38px;font-size:14px;padding:0 26px;border-radius:10px}
+
+/* ряд 2: логотип, каталог, поиск */
+.r2{height:104px;display:flex;align-items:center;gap:16px;padding:0 15px}
+.logo{display:flex;align-items:center;gap:10px;width:196px;flex:none}
+.logo svg{width:44px;height:44px}
+.logo .n{font:500 21px/1 Unbounded;letter-spacing:.01em}
+.logo .s{font:500 11px/1.2 Manrope;color:var(--ink2);margin-top:5px}
+.cat{height:52px;padding:0 28px 0 22px;border-radius:12px;background:var(--field);display:flex;align-items:center;gap:12px;font:500 15px/1 Unbounded;flex:none}
+.cat.on{background:var(--line)}
+.cat:hover{background:var(--line)}
+.cat svg{width:20px;height:20px}
+.search{flex:1;height:52px;border-radius:12px;background:#fff;border:1.5px solid var(--ink4);display:flex;align-items:center;padding:0 6px 0 20px}
+.search span{flex:1;font:500 16px Manrope;color:var(--ink3)}
+.search i{width:40px;height:36px;border-radius:8px;display:grid;place-items:center}
+.search i svg{width:20px;height:20px}
+
+/* ряд 3: разделы */
+.r3{height:56px;display:flex;align-items:center;gap:32px;padding:0 15px;border-bottom:1px solid var(--line)}
+.r3 a{font:400 16px/1 Unbounded;color:var(--navy);position:relative;height:56px;display:flex;align-items:center}
+.r3 a.open::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--navy)}
+.r3 .sp{flex:1}
+
+/* выпадающий список */
+.drop{position:absolute;width:300px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(20,33,61,.12),0 0 0 1px rgba(20,33,61,.04);padding:10px}
+.drop a{display:block;font:500 15px/1 Unbounded;padding:13px 12px;border-radius:8px;color:var(--navy)}
+.drop a.h{background:var(--soft)}
+.drop a.all{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 8px 8px;padding-top:17px;color:var(--ink2)}
+
+/* каталог */
+.catalog{border-bottom:1px solid var(--line);padding:32px 15px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px}
+.catalog h4{font:500 16px/1.3 Unbounded;margin-bottom:18px}
+.catalog a{display:block;font:400 15px/1.3 Unbounded;color:var(--ink2);margin-bottom:14px}
+.catalog a:hover{color:var(--navy)}
+
+/* телефон */
+.phones{display:flex;gap:40px;justify-content:center;flex-wrap:wrap}
+.ph{width:360px;height:780px;background:#fff;position:relative;overflow:hidden;border-radius:28px;box-shadow:0 0 0 10px #1c2333}
+.ph .cap{position:absolute;top:-34px;left:0;font:600 13px Manrope;color:var(--ink2)}
+.wrap{position:relative}
+.mtop{height:64px;display:flex;align-items:center;padding:0 12px 0 16px;border-bottom:1px solid var(--line)}
+.mtop .logo{width:auto}
+.mtop .logo svg{width:36px;height:36px}
+.mtop .logo .n{font-size:17px}
+.mtop .logo .s{font-size:9px;margin-top:3px}
+.mtop .sp{flex:1}
+.ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:68px;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:6px}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font:600 11px Manrope;color:var(--ink2)}
+.tabbar a svg{width:22px;height:22px}
+.tabbar a.act{color:var(--navy)}
+.tabbar a.cta svg{background:var(--navy);border-radius:8px;padding:4px;width:30px;height:30px;stroke:#fff}
+.mbody{padding:16px 16px 90px;height:calc(100% - 64px);overflow:hidden}
+.mhero{padding:28px 0}
+.mhero h1{font:500 24px/1.25 Unbounded;margin-bottom:12px}
+.mhero p{font:400 17px/1.5 Manrope;color:var(--ink2)}
+.msearch{height:48px;border-radius:12px;background:var(--field);display:flex;align-items:center;gap:10px;padding:0 16px;font:500 16px Manrope;color:var(--ink3);margin-bottom:20px}
+.msearch svg{width:20px;height:20px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:24px}
+.tile{height:92px;border-radius:14px;background:var(--soft);padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.tile svg{width:26px;height:26px}
+.tile span{font:500 14px/1.2 Unbounded}
+.list{border-radius:14px;background:var(--soft);padding:0 16px;margin-bottom:24px}
+.list a{height:52px;display:flex;align-items:center;justify-content:space-between;font:500 16px Manrope;border-bottom:1px solid var(--line)}
+.list a:last-child{border-bottom:0}
+.list a svg{width:16px;height:16px;stroke:var(--ink4)}
+.mcall{display:flex;flex-direction:column;gap:10px}
+.mcall .btn-dark{width:100%;height:52px;line-height:52px;text-align:center;font-size:15px;border-radius:12px}
+.mcall .tel{text-align:center;font:600 17px Manrope;padding:6px}
+svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* спецификация */
+.spec{max-width:1440px;margin:24px auto 0;background:#fff;padding:32px 40px;font:400 15px/1.55 Manrope;color:var(--ink2)}
+.spec h3{font:500 18px Unbounded;color:var(--navy);margin:22px 0 10px}
+.spec h3:first-child{margin-top:0}
+.spec table{border-collapse:collapse;width:100%}
+.spec td,.spec th{border-bottom:1px solid var(--line);padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+.spec th{font-weight:600;color:var(--navy)}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:1px solid #0001}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="gear" viewBox="0 0 48 48"><path d="M24 4l3 5 6-2 1 6 6 1-2 6 5 3-5 3 2 6-6 1-1 6-6-2-3 5-3-5-6 2-1-6-6-1 2-6-5-3 5-3-2-6 6-1 1-6 6 2z" fill="#6B2BD9" stroke="none"/><circle cx="24" cy="24" r="7" fill="#fff" stroke="none"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="17.5" cy="16.5" r="3"/><path d="M20 19l2 2"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="srch" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M3 16v-4l2-5h14l2 5v4z"/><path d="M3 12h18"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></symbol>
+  <symbol id="scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></symbol>
+  <symbol id="case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M5 5h14v10H10l-5 4z"/></symbol>
+  <symbol id="rub" viewBox="0 0 24 24"><path d="M9 20V4h5a4 4 0 010 8H7M7 16h7"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></symbol>
+</svg>
+
+<!-- ============ ДЕСКТОП: ЗАКРЫТО ============ -->
+<p class="note"><b>1 · 1440, закрыто.</b> Порядок внимания: тёмная кнопка «Узнать стоимость» → серая кнопка каталога → белое поле поиска с рамкой → разделы → тихий служебный ряд. Серой заливки в шапке одна — у кнопки каталога.</p>
+<div class="frame">
+  <div class="r1">
+    <nav><a>О компании</a><a>Документы</a><a>Отзывы</a><a>Примеры работ</a><a>Блог</a><a>Оплата и гарантии</a><a>Контакты</a></nav>
+    <div class="sp"></div><a class="tel">+7 495 822 32 02</a><a class="btn-dark">Узнать стоимость</a>
+  </div>
+  <div class="r2">
+    <div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div>
+    <a class="cat"><svg><use href="#menu"/></svg>Экспертиза и оценка</a>
+    <div class="search"><span>Найти услугу</span><i><svg><use href="#srch"/></svg></i></div>
+  </div>
+  <div class="r3"><a>Автомобиль</a><a>Квартира</a><a>Наследство</a><a>Суд</a><a>Компаниям и ИП</a><a>Юристы</a><a>Цены</a></div>
+  <div class="page">страница…</div>
+</div>
+
+<!-- ============ ДЕСКТОП: АВТОМОБИЛЬ ============ -->
+<p class="note"><b>2 · 1440, открыт «Автомобиль».</b> Каждый пункт — одна строка. Последняя строка — «Все услуги» тоном светлее, отделена линией. Наведение — фон #F4F5F7.</p>
+<div class="frame" style="height:520px">
+  <div class="r1">
+    <nav><a>О компании</a><a>Документы</a><a>Отзывы</a><a>Примеры работ</a><a>Блог</a><a>Оплата и гарантии</a><a>Контакты</a></nav>
+    <div class="sp"></div><a class="tel">+7 495 822 32 02</a><a class="btn-dark">Узнать стоимость</a>
+  </div>
+  <div class="r2">
+    <div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div>
+    <a class="cat"><svg><use href="#menu"/></svg>Экспертиза и оценка</a>
+    <div class="search"><span>Найти услугу</span><i><svg><use href="#srch"/></svg></i></div>
+  </div>
+  <div class="r3"><a class="open">Автомобиль</a><a>Квартира</a><a>Наследство</a><a>Суд</a><a>Компаниям и ИП</a><a>Юристы</a><a>Цены</a></div>
+  <div class="drop" style="left:15px;top:220px">
+    <a>ДТП</a><a class="h">Упало дерево, яма</a><a>Плохо отремонтировали</a><a>Рыночная стоимость</a><a>Утрата стоимости</a><a class="all">Все услуги</a>
+  </div>
+</div>
+
+<!-- ============ ДЕСКТОП: КАТАЛОГ ============ -->
+<p class="note"><b>3 · 1440, открыт каталог.</b> 4 колонки вместо 5 (юристы ушли в ряд разделов) — колонки шире, переносов нет. Заголовок колонки 500 тёмный, пункты 400 серо-синие: видно, где группа, где ссылка.</p>
+<div class="frame">
+  <div class="r1">
+    <nav><a>О компании</a><a>Документы</a><a>Отзывы</a><a>Примеры работ</a><a>Блог</a><a>Оплата и гарантии</a><a>Контакты</a></nav>
+    <div class="sp"></div><a class="tel">+7 495 822 32 02</a><a class="btn-dark">Узнать стоимость</a>
+  </div>
+  <div class="r2">
+    <div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div>
+    <a class="cat on"><svg><use href="#x"/></svg>Экспертиза и оценка</a>
+    <div class="search"><span>Найти услугу</span><i><svg><use href="#srch"/></svg></i></div>
+  </div>
+  <div class="catalog">
+    <div><h4>Экспертиза</h4><a>Для страховой</a><a>Для суда</a><a>Спор с автосервисом</a><a>Залив квартиры</a><a>Грузовики и техника</a><a>Оборудование</a></div>
+    <div><h4>Оценка</h4><a>Ущерб</a><a>Для наследства</a><a>Для суда и раздела</a><a>Банкротство</a><a>Транспорт</a><a>Оборудование</a><a>Доли и акции</a><a>Оружие</a></div>
+    <div><h4>Виды экспертиз</h4><a>Автотехническая</a><a>Трасологическая</a><a>Покраска кузова</a><a>Двигатель</a><a>Коробка передач</a><a>Рулевая рейка</a></div>
+    <div><h4>Рецензии</h4><a>На экспертизу</a><a>На отчёт об оценке</a></div>
+  </div>
+  <div class="page">страница…</div>
+</div>
+
+<!-- ============ ТЕЛЕФОН ============ -->
+<p class="note" style="margin-top:72px"><b>4 · 360, телефон.</b> Бургера ME500A нет: на телефоне ME500A скрыт. Сверху тонкая полоса (логотип + поиск), снизу постоянная панель ME503. «Меню» ведёт на страницу <b>/menu</b>: поиск, плитки разделов, список, звонок. Плитка сразу открывает страницу раздела — без вложенных списков.</p>
+<div class="phones" style="margin-top:44px">
+
+  <div class="wrap"><div class="ph">
+    <div class="mtop"><div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div><div class="sp"></div><a class="ico"><svg><use href="#srch"/></svg></a></div>
+    <div class="mbody"><div class="mhero"><h1>Независимая экспертиза автомобиля после ДТП</h1><p>Страница услуги. Шапка тонкая, всё меню — в нижней панели.</p></div></div>
+    <div class="tabbar"><a><svg><use href="#phone"/></svg>Позвонить</a><a class="cta"><svg><use href="#chat"/></svg>Стоимость</a><a><svg><use href="#rub"/></svg>Цены</a><a><svg><use href="#grid"/></svg>Меню</a></div>
+  </div><div class="cap" style="position:absolute;top:-34px">а · любая страница</div></div>
+
+  <div class="wrap"><div class="ph">
+    <div class="mtop"><div class="logo"><svg><use href="#gear"/></svg><div><div class="n">КВ-ТЕХНО</div><div class="s">независимая экспертиза</div></div></div><div class="sp"></div></div>
+    <div class="mbody">
+      <div class="msearch"><svg><use href="#srch"/></svg>Найти услугу</div>
+      <div class="tiles">
+        <a class="tile"><svg><use href="#car"/></svg><span>Автомобиль</span></a>
+        <a class="tile"><svg><use href="#home"/></svg><span>Квартира</span></a>
+        <a class="tile"><svg><use href="#key"/></svg><span>Наследство</span></a>
+        <a class="tile"><svg><use href="#scale"/></svg><span>Суд</span></a>
+        <a class="tile"><svg><use href="#case"/></svg><span>Компаниям<br>и&nbsp;ИП</span></a>
+        <a class="tile"><svg><use href="#doc"/></svg><span>Юристы</span></a>
+      </div>
+      <div class="list">
+        <a>Все виды экспертиз<svg><use href="#chev"/></svg></a>
+        <a>Все виды оценки<svg><use href="#chev"/></svg></a>
+        <a>Цены<svg><use href="#chev"/></svg></a>
+        <a>Примеры работ<svg><use href="#chev"/></svg></a>
+      </div>
+    </div>
+    <div class="tabbar"><a><svg><use href="#phone"/></svg>Позвонить</a><a class="cta"><svg><use href="#chat"/></svg>Стоимость</a><a><svg><use href="#rub"/></svg>Цены</a><a class="act"><svg><use href="#grid"/></svg>Меню</a></div>
+  </div><div class="cap" style="position:absolute;top:-34px">б · /menu, первый экран</div></div>
+
+  <div class="wrap"><div class="ph">
+    <div class="mbody" style="height:100%;padding-top:20px">
+      <div class="list">
+        <a>Примеры работ<svg><use href="#chev"/></svg></a>
+        <a>О компании<svg><use href="#chev"/></svg></a>
+        <a>Документы<svg><use href="#chev"/></svg></a>
+        <a>Отзывы<svg><use href="#chev"/></svg></a>
+        <a>Оплата и гарантии<svg><use href="#chev"/></svg></a>
+        <a>Блог<svg><use href="#chev"/></svg></a>
+        <a>Контакты<svg><use href="#chev"/></svg></a>
+      </div>
+      <div class="mcall"><a class="btn-dark">Узнать стоимость</a><a class="tel">+7 495 822 32 02</a></div>
+    </div>
+    <div class="tabbar"><a><svg><use href="#phone"/></svg>Позвонить</a><a class="cta"><svg><use href="#chat"/></svg>Стоимость</a><a><svg><use href="#rub"/></svg>Цены</a><a class="act"><svg><use href="#grid"/></svg>Меню</a></div>
+  </div><div class="cap" style="position:absolute;top:-34px">в · /menu, прокрутка вниз</div></div>
+</div>
+
+<!-- ============ СПЕЦИФИКАЦИЯ ============ -->
+<div class="spec">
+  <h3>Цвета шапки</h3>
+  <table>
+    <tr><th>Что</th><th>Цвет</th></tr>
+    <tr><td>Фон ряда 1 и ряда 2</td><td><span class="sw" style="background:#fff"></span>белый, ряд 1 отделён линией #E5E5E5</td></tr>
+    <tr><td>Плитки и списки на телефоне, наведение в выпадающих списках</td><td><span class="sw" style="background:#F4F5F7"></span>#F4F5F7</td></tr>
+    <tr><td>Кнопка каталога (единственная серая заливка в шапке)</td><td><span class="sw" style="background:#EEF0F3"></span>#EEF0F3, наведение #E5E5E5</td></tr>
+    <tr><td>Поле поиска: белое с рамкой 1–2 px; кнопка поиска внутри — белая, без жёлтого и без свечения</td><td><span class="sw" style="background:#B9BFCC"></span>рамка #B9BFCC, иконка #14213D</td></tr>
+    <tr><td>Кнопка каталога открыта; линии-разделители</td><td><span class="sw" style="background:#E5E5E5"></span>#E5E5E5</td></tr>
+    <tr><td>Разделы ряда 3, заголовки колонок каталога, логотип, телефон</td><td><span class="sw" style="background:#14213D"></span>#14213D</td></tr>
+    <tr><td>Пункты каталога, «Все услуги»</td><td><span class="sw" style="background:#37425A"></span>#37425A</td></tr>
+    <tr><td>Пункты ряда 1, подсказка в поиске</td><td><span class="sw" style="background:#666F81"></span>#666F81</td></tr>
+    <tr><td>Стрелки в списках на телефоне</td><td><span class="sw" style="background:#B9BFCC"></span>#B9BFCC</td></tr>
+  </table>
+  <h3>Размеры (ориентир; если в блоке ближайшее значение — бери его)</h3>
+  <table>
+    <tr><th>Элемент</th><th>Шрифт</th><th>Геометрия</th></tr>
+    <tr><td>Ряд 1</td><td>пункты Manrope 500, 14; телефон Manrope 600, 15; кнопка Unbounded 500, 14</td><td>высота 52, промежуток 28; кнопка высотой 38–40, по бокам 26</td></tr>
+    <tr><td>Ряд 2: логотип · каталог · поиск</td><td>кнопка Unbounded 500, 15; поиск Manrope 500, 16</td><td>высота ряда 104, кнопка и поле 52, радиус 12, кнопка по бокам 22/28, логотип 44 + подпись в 1 строку</td></tr>
+    <tr><td>Ряд 3: разделы</td><td>Unbounded 400, 16</td><td>высота 56, промежуток 32</td></tr>
+    <tr><td>Выпадающий список</td><td>Unbounded 500, 15</td><td>ширина 300, строка 41, радиус 14</td></tr>
+    <tr><td>Каталог</td><td>заголовок Unbounded 500, 16, #14213D; пункт Unbounded 400, 15, #37425A</td><td>4 колонки, шаг пунктов 14, сверху 32, снизу 40</td></tr>
+    <tr><td>Телефон: плитка</td><td>Unbounded 500, 14</td><td>2 в ряд, высота 92, промежуток 10, радиус 14, иконка 26 слева сверху</td></tr>
+    <tr><td>Телефон: строка списка</td><td>Manrope 500, 16</td><td>высота 52, линия #E5E5E5, стрелка справа</td></tr>
+    <tr><td>Нижняя панель ME503</td><td>Manrope 600, 11</td><td>высота 68, 4 пункта с иконками</td></tr>
+  </table>
+</div>
+</body>
+</html>

@@ -239,15 +239,40 @@
 /* uc-kv-shared-advantages · 844 · заголовок карточки — 12 px до текста · 27.11 */
 #rec6295551001 .t844__col .t-card__title { margin-bottom: 12px !important; }
 
-/* uc-kv-shared-docs-list · 106 · 8 px между строками списка документов; строки — отдельные <p> · 27.11 */
+/* uc-kv-shared-docs-list · 106 · двухуровневая строка документов: название 16/600 #14213D,
+   вторая строка 14/400 #666F81; 16 px между строками; две колонки от 961, одна ниже · 29.11 */
+#rec6302131001 .t-text,
+#rec6302138201 .t-text,
+#rec6302265801 .t-text,
+#rec6302279001 .t-text { column-count: 2; column-gap: 40px; }
 #rec6302131001 .t-text p,
 #rec6302138201 .t-text p,
 #rec6302265801 .t-text p,
-#rec6302279001 .t-text p { margin: 0 0 8px; }
+#rec6302279001 .t-text p { margin: 0 0 16px; break-inside: avoid; }
 #rec6302131001 .t-text p:last-child,
 #rec6302138201 .t-text p:last-child,
 #rec6302265801 .t-text p:last-child,
 #rec6302279001 .t-text p:last-child { margin-bottom: 0; }
+#rec6302131001 .t-text p:first-child,
+#rec6302138201 .t-text p:first-child,
+#rec6302265801 .t-text p:first-child,
+#rec6302279001 .t-text p:first-child { column-span: all; margin-bottom: 16px; }
+/* uc-kv-shared-docs-list · 106 · название строки списка · 29.11 */
+#rec6302131001 .t-text p strong,
+#rec6302138201 .t-text p strong,
+#rec6302265801 .t-text p strong,
+#rec6302279001 .t-text p strong { font-family: Manrope; font-weight: 600; font-size: 16px; line-height: 1.35; color: #14213D; }
+/* uc-kv-shared-docs-list · 106 · вторая строка: кем выдан и до какой даты · 29.11 */
+#rec6302131001 .t-text p span,
+#rec6302138201 .t-text p span,
+#rec6302265801 .t-text p span,
+#rec6302279001 .t-text p span { font-size: 14px; line-height: 1.45; color: #666F81; }
+@media screen and (max-width: 960px) {
+  #rec6302131001 .t-text,
+  #rec6302138201 .t-text,
+  #rec6302265801 .t-text,
+  #rec6302279001 .t-text { column-count: 1; }
+}
 
 /* uc-kv-shared-docs-tabs · 1281 · на 1440 вкладки по левому краю заголовка (колонка 640 px от края контента 1160) · 27.11 */
 @media screen and (min-width: 961px) {
@@ -260,3 +285,18 @@
   #rec6302125401 .t1281__title,
   #rec6302255901 .t1281__title { padding-left: 10px; padding-right: 10px; }
 }
+
+/* uc-kv-shared-doc-card · 1148 · тень и тонкая рамка карточкам документов, чтобы белый скан
+   не сливался с белым фоном; радиус остаётся 20 · 29.11 */
+#rec6302065601 .t1148__img,
+#rec6302127301 .t1148__img,
+#rec6302132801 .t1148__img,
+#rec6302262001 .t1148__img,
+#rec6302270001 .t1148__img { box-shadow: 0 2px 12px rgba(20,33,61,.10), 0 0 0 1px rgba(20,33,61,.08); }
+/* uc-kv-shared-doc-card · 1148 · тень не обрезается краем ленты: вертикальный запас
+   под тень, подтянутый отрицательными полями · 29.11 */
+#rec6302065601 .t1148__slider,
+#rec6302127301 .t1148__slider,
+#rec6302132801 .t1148__slider,
+#rec6302262001 .t1148__slider,
+#rec6302270001 .t1148__slider { padding-top: 16px; padding-bottom: 16px; margin-top: -16px; margin-bottom: -16px; }

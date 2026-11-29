@@ -23,6 +23,7 @@ REPORT.md
 
 # --- документация сборки
 site_v2/sonnet
+site_v2/sonnet/_work/cases_v1.md
 
 # --- скрипты связки
 scripts

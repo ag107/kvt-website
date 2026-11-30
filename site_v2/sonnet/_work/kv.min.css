@@ -156,9 +156,7 @@
 #rec6351401801 .t1186__card_circle .t1186__bgimg{max-width:60px;max-height:60px;min-height:60px;}
 #rec6351401801 .t-text-clamp__inner::before{content:"";display:block;width:84px;height:16px;margin-bottom:7px;background-color:#FCA311;-webkit-mask-image:url("https://static.tildacdn.com/tild3530-6664-4939-b932-333730396631/star.svg");mask-image:url("https://static.tildacdn.com/tild3530-6664-4939-b932-333730396631/star.svg");-webkit-mask-size:20%;mask-size:20%;-webkit-mask-position:center center;mask-position:center center;-webkit-mask-repeat:repeat;mask-repeat:repeat;}
 #rec6351401801 .t1186__scroll-icon-wrapper{display:none;}
-#rec6353374501.t-rec{background:#FFFFFF !important;}
 #rec6353374501 .t580{box-sizing:border-box;max-width:1160px;margin:0 auto;background:#14213D;border-radius:20px;padding:60px;}
-#rec6364768401.t-rec{background:#FFFFFF !important;}
 #rec6364768401 .t580{box-sizing:border-box;max-width:1160px;margin:0 auto;background:#14213D;border-radius:24px;padding:60px;}
 @media (max-width:960px){#rec6353374501 .t580,#rec6364768401 .t580{margin:0 20px;padding:40px 20px;}
 }

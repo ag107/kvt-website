@@ -352,18 +352,23 @@
    карточка автора ведёт на /authors, скрываем её («Смотрите также» выключено полем showrelevants) · 29.11 */
 #rec6342770901 .t915 .t-feed__post-popup__author-link { display: none !important; }
 
-/* uc-kv-shared-expert · 544 · должность: цвет #666F81 (шаблон рисует #666) · 30.11 */
-#rec6351401701 .t544__descr { color: #666F81; }
+/* uc-kv-shared-expert · 544 · имя: Unbounded 500 24 (20 на телефоне) #14213D;
+   шрифт блока задан инлайн-переменными, поэтому !important · 30.11 */
+#rec6351401701 .t544__title { font-family: Unbounded, sans-serif !important; font-weight: 500 !important; font-size: 24px !important; line-height: 1.25 !important; color: #14213D !important; }
 
-/* uc-kv-shared-expert · 544 · факты над цитатой: Manrope 14 #666F81; в блоке один стиль
+/* uc-kv-shared-expert · 544 · должность: Manrope 400 16 #666F81 (шаблон рисует #666) · 30.11 */
+#rec6351401701 .t544__descr { font-family: Manrope, sans-serif !important; font-weight: 400 !important; font-size: 16px !important; line-height: 1.45 !important; color: #666F81 !important; }
+
+/* uc-kv-shared-expert · 544 · факты над цитатой: Manrope 400 16 #666F81; в блоке один стиль
    на весь rich text, поэтому факты и цитата разводятся CSS; селектор глубже, чем инлайн-стиль блока · 30.11 */
-#rec6351401701 .t544 .t544__text { font-family: Manrope, sans-serif; font-size: 14px; line-height: 1.5; color: #666F81; }
+#rec6351401701 .t544 .t544__text { font-family: Manrope, sans-serif !important; font-weight: 400 !important; font-size: 16px !important; line-height: 1.5 !important; color: #666F81 !important; }
 
 /* uc-kv-shared-expert · 544 · цитата: курсив, слева полоса #FCA311 3 px с отступом 20 px,
-   Manrope 18 #14213D, на 360 — 16; цитата в rich text обёрнута в тег em · 30.11 */
-#rec6351401701 .t544 .t544__text em { display: inline-block; vertical-align: top; border-left: 3px solid #FCA311; padding-left: 20px; font-family: Manrope, sans-serif; font-style: italic; font-size: 18px; line-height: 1.45; color: #14213D; }
+   Manrope 400 italic 20 (18 на телефоне) #14213D; цитата в rich text обёрнута в тег em · 30.11 */
+#rec6351401701 .t544 .t544__text em { display: inline-block; vertical-align: top; border-left: 3px solid #FCA311; padding-left: 20px; font-family: Manrope, sans-serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.45; color: #14213D; }
 @media screen and (max-width: 640px) {
-  #rec6351401701 .t544 .t544__text em { font-size: 16px; }
+  #rec6351401701 .t544__title { font-size: 20px !important; }
+  #rec6351401701 .t544 .t544__text em { font-size: 18px; }
 }
 
 /* uc-kv-shared-reviews · 1186 · аватар как в v1: круг 60 px (шаблон даёт 100, на телефоне 50) · 30.11 */
@@ -744,14 +749,32 @@
   #rec6351401801 .t-section__descr span { font-size: 32px !important; }
 }
 
-/* uc-kv-footer-chat · 43 + T123 + 106 · секция «Узнать стоимость»: фон #EEF0F3 как у обложки,
-   90 px сверху и снизу (60 на телефоне); код чата не меняется, только фон и отступы блоков · 30.11 */
-#rec6185157701, #rec6265520301, #rec6265530101, #rec6185167501 { background-color: #EEF0F3 !important; }
-#rec6185157701 { padding-top: 90px !important; }
-#rec6185167501 { padding-bottom: 90px !important; }
+/* uc-kv-footer-chat · 43 + T123 + 106 · секция «Узнать стоимость»: тёмный фон #14213D
+   у четырёх блоков; сверху 96 (56), снизу 96 (56), между текстом, чатом и строкой 40 (32).
+   Код чата не меняется — только CSS на #rec снаружи · 30.11 */
+#rec6185157701, #rec6265520301, #rec6265530101, #rec6185167501 { background-color: #14213D !important; }
+#rec6185157701 { padding-top: 96px !important; padding-bottom: 40px !important; }
+#rec6185167501 { padding-top: 40px !important; padding-bottom: 96px !important; }
+
+/* uc-kv-footer-chat · 43 · H2 «Узнать стоимость» и строка под ним — белые;
+   стиль KV · H2 цвет не задаёт, поэтому цвет здесь · 30.11 */
+#rec6185157701 .t030__title, #rec6185157701 .t030__descr { color: #FFFFFF !important; }
+
+/* uc-kv-footer-chat · T123 (6265530101) · чат белой карточкой: ширина сетки 1160, фон #FFFFFF,
+   радиус 20, тень 0 12px 40px rgba(0,0,0,.25). Внутри чата свои поля и радиус
+   убираем, чтобы карточка совпадала с содержимым. Код T123 не меняется · 30.11 */
+#rec6265530101 { max-width: 1160px; margin-left: auto !important; margin-right: auto !important; background-color: #FFFFFF !important; border-radius: 20px; box-shadow: 0 12px 40px rgba(0,0,0,.25); overflow: hidden; }
+#rec6265530101 #kvchat { max-width: none; margin: 0; }
+#rec6265530101 #kvchat .kc-chat { border-radius: 0; box-shadow: none; }
+
+/* uc-kv-footer-chat · 106 · строка с телефоном: белая 70 %, ссылка белая · 30.11 */
+#rec6185167501 .t-text { color: rgba(255,255,255,.7) !important; }
+#rec6185167501 .t-text a { color: #FFFFFF !important; }
+
 @media screen and (max-width: 960px) {
-  #rec6185157701 { padding-top: 60px !important; }
-  #rec6185167501 { padding-bottom: 60px !important; }
+  #rec6185157701 { padding-top: 56px !important; padding-bottom: 32px !important; }
+  #rec6185167501 { padding-top: 32px !important; padding-bottom: 56px !important; }
+  #rec6265530101 { margin-left: 12px !important; margin-right: 12px !important; padding-left: 0 !important; padding-right: 0 !important; }
 }
 
 /* uc-kv-dtp-seo · 43 · SEO-текст в 8 колонок из 12, между абзацами 16 px · 30.11 */

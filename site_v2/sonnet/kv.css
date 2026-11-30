@@ -749,31 +749,23 @@
   #rec6351401801 .t-section__descr span { font-size: 32px !important; }
 }
 
-/* uc-kv-footer-chat · 43 + T123 + 106 · секция «Узнать стоимость»: тёмный фон #14213D
-   у четырёх блоков; сверху 96 (56), снизу 96 (56), между текстом, чатом и строкой 40 (32).
-   Код чата не меняется — только CSS на #rec снаружи · 30.11 */
-#rec6185157701, #rec6265520301, #rec6265530101, #rec6185167501 { background-color: #14213D !important; }
-#rec6185157701 { padding-top: 96px !important; padding-bottom: 40px !important; }
-#rec6185167501 { padding-top: 40px !important; padding-bottom: 96px !important; }
+/* uc-kv-footer-chat · 43 + T123 + 106 · секция «Узнать стоимость». Фон #14213D и отступы
+   (90/45, на телефоне 60/30) — в настройках блоков: «Цвет фона» и «Top/Bottom Padding».
+   В CSS их нет — «Шеф меняет поле и видит результат» (правило 6а.0, задача 09) · 30.11 */
 
-/* uc-kv-footer-chat · 43 · H2 «Узнать стоимость» и строка под ним — белые;
-   стиль KV · H2 цвет не задаёт, поэтому цвет здесь · 30.11 */
-#rec6185157701 .t030__title, #rec6185157701 .t030__descr { color: #FFFFFF !important; }
-
-/* uc-kv-footer-chat · T123 (6265530101) · чат белой карточкой: ширина сетки 1160, фон #FFFFFF,
-   радиус 20, тень 0 12px 40px rgba(0,0,0,.25). Внутри чата свои поля и радиус
-   убираем, чтобы карточка совпадала с содержимым. Код T123 не меняется · 30.11 */
-#rec6265530101 { max-width: 1160px; margin-left: auto !important; margin-right: auto !important; background-color: #FFFFFF !important; border-radius: 20px; box-shadow: 0 12px 40px rgba(0,0,0,.25); overflow: hidden; }
+/* uc-kv-footer-chat · T123 (6265530101) · чат белой карточкой: ширина сетки 1160, радиус 20,
+   тень 0 12px 40px rgba(0,0,0,.25) — этих полей в настройках T123 нет. Фон #FFFFFF — в настройках
+   блока («Цвет фона»). Внутри чата свои поля и радиус убираем, чтобы карточка совпадала
+   с содержимым. Код T123 не меняется · 30.11 */
+#rec6265530101 { max-width: 1160px; margin-left: auto !important; margin-right: auto !important; border-radius: 20px; box-shadow: 0 12px 40px rgba(0,0,0,.25); overflow: hidden; }
 #rec6265530101 #kvchat { max-width: none; margin: 0; }
 #rec6265530101 #kvchat .kc-chat { border-radius: 0; box-shadow: none; }
 
-/* uc-kv-footer-chat · 106 · строка с телефоном: белая 70 %, ссылка белая · 30.11 */
-#rec6185167501 .t-text { color: rgba(255,255,255,.7) !important; }
+/* uc-kv-footer-chat · 106 · ссылка в строке телефона белая: поле типографики красит текст
+   `.t-text`, но не ссылку `a`; поля цвета ссылки в настройках нет · 30.11 */
 #rec6185167501 .t-text a { color: #FFFFFF !important; }
 
 @media screen and (max-width: 960px) {
-  #rec6185157701 { padding-top: 56px !important; padding-bottom: 32px !important; }
-  #rec6185167501 { padding-top: 32px !important; padding-bottom: 56px !important; }
   #rec6265530101 { margin-left: 12px !important; margin-right: 12px !important; padding-left: 0 !important; padding-right: 0 !important; }
 }
 

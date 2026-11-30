@@ -27,6 +27,7 @@ site_v2/sonnet/_work/cases_v1.md
 
 # --- скрипты связки
 scripts
+scripts/build-css.sh
 
 # --- исключения внутри документации
 !site_v2/sonnet/_work/archive

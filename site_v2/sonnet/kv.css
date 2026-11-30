@@ -391,3 +391,142 @@
 /* uc-kv-shared-reviews · 1186 · серая точка-подсказка листания справа от рейтинга на телефоне
    не нужна (Шеф 30.11) · 30.11 */
 #rec6351401801 .t1186__scroll-icon-wrapper { display: none; }
+
+/* ─────────── ДТП, часть 3 (KV-2026-11-30-04) · блоки 13–17 ─────────── */
+
+/* uc-kv-dtp-plate · 580 · тёмная плашка «Начинаете с выезда и осмотра»: фон #14213D,
+   радиус 20, внутри 60 px; в блоке нет настройки радиуса и внутренних отступов.
+   Перенесено из head страницы 429078809 в общий CSS · 30.11 */
+#rec6353374501.t-rec { background: #FFFFFF !important; }
+#rec6353374501 .t580 { box-sizing: border-box; max-width: 1160px; margin: 0 auto; background: #14213D; border-radius: 20px; padding: 60px; }
+
+/* uc-kv-dtp-plate · 580 · тёмная плашка «Проверка по фото»: радиус 24, остальное как выше.
+   Перенесено из head страницы 429078809 в общий CSS · 30.11 */
+#rec6364768401.t-rec { background: #FFFFFF !important; }
+#rec6364768401 .t580 { box-sizing: border-box; max-width: 1160px; margin: 0 auto; background: #14213D; border-radius: 24px; padding: 60px; }
+
+@media (max-width: 960px) {
+  #rec6353374501 .t580,
+  #rec6364768401 .t580 { margin: 0 20px; padding: 40px 20px; }
+}
+
+/* uc-kv-dtp-article · 649 · карточка статьи без картинки: фон #F4F5F7, радиус 20, внутри 30;
+   в блоке нет фона карточки. Перенесено из head страницы 429078809 в общий CSS · 30.11 */
+#rec6364772001 .t649__textwrapper { box-sizing: border-box; background: #F4F5F7; border-radius: 20px; padding: 30px; }
+@media (max-width: 480px) {
+  #rec6364772001 .t649__textwrapper { margin-bottom: 0; padding: 20px; }
+}
+
+/* uc-kv-dtp-faq · 267 · 13 вопросов FAQ: каждая карточка — #F4F5F7, радиус 16, внутри 20/30;
+   в блоке нет фона и радиуса карточки; текст ответа стоит в колонке 8/12 слева · 30.11 */
+#rec6374242001 .t232,
+#rec6374288801 .t232,
+#rec6374299701 .t232,
+#rec6374303201 .t232,
+#rec6374309201 .t232,
+#rec6374314401 .t232,
+#rec6374328201 .t232,
+#rec6374339301 .t232,
+#rec6374351201 .t232,
+#rec6374361601 .t232,
+#rec6374370401 .t232,
+#rec6374380101 .t232,
+#rec6374394501 .t232 { max-width: 1160px; margin: 0 auto; box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 30px; }
+
+#rec6374242001 .t232 .t-col_8,
+#rec6374288801 .t232 .t-col_8,
+#rec6374299701 .t232 .t-col_8,
+#rec6374303201 .t232 .t-col_8,
+#rec6374309201 .t232 .t-col_8,
+#rec6374314401 .t232 .t-col_8,
+#rec6374328201 .t232 .t-col_8,
+#rec6374339301 .t232 .t-col_8,
+#rec6374351201 .t232 .t-col_8,
+#rec6374361601 .t232 .t-col_8,
+#rec6374370401 .t232 .t-col_8,
+#rec6374380101 .t232 .t-col_8,
+#rec6374394501 .t232 .t-col_8 { display: block !important; width: 66.66% !important; max-width: none !important; margin-left: 0 !important; padding-left: 0 !important; padding-right: 0 !important; float: none !important; }
+
+/* uc-kv-dtp-faq · 267 · вопрос в карточке: убираем пунктирное подчёркивание шаблона,
+   убираем лишние отступы заголовка и ответа (шаблон даёт 56 px снизу) · 30.11 */
+#rec6374242001 .t232__titlebox,
+#rec6374288801 .t232__titlebox,
+#rec6374299701 .t232__titlebox,
+#rec6374303201 .t232__titlebox,
+#rec6374309201 .t232__titlebox,
+#rec6374314401 .t232__titlebox,
+#rec6374328201 .t232__titlebox,
+#rec6374339301 .t232__titlebox,
+#rec6374351201 .t232__titlebox,
+#rec6374361601 .t232__titlebox,
+#rec6374370401 .t232__titlebox,
+#rec6374380101 .t232__titlebox,
+#rec6374394501 .t232__titlebox { padding-top: 0; padding-bottom: 0; }
+
+#rec6374242001 .t232__title,
+#rec6374288801 .t232__title,
+#rec6374299701 .t232__title,
+#rec6374303201 .t232__title,
+#rec6374309201 .t232__title,
+#rec6374314401 .t232__title,
+#rec6374328201 .t232__title,
+#rec6374339301 .t232__title,
+#rec6374351201 .t232__title,
+#rec6374361601 .t232__title,
+#rec6374370401 .t232__title,
+#rec6374380101 .t232__title,
+#rec6374394501 .t232__title { border-bottom: none; }
+
+#rec6374242001 .t232__text,
+#rec6374288801 .t232__text,
+#rec6374299701 .t232__text,
+#rec6374303201 .t232__text,
+#rec6374309201 .t232__text,
+#rec6374314401 .t232__text,
+#rec6374328201 .t232__text,
+#rec6374339301 .t232__text,
+#rec6374351201 .t232__text,
+#rec6374361601 .t232__text,
+#rec6374370401 .t232__text,
+#rec6374380101 .t232__text,
+#rec6374394501 .t232__text { padding-top: 16px; padding-bottom: 0; }
+
+@media screen and (max-width: 960px) {
+  #rec6374242001 .t232,
+  #rec6374288801 .t232,
+  #rec6374299701 .t232,
+  #rec6374303201 .t232,
+  #rec6374309201 .t232,
+  #rec6374314401 .t232,
+  #rec6374328201 .t232,
+  #rec6374339301 .t232,
+  #rec6374351201 .t232,
+  #rec6374361601 .t232,
+  #rec6374370401 .t232,
+  #rec6374380101 .t232,
+  #rec6374394501 .t232 { margin: 0 20px; padding: 16px 20px; }
+  #rec6374242001 .t232 .t-col_8,
+  #rec6374288801 .t232 .t-col_8,
+  #rec6374299701 .t232 .t-col_8,
+  #rec6374303201 .t232 .t-col_8,
+  #rec6374309201 .t232 .t-col_8,
+  #rec6374314401 .t232 .t-col_8,
+  #rec6374328201 .t232 .t-col_8,
+  #rec6374339301 .t232 .t-col_8,
+  #rec6374351201 .t232 .t-col_8,
+  #rec6374361601 .t232 .t-col_8,
+  #rec6374370401 .t232 .t-col_8,
+  #rec6374380101 .t232 .t-col_8,
+  #rec6374394501 .t232 .t-col_8 { width: 100% !important; }
+}
+
+/* uc-kv-dtp-law · 650 · «Что говорит закон»: метка нормы — белая плашка над текстом карточки;
+   в блоке нет фона у заголовка карточки · 30.11 */
+#rec6374430301 .t-card__title { display: inline-block; box-sizing: border-box; background: #FFFFFF; border-radius: 8px; padding: 6px 10px; color: #37425A; }
+
+/* uc-kv-dtp-adjacent · 649 · «Смежные услуги»: карточки-ссылки — фон #F4F5F7, радиус 20, внутри 30;
+   в блоке нет фона карточки; на телефоне шаблон делает из карточки таблицу 50% — возвращаем блок · 30.11 */
+#rec6374466301 .t649__textwrapper { box-sizing: border-box; display: block; width: 100% !important; background: #F4F5F7; border-radius: 20px; padding: 30px; }
+@media screen and (max-width: 960px) {
+  #rec6374466301 .t649__textwrapper { display: block; width: 100% !important; padding: 24px !important; margin-bottom: 0; }
+}

@@ -530,3 +530,159 @@
 @media screen and (max-width: 960px) {
   #rec6374466301 .t649__textwrapper { display: block; width: 100% !important; padding: 24px !important; margin-bottom: 0; }
 }
+
+/* ─────────── ДТП, вид страницы (KV-2026-11-30-05) · 30.11 ─────────── */
+
+/* uc-kv-dtp-plate-line · 580 + 106 · строка «Цена указана…» — нижняя часть той же плашки:
+   у 580 нижние углы прямые, под кнопкой 40; у нового 106 фон #14213D и нижние углы 20;
+   текст 14 px белый 70 %, ссылка белая с подчёркиванием. Отдельная подпись под плашкой скрыта · 30.11 */
+#rec6353374501 .t580 { border-radius: 20px 20px 0 0; padding-bottom: 40px; }
+#rec6381153101.t-rec { background: transparent !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+#rec6381153101 .t-text { box-sizing: border-box; background: #14213D; border-radius: 0 0 20px 20px; padding: 0 60px 44px; font-family: Manrope, sans-serif; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,.7); }
+#rec6381153101 .t-text p { margin: 0; }
+#rec6381153101 .t-text a { color: #FFFFFF !important; font-family: Manrope, sans-serif; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }
+@media screen and (max-width: 960px) {
+  #rec6353374501 .t580 { padding-bottom: 28px; }
+  #rec6381153101 .t-text { padding: 0 20px 32px; }
+}
+
+/* uc-kv-dtp-rhythm · свои блоки страницы: отступы секций 120/120 (72/72 на телефоне),
+   от H2 до содержимого 40 px (24 на телефоне); Alias общих блоков не затронуты · 30.11 */
+#rec6353373301, #rec6364768401, #rec6374430301, #rec6374535901 { padding-top: 120px !important; padding-bottom: 120px !important; }
+#rec6353374501 { padding-top: 120px !important; padding-bottom: 0 !important; }
+#rec6353378301, #rec6364771201 { padding-top: 120px !important; padding-bottom: 45px !important; }
+#rec6353378601, #rec6364771801, #rec6374422301, #rec6374520801 { padding-top: 0 !important; padding-bottom: 120px !important; }
+#rec6364772001 { padding-top: 120px !important; padding-bottom: 120px !important; }
+#rec6374219401 { padding-top: 120px !important; padding-bottom: 40px !important; }
+#rec6374466301 { padding-top: 120px !important; padding-bottom: 30px !important; }
+#rec6353373301 .t-section__title, #rec6374430301 .t-section__title { margin-bottom: 40px !important; }
+#rec6374219401 .t030__title { margin-bottom: 0 !important; }
+@media screen and (max-width: 960px) {
+  #rec6353373301, #rec6364768401, #rec6374430301, #rec6374535901 { padding-top: 72px !important; padding-bottom: 72px !important; }
+  #rec6353374501 { padding-top: 72px !important; padding-bottom: 0 !important; }
+  #rec6353378301, #rec6364771201 { padding-top: 72px !important; padding-bottom: 45px !important; }
+  #rec6353378601, #rec6364771801, #rec6374422301, #rec6374520801 { padding-top: 0 !important; padding-bottom: 72px !important; }
+  #rec6364772001 { padding-top: 72px !important; padding-bottom: 72px !important; }
+  #rec6374219401 { padding-top: 72px !important; padding-bottom: 24px !important; }
+  #rec6374466301 { padding-top: 72px !important; padding-bottom: 30px !important; }
+  #rec6353373301 .t-section__title, #rec6374430301 .t-section__title { margin-bottom: 24px !important; }
+}
+
+/* uc-kv-dtp-article · 649 · одна карточка «Статьи по теме» на 6 колонок из 12 (шаблон даёт 4) · 30.11 */
+#rec6364772001 .t649__col { width: 50% !important; max-width: none !important; }
+#rec6364772001 .t649__textwrapper { width: 100%; }
+@media screen and (max-width: 960px) {
+  #rec6364772001 .t649__col { width: 100% !important; }
+}
+
+/* uc-kv-dtp-faq-text · 267 · вопрос Manrope 600 17 (16 на телефоне) #14213D, ответ 16 с межстрочным 1,6,
+   между абзацами 12 px, списки с отступом слева; шаблон рисует Unbounded и один стиль на всё · 30.11 */
+#rec6374242001 .t232__title,
+#rec6374288801 .t232__title,
+#rec6374299701 .t232__title,
+#rec6374303201 .t232__title,
+#rec6374309201 .t232__title,
+#rec6374314401 .t232__title,
+#rec6374328201 .t232__title,
+#rec6374339301 .t232__title,
+#rec6374351201 .t232__title,
+#rec6374361601 .t232__title,
+#rec6374370401 .t232__title,
+#rec6374380101 .t232__title,
+#rec6374394501 .t232__title { font-family: Manrope, sans-serif !important; font-weight: 600 !important; font-size: 17px; line-height: 1.3; color: #14213D; }
+#rec6374242001 .t232__text,
+#rec6374288801 .t232__text,
+#rec6374299701 .t232__text,
+#rec6374303201 .t232__text,
+#rec6374309201 .t232__text,
+#rec6374314401 .t232__text,
+#rec6374328201 .t232__text,
+#rec6374339301 .t232__text,
+#rec6374351201 .t232__text,
+#rec6374361601 .t232__text,
+#rec6374370401 .t232__text,
+#rec6374380101 .t232__text,
+#rec6374394501 .t232__text { font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.6; color: #14213D; }
+#rec6374242001 .t232__text p,
+#rec6374288801 .t232__text p,
+#rec6374299701 .t232__text p,
+#rec6374303201 .t232__text p,
+#rec6374309201 .t232__text p,
+#rec6374314401 .t232__text p,
+#rec6374328201 .t232__text p,
+#rec6374339301 .t232__text p,
+#rec6374351201 .t232__text p,
+#rec6374361601 .t232__text p,
+#rec6374370401 .t232__text p,
+#rec6374380101 .t232__text p,
+#rec6374394501 .t232__text p { margin: 0 0 12px; }
+#rec6374242001 .t232__text p:last-child,
+#rec6374288801 .t232__text p:last-child,
+#rec6374299701 .t232__text p:last-child,
+#rec6374303201 .t232__text p:last-child,
+#rec6374309201 .t232__text p:last-child,
+#rec6374314401 .t232__text p:last-child,
+#rec6374328201 .t232__text p:last-child,
+#rec6374339301 .t232__text p:last-child,
+#rec6374351201 .t232__text p:last-child,
+#rec6374361601 .t232__text p:last-child,
+#rec6374370401 .t232__text p:last-child,
+#rec6374380101 .t232__text p:last-child,
+#rec6374394501 .t232__text p:last-child { margin-bottom: 0; }
+#rec6374242001 .t232__text ol,
+#rec6374242001 .t232__text ul,
+#rec6374303201 .t232__text ol,
+#rec6374303201 .t232__text ul { margin: 0 0 12px; padding-left: 22px; }
+#rec6374242001 .t232__text li,
+#rec6374303201 .t232__text li { display: list-item; margin: 0 0 12px; padding-left: 2px; }
+#rec6374242001 .t232__text li:last-child,
+#rec6374303201 .t232__text li:last-child { margin-bottom: 0; }
+@media screen and (max-width: 960px) {
+  #rec6374242001 .t232__title,
+  #rec6374288801 .t232__title,
+  #rec6374299701 .t232__title,
+  #rec6374303201 .t232__title,
+  #rec6374309201 .t232__title,
+  #rec6374314401 .t232__title,
+  #rec6374328201 .t232__title,
+  #rec6374339301 .t232__title,
+  #rec6374351201 .t232__title,
+  #rec6374361601 .t232__title,
+  #rec6374370401 .t232__title,
+  #rec6374380101 .t232__title,
+  #rec6374394501 .t232__title { font-size: 16px; }
+}
+
+/* uc-kv-dtp-law · 650 · метка нормы: Manrope 600 14 (13 на телефоне) #14213D, было тонкое и серое · 30.11 */
+#rec6374430301 .t-card__title { font-family: Manrope, sans-serif; font-weight: 600; font-size: 14px; line-height: 1.35; color: #14213D; }
+@media screen and (max-width: 960px) {
+  #rec6374430301 .t-card__title { font-size: 13px; }
+}
+
+/* uc-kv-shared-reviews · 1186 · рейтинг 5.0 — Unbounded 500 40 (32 на телефоне) #14213D,
+   строка «80 отзывов · 108 оценок» — Manrope 14 #666F81; в rich text инлайн-стили, поэтому !important · 30.11 */
+#rec6351401801 .t-section__descr span { font-family: Unbounded, sans-serif !important; font-weight: 500 !important; font-size: 40px !important; line-height: 1.2 !important; color: #14213D !important; }
+#rec6351401801 .t-section__descr a[href*="/reviews"] { color: #666F81 !important; font-family: Manrope, sans-serif !important; font-weight: 400 !important; font-size: 14px !important; line-height: 1.45 !important; box-shadow: none !important; }
+@media screen and (max-width: 960px) {
+  #rec6351401801 .t-section__descr span { font-size: 32px !important; }
+}
+
+/* uc-kv-footer-chat · 43 + T123 + 106 · секция «Узнать стоимость»: фон #EEF0F3 как у обложки,
+   90 px сверху и снизу (60 на телефоне); код чата не меняется, только фон и отступы блоков · 30.11 */
+#rec6185157701, #rec6265520301, #rec6265530101, #rec6185167501 { background-color: #EEF0F3 !important; }
+#rec6185157701 { padding-top: 90px !important; }
+#rec6185167501 { padding-bottom: 90px !important; }
+@media screen and (max-width: 960px) {
+  #rec6185157701 { padding-top: 60px !important; }
+  #rec6185167501 { padding-bottom: 60px !important; }
+}
+
+/* uc-kv-dtp-seo · 43 · SEO-текст в 8 колонок из 12, между абзацами 16 px · 30.11 */
+#rec6374535901 .t030__descr p { margin: 0 0 16px; }
+#rec6374535901 .t030__descr p:last-child { margin-bottom: 0; }
+
+/* uc-kv-dtp-links · «О компании», «Все услуги по автомобилям», «Скачать одним файлом PDF»:
+   Manrope 500 #14213D, подчёркивание 1 px с отступом 3 px; глобальная ссылка рисует янтарную тень · 30.11 */
+#rec6351401701 .t544__text a,
+#rec6374520801 .t-text a,
+#rec6302115301 .t030__descr a { color: #14213D !important; font-family: Manrope, sans-serif; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }

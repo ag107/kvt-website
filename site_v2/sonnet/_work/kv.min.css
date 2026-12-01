@@ -181,7 +181,7 @@
 #rec6381153101 .t-container{width:100% !important;max-width:1200px;margin:0 auto;padding:0 20px;box-sizing:border-box;}
 #rec6381153101 .t-col{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important;float:none !important;}
 #rec6381153101 .t-text{width:100%;box-sizing:border-box;background:#14213D;border-radius:0 0 20px 20px;padding:0 60px 44px;font-family:Manrope,sans-serif;font-size:14px;line-height:1.45;color:rgba(255,255,255,.7);}
-#rec6381153101 .t-text p{margin:0;}
+#rec6381153101 .t-text p{margin:0;max-width:550px;}
 #rec6381153101 .t-text a{color:#FFFFFF !important;font-family:Manrope,sans-serif;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;box-shadow:none !important;border-bottom:0 !important;}
 @media screen and (max-width:960px){#rec6353374501 .t580{padding-bottom:28px;}
 #rec6381153101 .t-text{padding:0 20px 32px;}
@@ -243,11 +243,11 @@
 #rec6351401801 .t-section__descr a[href*="/reviews"]{color:#666F81 !important;font-family:Manrope,sans-serif !important;font-weight:400 !important;font-size:14px !important;line-height:1.45 !important;box-shadow:none !important;}
 @media screen and (max-width:960px){#rec6351401801 .t-section__descr span{font-size:32px !important;}
 }
-#rec6265530101{max-width:1160px;margin-left:auto !important;margin-right:auto !important;border-radius:20px;box-shadow:0 12px 40px rgba(0,0,0,.25);overflow:hidden;}
-#rec6265530101 #kvchat{max-width:none;margin:0;}
+#rec6265530101{border-radius:0;}
+#rec6265530101 #kvchat{max-width:1160px;margin:0 auto;border-radius:20px;box-shadow:0 12px 40px rgba(0,0,0,.25);overflow:hidden;}
 #rec6265530101 #kvchat .kc-chat{border-radius:0;box-shadow:none;}
 #rec6185167501 .t-text a{color:#FFFFFF !important;}
-@media screen and (max-width:960px){#rec6265530101{margin-left:12px !important;margin-right:12px !important;padding-left:0 !important;padding-right:0 !important;}
+@media screen and (max-width:960px){#rec6265530101 #kvchat{margin-left:12px;margin-right:12px;}
 }
 #rec6374535901 .t030__descr p{margin:0 0 16px;}
 #rec6374535901 .t030__descr p:last-child{margin-bottom:0;}

@@ -25,6 +25,7 @@ REPORT.md
 site_v2/sonnet
 site_v2/sonnet/_work/cases_v1.md
 site_v2/sonnet/_work/css_audit.md
+site_v2/sonnet/_work/photos_index.csv
 
 # --- скрипты связки
 scripts

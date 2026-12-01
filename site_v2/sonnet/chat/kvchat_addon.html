@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-01.
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-01b.
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -14,6 +14,9 @@
 #kvchat .kv-avas{display:flex;flex:none}
 #kvchat .kv-avas img{width:32px;height:32px;border-radius:50%;border:2px solid #fff;object-fit:cover;background:#EEF0F3}
 #kvchat .kv-avas img+img{margin-left:-10px}
+#kvchat .kc-pill.kc-cta2{background:#14213D;border-color:#14213D;color:#fff}
+#kvchat .kc-pill.kc-rec{border-color:#14213D}
+#kvchat .kc-avatar.kv-img{background:#EEF0F3 center/cover no-repeat;color:transparent}
 #kvchat .kc-head .kc-dot{display:none}
 </style>
 <script>
@@ -54,7 +57,7 @@
     var p = e.target.closest && e.target.closest(".kc-pill, .kc-slot, .kc-cta, .kc-restart");
     if (!p) return;
     var label = (p.querySelector("b") || p).textContent.trim().slice(0, 80);
-    if (p.classList.contains("kc-restart")) { path.length = 0; goal("kvchat_restart"); sent = {}; return; }
+    if (p.classList.contains("kc-restart") || label === "Начать заново") { path.length = 0; goal("kvchat_restart"); sent = {}; return; }
     path.push(label);
     goal("kvchat_start", {}, true);
     goal("kvchat_step", { q: lastQuestion(), a: label, n: path.length });
@@ -91,7 +94,14 @@
     if (kinds.length === 2 && kinds[0].textContent.indexOf("От организации") === 0) kinds[0].parentNode.appendChild(kinds[0]);
     if (root.querySelector(".kc-price:not(.kc-tzcard)")) goal("kvchat_offer", { q: lastQuestion() }, true);
     if (root.querySelector(".kc-tzcard")) goal("kvchat_tz", {}, true);
-    if (root.querySelector(".kc-form")) goal("kvchat_form", {}, true);
+    var f = root.querySelector(".kc-form");
+    if (f) {                       // форма, которую чат предложил сам после паузы, — отдельная цель
+      var prev = f.previousElementSibling, t = prev ? prev.textContent : "";
+      goal(/голосом/.test(t) ? "kvchat_idle_form" : "kvchat_form", {}, true);
+    }
+    if (AVATARS[0]) root.querySelectorAll(".kc-avatar:not(.kv-img)").forEach(function (a) {
+      a.classList.add("kv-img"); a.style.backgroundImage = "url(" + AVATARS[0] + ")";
+    });
   }
   new MutationObserver(decorate).observe(root, { childList: true, subtree: true });
   decorate();

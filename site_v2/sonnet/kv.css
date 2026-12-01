@@ -219,10 +219,11 @@
   font-weight: 500;
 }
 
-/* uc-kv-shared-steps · 948 · карточки по содержимому, внутри 24, без пустого низа; на 360 зазор 20 · 27.11 */
+/* uc-kv-shared-steps · 948 · карточки по содержимому, внутри 24, без пустого низа; на 360 зазор 20.
+   Фон карточки — белый: секция серая; поля цвета карточки в 948 нет (6а) · 27.11, 01.12 */
 #rec6296414501 .t948__row { align-items: flex-start; }
 #rec6296414501 .t948__content { height: auto !important; }
-#rec6296414501 .t948__textwrapper { height: auto !important; padding: 24px !important; }
+#rec6296414501 .t948__textwrapper { height: auto !important; padding: 24px !important; background: #FFFFFF !important; }
 #rec6296414501 .t948__descr { margin-bottom: 0 !important; }
 @media screen and (min-width: 961px) {
   #rec6296414501 .t948__col { margin-bottom: 0 !important; }
@@ -232,8 +233,7 @@
   #rec6296414501 .t948__col:last-child { margin-bottom: 0 !important; }
 }
 
-/* uc-kv-shared-figure · 106 · 24 px от карточек шагов · 27.11 */
-#rec6296446401 { padding-top: 24px !important; }
+/* uc-kv-shared-figure · 106 · отступ 24 px — теперь полем блока (задача 02) · 27.11, 01.12 */
 #rec6296446401 .t004 { padding-top: 0 !important; }
 
 /* uc-kv-shared-advantages · 844 · заголовок карточки — 12 px до текста · 27.11 */
@@ -373,6 +373,8 @@
 
 /* uc-kv-shared-reviews · 1186 · аватар как в v1: круг 60 px (шаблон даёт 100, на телефоне 50) · 30.11 */
 #rec6351401801 .t1186__card_circle .t1186__bgimg { max-width: 60px; max-height: 60px; min-height: 60px; }
+/* карточки отзывов на серой секции — белые; поля цвета карточки в 1186 нет (6а) · задача 02, 01.12 */
+#rec6351401801 .t1186__card { background-color: #FFFFFF !important; }
 
 /* uc-kv-shared-reviews · 1186 · звёзды над текстом отзыва как в v1 (::before у .t-text-clamp__inner,
    84×16, пять звёзд по 16 px); в v1 фоновая star.svg цвета #FFCC00, янтарь #FCA311 даём маской · 30.11 */
@@ -420,8 +422,8 @@
   #rec6364772001 .t649__textwrapper { margin-bottom: 0; padding: 20px; }
 }
 
-/* uc-kv-dtp-faq · 267 · 13 вопросов FAQ: каждая карточка — #F4F5F7, радиус 16, внутри 20/30;
-   в блоке нет фона и радиуса карточки; текст ответа стоит в колонке 8/12 слева · 30.11 */
+/* uc-kv-dtp-faq · 267 · 13 вопросов FAQ: каждая карточка — белая на серой секции (было #F4F5F7),
+   радиус 16, внутри 20/30; поля фона карточки в 267 нет (6а); текст ответа — колонка 8/12 · 30.11, 01.12 */
 #rec6374242001 .t232,
 #rec6374288801 .t232,
 #rec6374299701 .t232,
@@ -434,7 +436,7 @@
 #rec6374361601 .t232,
 #rec6374370401 .t232,
 #rec6374380101 .t232,
-#rec6374394501 .t232 { max-width: 1160px; margin: 0 auto; box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 30px; }
+#rec6374394501 .t232 { max-width: 1160px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 16px; padding: 20px 30px; }
 
 #rec6374242001 .t232 .t-col_8,
 #rec6374288801 .t232 .t-col_8,
@@ -540,7 +542,6 @@
    у 580 нижние углы прямые, под кнопкой 40; у нового 106 фон #14213D и нижние углы 20;
    текст 14 px белый 70 %, ссылка белая с подчёркиванием. Отдельная подпись под плашкой скрыта · 30.11 */
 #rec6353374501 .t580 { border-radius: 20px 20px 0 0; padding-bottom: 40px; }
-#rec6381153101.t-rec { background: transparent !important; padding-top: 0 !important; padding-bottom: 0 !important; }
 #rec6381153101 .t004 { padding-top: 0 !important; padding-bottom: 0 !important; }
 #rec6381153101 .t-container { width: 100% !important; max-width: 1200px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
 #rec6381153101 .t-col { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; float: none !important; }
@@ -554,24 +555,10 @@
   #rec6381153101 .t-text { padding: 0 20px 32px; }
 }
 
-/* ─────────── Ритм страниц v2 (30.11) · одна система отступов ───────────
-   Секция группы — сверху 120 (72 на телефоне), снизу 0. Часть группы — сверху 24 (16), снизу 0.
-   Кнопка под группой — сверху 32 (24), снизу 0. H2 → содержимое внутри блока — 40 (24), не меняется.
-   Последняя секция перед чатом (SEO) — снизу 120 (72). Обложка — полоса, внутри 96 (56).
-   Тёмная карточка 580 — снаружи как секция, внутри 72 (32). Правила стоят на #rec оригиналов,
-   поэтому система одна на всех страницах, включая Alias. */
-
-/* uc-kv-rhythm · секция группы: сверху 120 (72), снизу 0 */
-#rec6295551001, #rec6353373301, #rec6353374501, #rec6296376201, #rec6353378301,
-#rec6351401701, #rec6364768401, #rec6364771201, #rec6364772001, #rec6302065601,
-#rec6302115301, #rec6374219401, #rec6374430301, #rec6351401801, #rec6374466301,
-#rec6374535901 { padding-top: 120px !important; padding-bottom: 0 !important; }
-
-/* uc-kv-rhythm · SEO-текст — последняя секция перед чатом: снизу 120 (72) */
-#rec6374535901 { padding-bottom: 120px !important; }
-
-/* uc-kv-rhythm · H2 «Частые вопросы» → карточки: 40 (24), как H2 → содержимое */
-#rec6374219401 { padding-bottom: 40px !important; }
+/* ─────────── Ритм страниц v2 · новая система (01.12, задача 02) ───────────
+   Отступы групп — в полях блоков (6а.0): первый блок группы сверху 90 (60 на телефоне),
+   последний снизу 90 (60), внутри группы 24 (16), кнопка 32 (24), карточки FAQ 12 (8).
+   Проверка границ: 180 ± 6 на 1440, 120 ± 6 на 360. Старые правила 120/0 удалены. */
 
 /* uc-kv-rhythm · H2 → содержимое внутри блока — 40 (24): отступ заголовка в 650 и в H2 FAQ */
 #rec6353373301 .t-section__title, #rec6374430301 .t-section__title,
@@ -581,22 +568,8 @@
 #rec6374535901 .t030__title { margin-bottom: 40px !important; }
 #rec6374535901 .t030__descr { margin-top: 0 !important; }
 
-/* uc-kv-rhythm · часть группы: сверху 24 (16), снизу 0 */
-#rec6296414501, #rec6353378601, #rec6302125401, #rec6302127301, #rec6302131001,
-#rec6302132801, #rec6302138201, #rec6374409301, #rec6374520801 { padding-top: 24px !important; padding-bottom: 0 !important; }
-
-/* uc-kv-rhythm · кнопка под группой: сверху 32 (24), снизу 0 */
-#rec6364771801, #rec6374422301 { padding-top: 32px !important; padding-bottom: 0 !important; }
-
-/* uc-kv-rhythm · карточки FAQ между собой: 12 (8), первая — без верха */
-#rec6374242001, #rec6374288801, #rec6374299701, #rec6374303201, #rec6374309201,
-#rec6374314401, #rec6374328201, #rec6374339301, #rec6374351201, #rec6374361601,
-#rec6374370401, #rec6374380101, #rec6374394501 { padding-top: 12px !important; padding-bottom: 0 !important; }
-#rec6374242001 { padding-top: 0 !important; }
-
 /* uc-kv-rhythm · обложка: полоса с фоном, внутри 96 (56) сверху и снизу;
    высота по содержимому вместо фиксированных 700 px, поля контейнера шаблона 40 убраны */
-#rec6353369501 { padding-top: 0 !important; padding-bottom: 0 !important; }
 #rec6353369501 .t-hero { height: auto !important; min-height: 0 !important; padding-top: 96px; padding-bottom: 96px; }
 #rec6353369501 .t-hero__container { padding-top: 0 !important; padding-bottom: 0 !important; }
 
@@ -617,26 +590,10 @@
 #rec6353378601 .t-text { box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 24px; }
 
 @media screen and (max-width: 960px) {
-  /* секция 72, снизу 0 */
-  #rec6295551001, #rec6353373301, #rec6353374501, #rec6296376201, #rec6353378301,
-  #rec6351401701, #rec6364768401, #rec6364771201, #rec6364772001, #rec6302065601,
-  #rec6302115301, #rec6374219401, #rec6374430301, #rec6351401801, #rec6374466301,
-  #rec6374535901 { padding-top: 72px !important; padding-bottom: 0 !important; }
-  #rec6374535901 { padding-bottom: 72px !important; }
-  #rec6374219401 { padding-bottom: 24px !important; }
   #rec6353373301 .t-section__title, #rec6374430301 .t-section__title,
   #rec6353378301 .t-section__title, #rec6364772001 .t-section__title,
   #rec6374466301 .t-section__title { margin-bottom: 24px !important; }
   #rec6374535901 .t030__title { margin-bottom: 24px !important; }
-  /* часть 16, кнопка 24 */
-  #rec6296414501, #rec6353378601, #rec6302125401, #rec6302127301, #rec6302131001,
-  #rec6302132801, #rec6302138201, #rec6374409301, #rec6374520801 { padding-top: 16px !important; padding-bottom: 0 !important; }
-  #rec6364771801, #rec6374422301 { padding-top: 24px !important; padding-bottom: 0 !important; }
-  /* карточки FAQ 8 */
-  #rec6374242001, #rec6374288801, #rec6374299701, #rec6374303201, #rec6374309201,
-  #rec6374314401, #rec6374328201, #rec6374339301, #rec6374351201, #rec6374361601,
-  #rec6374370401, #rec6374380101, #rec6374394501 { padding-top: 8px !important; padding-bottom: 0 !important; }
-  #rec6374242001 { padding-top: 0 !important; }
   /* обложка 56, карточки 580 — 32 */
   #rec6353369501 .t-hero { padding-top: 56px; padding-bottom: 56px; }
   #rec6353374501 .t580 { padding: 32px 20px 28px; }

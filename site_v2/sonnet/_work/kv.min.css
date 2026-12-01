@@ -100,14 +100,13 @@
 #rec6296414501 .t948__number{font-family:'Unbounded',sans-serif;font-weight:500;}
 #rec6296414501 .t948__row{align-items:flex-start;}
 #rec6296414501 .t948__content{height:auto !important;}
-#rec6296414501 .t948__textwrapper{height:auto !important;padding:24px !important;}
+#rec6296414501 .t948__textwrapper{height:auto !important;padding:24px !important;background:#FFFFFF !important;}
 #rec6296414501 .t948__descr{margin-bottom:0 !important;}
 @media screen and (min-width:961px){#rec6296414501 .t948__col{margin-bottom:0 !important;}
 }
 @media screen and (max-width:960px){#rec6296414501 .t948__col{margin-bottom:20px !important;}
 #rec6296414501 .t948__col:last-child{margin-bottom:0 !important;}
 }
-#rec6296446401{padding-top:24px !important;}
 #rec6296446401 .t004{padding-top:0 !important;}
 #rec6295551001 .t844__col .t-card__title{margin-bottom:12px !important;}
 #rec6302131001 .t-text,#rec6302138201 .t-text,#rec6302265801 .t-text,#rec6302279001 .t-text{column-count:2;column-gap:40px;}
@@ -154,6 +153,7 @@
 #rec6351401701 .t544 .t544__text em{font-size:18px;}
 }
 #rec6351401801 .t1186__card_circle .t1186__bgimg{max-width:60px;max-height:60px;min-height:60px;}
+#rec6351401801 .t1186__card{background-color:#FFFFFF !important;}
 #rec6351401801 .t-text-clamp__inner::before{content:"";display:block;width:84px;height:16px;margin-bottom:7px;background-color:#FCA311;-webkit-mask-image:url("https://static.tildacdn.com/tild3530-6664-4939-b932-333730396631/star.svg");mask-image:url("https://static.tildacdn.com/tild3530-6664-4939-b932-333730396631/star.svg");-webkit-mask-size:20%;mask-size:20%;-webkit-mask-position:center center;mask-position:center center;-webkit-mask-repeat:repeat;mask-repeat:repeat;}
 #rec6351401801 .t1186__scroll-icon-wrapper{display:none;}
 #rec6353374501 .t580{box-sizing:border-box;max-width:1160px;margin:0 auto;background:#14213D;border-radius:20px;padding:60px;}
@@ -163,7 +163,7 @@
 #rec6364772001 .t649__textwrapper{box-sizing:border-box;background:#F4F5F7;border-radius:20px;padding:30px;}
 @media (max-width:480px){#rec6364772001 .t649__textwrapper{margin-bottom:0;padding:20px;}
 }
-#rec6374242001 .t232,#rec6374288801 .t232,#rec6374299701 .t232,#rec6374303201 .t232,#rec6374309201 .t232,#rec6374314401 .t232,#rec6374328201 .t232,#rec6374339301 .t232,#rec6374351201 .t232,#rec6374361601 .t232,#rec6374370401 .t232,#rec6374380101 .t232,#rec6374394501 .t232{max-width:1160px;margin:0 auto;box-sizing:border-box;background:#F4F5F7;border-radius:16px;padding:20px 30px;}
+#rec6374242001 .t232,#rec6374288801 .t232,#rec6374299701 .t232,#rec6374303201 .t232,#rec6374309201 .t232,#rec6374314401 .t232,#rec6374328201 .t232,#rec6374339301 .t232,#rec6374351201 .t232,#rec6374361601 .t232,#rec6374370401 .t232,#rec6374380101 .t232,#rec6374394501 .t232{max-width:1160px;margin:0 auto;box-sizing:border-box;background:#FFFFFF;border-radius:16px;padding:20px 30px;}
 #rec6374242001 .t232 .t-col_8,#rec6374288801 .t232 .t-col_8,#rec6374299701 .t232 .t-col_8,#rec6374303201 .t232 .t-col_8,#rec6374309201 .t232 .t-col_8,#rec6374314401 .t232 .t-col_8,#rec6374328201 .t232 .t-col_8,#rec6374339301 .t232 .t-col_8,#rec6374351201 .t232 .t-col_8,#rec6374361601 .t232 .t-col_8,#rec6374370401 .t232 .t-col_8,#rec6374380101 .t232 .t-col_8,#rec6374394501 .t232 .t-col_8{display:block !important;width:66.66% !important;max-width:none !important;margin-left:0 !important;padding-left:0 !important;padding-right:0 !important;float:none !important;}
 #rec6374242001 .t232__titlebox,#rec6374288801 .t232__titlebox,#rec6374299701 .t232__titlebox,#rec6374303201 .t232__titlebox,#rec6374309201 .t232__titlebox,#rec6374314401 .t232__titlebox,#rec6374328201 .t232__titlebox,#rec6374339301 .t232__titlebox,#rec6374351201 .t232__titlebox,#rec6374361601 .t232__titlebox,#rec6374370401 .t232__titlebox,#rec6374380101 .t232__titlebox,#rec6374394501 .t232__titlebox{padding-top:0;padding-bottom:0;}
 #rec6374242001 .t232__title,#rec6374288801 .t232__title,#rec6374299701 .t232__title,#rec6374303201 .t232__title,#rec6374309201 .t232__title,#rec6374314401 .t232__title,#rec6374328201 .t232__title,#rec6374339301 .t232__title,#rec6374351201 .t232__title,#rec6374361601 .t232__title,#rec6374370401 .t232__title,#rec6374380101 .t232__title,#rec6374394501 .t232__title{border-bottom:none;}
@@ -176,7 +176,6 @@
 @media screen and (max-width:960px){#rec6374466301 .t649__textwrapper{display:block;width:100% !important;padding:24px !important;margin-bottom:0;}
 }
 #rec6353374501 .t580{border-radius:20px 20px 0 0;padding-bottom:40px;}
-#rec6381153101.t-rec{background:transparent !important;padding-top:0 !important;padding-bottom:0 !important;}
 #rec6381153101 .t004{padding-top:0 !important;padding-bottom:0 !important;}
 #rec6381153101 .t-container{width:100% !important;max-width:1200px;margin:0 auto;padding:0 20px;box-sizing:border-box;}
 #rec6381153101 .t-col{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important;float:none !important;}
@@ -186,18 +185,10 @@
 @media screen and (max-width:960px){#rec6353374501 .t580{padding-bottom:28px;}
 #rec6381153101 .t-text{padding:0 20px 32px;}
 }
-#rec6295551001,#rec6353373301,#rec6353374501,#rec6296376201,#rec6353378301,#rec6351401701,#rec6364768401,#rec6364771201,#rec6364772001,#rec6302065601,#rec6302115301,#rec6374219401,#rec6374430301,#rec6351401801,#rec6374466301,#rec6374535901{padding-top:120px !important;padding-bottom:0 !important;}
-#rec6374535901{padding-bottom:120px !important;}
-#rec6374219401{padding-bottom:40px !important;}
 #rec6353373301 .t-section__title,#rec6374430301 .t-section__title,#rec6353378301 .t-section__title,#rec6364772001 .t-section__title,#rec6374466301 .t-section__title{margin-bottom:40px !important;}
 #rec6374219401 .t030__title{margin-bottom:0 !important;}
 #rec6374535901 .t030__title{margin-bottom:40px !important;}
 #rec6374535901 .t030__descr{margin-top:0 !important;}
-#rec6296414501,#rec6353378601,#rec6302125401,#rec6302127301,#rec6302131001,#rec6302132801,#rec6302138201,#rec6374409301,#rec6374520801{padding-top:24px !important;padding-bottom:0 !important;}
-#rec6364771801,#rec6374422301{padding-top:32px !important;padding-bottom:0 !important;}
-#rec6374242001,#rec6374288801,#rec6374299701,#rec6374303201,#rec6374309201,#rec6374314401,#rec6374328201,#rec6374339301,#rec6374351201,#rec6374361601,#rec6374370401,#rec6374380101,#rec6374394501{padding-top:12px !important;padding-bottom:0 !important;}
-#rec6374242001{padding-top:0 !important;}
-#rec6353369501{padding-top:0 !important;padding-bottom:0 !important;}
 #rec6353369501 .t-hero{height:auto !important;min-height:0 !important;padding-top:96px;padding-bottom:96px;}
 #rec6353369501 .t-hero__container{padding-top:0 !important;padding-bottom:0 !important;}
 #rec6353369501 .t-hero__buttons{align-items:center;gap:24px;}
@@ -206,15 +197,8 @@
 #rec6381153101 .t-text{padding:0 60px 32px;}
 #rec6353378601 .t004,#rec6302131001 .t004,#rec6302132801 .t004,#rec6302138201 .t004,#rec6374409301 .t004,#rec6374520801 .t004{padding-top:0 !important;padding-bottom:0 !important;}
 #rec6353378601 .t-text{box-sizing:border-box;background:#F4F5F7;border-radius:16px;padding:20px 24px;}
-@media screen and (max-width:960px){#rec6295551001,#rec6353373301,#rec6353374501,#rec6296376201,#rec6353378301,#rec6351401701,#rec6364768401,#rec6364771201,#rec6364772001,#rec6302065601,#rec6302115301,#rec6374219401,#rec6374430301,#rec6351401801,#rec6374466301,#rec6374535901{padding-top:72px !important;padding-bottom:0 !important;}
-#rec6374535901{padding-bottom:72px !important;}
-#rec6374219401{padding-bottom:24px !important;}
-#rec6353373301 .t-section__title,#rec6374430301 .t-section__title,#rec6353378301 .t-section__title,#rec6364772001 .t-section__title,#rec6374466301 .t-section__title{margin-bottom:24px !important;}
+@media screen and (max-width:960px){#rec6353373301 .t-section__title,#rec6374430301 .t-section__title,#rec6353378301 .t-section__title,#rec6364772001 .t-section__title,#rec6374466301 .t-section__title{margin-bottom:24px !important;}
 #rec6374535901 .t030__title{margin-bottom:24px !important;}
-#rec6296414501,#rec6353378601,#rec6302125401,#rec6302127301,#rec6302131001,#rec6302132801,#rec6302138201,#rec6374409301,#rec6374520801{padding-top:16px !important;padding-bottom:0 !important;}
-#rec6364771801,#rec6374422301{padding-top:24px !important;padding-bottom:0 !important;}
-#rec6374242001,#rec6374288801,#rec6374299701,#rec6374303201,#rec6374309201,#rec6374314401,#rec6374328201,#rec6374339301,#rec6374351201,#rec6374361601,#rec6374370401,#rec6374380101,#rec6374394501{padding-top:8px !important;padding-bottom:0 !important;}
-#rec6374242001{padding-top:0 !important;}
 #rec6353369501 .t-hero{padding-top:56px;padding-bottom:56px;}
 #rec6353374501 .t580{padding:32px 20px 28px;}
 #rec6364768401 .t580{padding:32px 20px;}

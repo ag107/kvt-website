@@ -422,8 +422,9 @@
   #rec6364772001 .t649__textwrapper { margin-bottom: 0; padding: 20px; }
 }
 
-/* uc-kv-dtp-faq · 267 · 13 вопросов FAQ: каждая карточка — белая на серой секции (было #F4F5F7),
-   радиус 16, внутри 20/30; поля фона карточки в 267 нет (6а); текст ответа — колонка 8/12 · 30.11, 01.12 */
+/* uc-kv-dtp-faq · 267 · 13 вопросов FAQ: каждая карточка — серая #F4F5F7 на белой секции
+   (зона «Вопросы» с 02.12), радиус 16, внутри 20/30; поля фона карточки в 267 нет (6а);
+   текст ответа — колонка 8/12 · 30.11, 01.12, 02.12 */
 #rec6374242001 .t232,
 #rec6374288801 .t232,
 #rec6374299701 .t232,
@@ -436,7 +437,7 @@
 #rec6374361601 .t232,
 #rec6374370401 .t232,
 #rec6374380101 .t232,
-#rec6374394501 .t232 { max-width: 1160px; margin: 0 auto; box-sizing: border-box; background: #FFFFFF; border-radius: 16px; padding: 20px 30px; }
+#rec6374394501 .t232 { max-width: 1160px; margin: 0 auto; box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 30px; }
 
 #rec6374242001 .t232 .t-col_8,
 #rec6374288801 .t232 .t-col_8,
@@ -529,9 +530,10 @@
    в блоке нет фона у заголовка карточки · 30.11 */
 #rec6374430301 .t-card__title { display: inline-block; box-sizing: border-box; background: #FFFFFF; border-radius: 8px; padding: 6px 10px; color: #37425A; }
 
-/* uc-kv-dtp-adjacent · 649 · «Смежные услуги»: карточки-ссылки — фон #F4F5F7, радиус 20, внутри 30;
-   в блоке нет фона карточки; на телефоне шаблон делает из карточки таблицу 50% — возвращаем блок · 30.11 */
-#rec6374466301 .t649__textwrapper { box-sizing: border-box; display: block; width: 100% !important; background: #F4F5F7; border-radius: 20px; padding: 30px; }
+/* uc-kv-dtp-adjacent · 649 · «Смежные услуги»: карточки-ссылки — белые на серой зоне «Отзывы»
+   (с 02.12), радиус 20, внутри 30; в блоке нет фона карточки; на телефоне шаблон делает
+   из карточки таблицу 50% — возвращаем блок · 30.11, 02.12 */
+#rec6374466301 .t649__textwrapper { box-sizing: border-box; display: block; width: 100% !important; background: #FFFFFF; border-radius: 20px; padding: 30px; }
 @media screen and (max-width: 960px) {
   #rec6374466301 .t649__textwrapper { display: block; width: 100% !important; padding: 24px !important; margin-bottom: 0; }
 }
@@ -735,3 +737,88 @@
 #rec6351401701 .t544__text a,
 #rec6374520801 .t-text a,
 #rec6302115301 .t030__descr a { color: #14213D !important; font-family: Manrope, sans-serif; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }
+
+/* ─────────── Зоны страницы ДТП (KV-2026-12-01-03) · 02.12 ───────────
+   Шесть смысловых зон вместо чередования: фоны и отступы — в полях блоков
+   (внутри зоны первый блок группы 60 / 40 сверху, последний 60 / 40 снизу;
+   на границе зон 90 / 60 с каждой стороны). CSS ниже — только тёмная зона,
+   контраст карточек и то, чего в настройках блоков нет. */
+
+/* uc-kv-dtp-cover-note · 3532 · строка «2 минуты в чате · без звонка и контактов»
+   под кнопкой: шаблон выводит поле «Text under buttons» после фактов, порядок
+   меняем flex-ом; размера и цвета у этого текста в настройках нет · 02.12 */
+#rec6353369501 .t-hero__content { display: flex; flex-direction: column; align-items: flex-start; }
+#rec6353369501 .t-hero__buttons { order: 1; }
+#rec6353369501 .t-hero__text { order: 2; margin-top: 24px; margin-bottom: 0; font-family: Manrope, sans-serif; font-size: 14px; line-height: 1.45; color: #666F81; }
+#rec6353369501 .t-hero__cards { order: 3; width: 100%; }
+
+/* uc-kv-dtp-cards-white · 844 · «Что получаете» в серой зоне «Как работаем»:
+   карточки белые, радиус 20, внутри 24; поля цвета карточки в 844 нет (6а) · 02.12 */
+#rec6353378301 .t844__col { background-color: #FFFFFF; border-radius: 20px; box-shadow: none; border: 0; padding: 24px; box-sizing: border-box; }
+@media screen and (max-width: 960px) {
+  #rec6353378301 .t844__col { width: calc(100% - 40px) !important; margin: 0 20px 20px !important; padding: 24px !important; }
+  #rec6353378301 .t844__col:last-child { margin-bottom: 0 !important; }
+}
+
+/* uc-kv-zone-dark · тёмная зона «Доказательства» (#14213D):
+   заголовки и текст белые, подписи белые 70 %, ссылки белые. Цвет текста в 43/1148/1281/106
+   задан стилем шаблона и общий для светлых страниц stylebook — отдельного цвета
+   для тёмной зоны в настройках нет, поэтому зона красится CSS · 02.12 */
+#rec6302115301 .t030__title,
+#rec6302065601 .t1148__title { color: #FFFFFF !important; }
+#rec6302065601 .t-section__title { color: #FFFFFF !important; }
+#rec6302065601 .t-section__descr { color: rgba(255,255,255,.7) !important; }
+#rec6302115301 .t030__descr,
+#rec6302115301 .t030__descr p { color: #FFFFFF !important; }
+#rec6302115301 .t030__descr a { color: #FFFFFF !important; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }
+#rec6302131001 .t-text,
+#rec6302131001 .t-text p,
+#rec6302131001 .t-text span,
+#rec6302138201 .t-text,
+#rec6302138201 .t-text p,
+#rec6302138201 .t-text span { color: rgba(255,255,255,.7) !important; }
+#rec6302131001 .t-text strong,
+#rec6302138201 .t-text strong { color: #FFFFFF !important; }
+#rec6302127301 .t1148__title,
+#rec6302132801 .t1148__title { color: rgba(255,255,255,.7) !important; }
+
+/* uc-kv-zone-dark · карточки ленты (сканы): белые, без тени, рамка 0 —
+   на тёмном тень не нужна; правило выше с тенью перекрываем · 02.12 */
+#rec6302065601 .t1148__img,
+#rec6302127301 .t1148__img,
+#rec6302132801 .t1148__img { background: #FFFFFF; box-shadow: none !important; border: 0 !important; }
+
+/* uc-kv-zone-dark · вкладки документов: фон rgba(255,255,255,.08), активная белая
+   с тёмным текстом; в настройках 1281 цвета только hex, прозрачности нет,
+   а стиль блока идёт после head — поэтому селектор с двумя классами · 02.12 */
+#rec6302125401 .t1281__tab.t1281__tab-style1 { background: rgba(255,255,255,.08) !important; border-color: transparent !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1 .t1281__title-text { color: #FFFFFF !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active { background: #FFFFFF !important; border-color: #FFFFFF !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active .t1281__title-text { color: #14213D !important; }
+#rec6302125401 .t1281__tab-style1_active::after { background: #FFFFFF !important; }
+
+/* uc-kv-footer-line · SYS · footer-plain 977 · разделитель между чатом и подвалом:
+   линия 1 px rgba(255,255,255,.12) по ширине сетки, над линией 0, под ней отступ блока.
+   Поля линии в 977 нет, поэтому ::before у секции · 02.12 */
+#rec6271139601 { position: relative; }
+#rec6271139601::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 1160px; max-width: calc(100% - 40px); height: 1px; background: rgba(255,255,255,.12); }
+
+/* uc-kv-dtp-mobile · 360 · отступы полей со значениями 40 / 24 / 16 / 8:
+   классы t-rec_pt-res-480 для них Tilda не создаёт, поэтому только CSS.
+   40 — границы групп внутри зоны (с каждой стороны), 60 — границы зон
+   (класс res-480_60 у Tilda есть) · 02.12 */
+@media screen and (max-width: 480px) {
+  #rec6295551001, #rec6353373301, #rec6353374501, #rec6353378301,
+  #rec6364771201, #rec6364772001, #rec6302115301, #rec6374430301,
+  #rec6374466301, #rec6374535901, #rec6351401701 { padding-top: 40px !important; }
+  #rec6441750201, #rec6295551001, #rec6353373301, #rec6296414501,
+  #rec6353378601, #rec6364768401, #rec6364771801, #rec6302065601,
+  #rec6374422301, #rec6351401801, #rec6374520801 { padding-bottom: 40px !important; }
+  #rec6296414501, #rec6353378601, #rec6302125401, #rec6302127301,
+  #rec6302131001, #rec6374409301, #rec6374520801 { padding-top: 16px !important; }
+  #rec6364771801, #rec6374422301 { padding-top: 24px !important; }
+  #rec6374219401 { padding-bottom: 24px !important; }
+  #rec6374288801, #rec6374299701, #rec6374303201, #rec6374309201,
+  #rec6374314401, #rec6374328201, #rec6374339301, #rec6374351201,
+  #rec6374361601, #rec6374370401, #rec6374380101, #rec6374394501 { padding-top: 8px !important; }
+}

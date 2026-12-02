@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02.
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02b (первый экран — в ядре чата).
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -7,10 +7,6 @@
 #kvchat .kc-pill.kc-ghost{background:transparent;border-color:rgba(20,33,61,.18);color:#666F81}
 #kvchat .kc-pill.kc-ghost:hover{background:#EEF0F3;color:#14213D}
 #kvchat .kc-pill.kc-link{border-color:transparent}
-#kvchat .kc-pill.kv-kind{border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 18px;min-width:min(260px,100%);text-align:left}
-#kvchat .kc-pill.kv-kind b{font-weight:700;font-size:16px}
-#kvchat .kc-pill.kv-kind span{font-size:14px;color:#666F81;font-weight:400}
-#kvchat .kc-pill.kv-kind:hover span{color:rgba(255,255,255,.75)}
 #kvchat .kv-avas{display:flex;flex:none}
 #kvchat .kv-avas img{width:32px;height:32px;border-radius:50%;border:2px solid #fff;object-fit:cover;background:#EEF0F3}
 #kvchat .kv-avas img+img{margin-left:-10px}
@@ -19,7 +15,6 @@
 #kvchat .kc-avatar.kv-img{background:#EEF0F3 center/cover no-repeat;color:transparent}
 #kvchat .kc-head .kc-dot{display:none}
 @media (max-width:560px){
-#kvchat .kc-pills .kc-pill.kv-kind{width:100%;min-width:0}
 #kvchat .kv-avas img{width:28px;height:28px}
 #kvchat .kc-head{gap:10px;padding:12px 14px}
 #kvchat .kc-head span{font-size:13px;line-height:1.35}
@@ -37,11 +32,6 @@
   var HEAD_TITLE = "КВ-Техно";
   var HEAD_SUB = "Бот отвечает сразу, эксперт подключится, если нужно";
   var HEAD_SUB_MOBILE = "Эксперт подключится, если нужно";
-  var GREETING = "Здравствуйте! Для кого считаем стоимость?";
-  var KINDS = {
-    "Для себя": "машина, квартира, наследство",
-    "От организации": "техника, автопарк, помещения · оплата по счёту"
-  };
 
   var root = document.getElementById("kvchat");
   if (!root || root.dataset.addon) return;
@@ -64,13 +54,13 @@
   root.addEventListener("click", function (e) {
     var p = e.target.closest && e.target.closest(".kc-pill, .kc-slot, .kc-cta, .kc-restart");
     if (!p) return;
-    var label = (p.querySelector("b") || p).textContent.trim().slice(0, 80);
+    var label = p.textContent.trim().slice(0, 80);
     if (p.classList.contains("kc-restart") || label === "Начать заново") { path.length = 0; goal("kvchat_restart"); sent = {}; return; }
     path.push(label);
     goal("kvchat_start", {}, true);
     goal("kvchat_step", { q: lastQuestion(), a: label, n: path.length });
-    if (label === "Для себя") goal("kvchat_kind_private", {}, true);
-    if (label === "От организации") goal("kvchat_kind_company", {}, true);
+    if (p.dataset.kind === "private") goal("kvchat_kind_private", {}, true);
+    if (p.dataset.kind === "company") goal("kvchat_kind_company", {}, true);
     if (/показать фото эксперту/i.test(label)) goal("kvchat_photo", {}, true);
     if (/оставить контакты/i.test(label)) goal("kvchat_contacts", {}, true);
   }, true);
@@ -89,17 +79,6 @@
       var txt = head.querySelector("div:not(.kv-avas)");
       if (txt) txt.innerHTML = "<strong>" + HEAD_TITLE + "</strong><br><span>" + (window.matchMedia && matchMedia("(max-width:560px)").matches ? HEAD_SUB_MOBILE : HEAD_SUB) + "</span>";
     }
-    var first = root.querySelector(".kc-log .kc-row .kc-bubble");
-    if (first && /^Здравствуйте! Это КВ-Техно/.test(first.textContent)) first.textContent = GREETING;
-    root.querySelectorAll(".kc-pills .kc-pill").forEach(function (p) {
-      var t = p.textContent.trim();
-      if (KINDS[t] && !p.classList.contains("kv-kind")) {
-        p.classList.add("kv-kind");
-        p.innerHTML = "<b>" + t + "</b><span>" + KINDS[t] + "</span>";
-      }
-    });
-    var kinds = root.querySelectorAll(".kc-pills .kv-kind");
-    if (kinds.length === 2 && kinds[0].textContent.indexOf("От организации") === 0) kinds[0].parentNode.appendChild(kinds[0]);
     if (root.querySelector(".kc-price:not(.kc-tzcard)")) goal("kvchat_offer", { q: lastQuestion() }, true);
     if (root.querySelector(".kc-tzcard")) goal("kvchat_tz", {}, true);
     var f = root.querySelector(".kc-form");

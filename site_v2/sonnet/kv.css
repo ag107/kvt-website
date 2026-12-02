@@ -786,7 +786,7 @@
    на тёмном тень не нужна; правило выше с тенью перекрываем · 02.12 */
 #rec6302065601 .t1148__img,
 #rec6302127301 .t1148__img,
-#rec6302132801 .t1148__img { background: #FFFFFF; box-shadow: none !important; border: 0 !important; }
+#rec6302132801 .t1148__img { background-color: #FFFFFF; box-shadow: none !important; border: 0 !important; }
 
 /* uc-kv-zone-dark · вкладки документов: фон rgba(255,255,255,.08), активная белая
    с тёмным текстом; в настройках 1281 цвета только hex, прозрачности нет,

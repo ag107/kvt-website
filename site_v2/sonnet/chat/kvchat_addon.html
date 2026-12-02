@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02c (первый экран — в ядре чата; 360: «Заново», первый экран сверху).
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02d (первый экран — в ядре чата; 360: «Заново», аватары 24, первый экран сверху без анимации).
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -15,8 +15,8 @@
 #kvchat .kc-avatar.kv-img{background:#EEF0F3 center/cover no-repeat;color:transparent}
 #kvchat .kc-head .kc-dot{display:none}
 @media (max-width:560px){
-#kvchat .kv-avas img{width:28px;height:28px}
-#kvchat .kc-head{gap:10px;padding:12px 14px}
+#kvchat .kv-avas img{width:24px;height:24px}
+#kvchat .kc-head{gap:8px;padding:12px 14px}
 #kvchat .kc-head span{font-size:13px;line-height:1.35}
 #kvchat .kc-restart{white-space:nowrap}
 }
@@ -93,7 +93,12 @@
     var rs = root.querySelector(".kc-restart");
     if (mob && rs && rs.textContent !== RESTART_MOBILE) { rs.textContent = RESTART_MOBILE; rs.setAttribute("aria-label", "Начать заново"); }
     var log = root.querySelector(".kc-log");          // первый экран: показываем с приветствия, а не с конца
-    if (log && !log.querySelector(".kc-me") && log.querySelector(".kc-group") && log.scrollTop) log.scrollTop = 0;
+    var grp = log && !log.querySelector(".kc-me") && log.querySelector(".kc-group");
+    if (grp && !grp.dataset.top) {                  // ядро крутит лог вниз плавно — отменяем без анимации
+      grp.dataset.top = "1";
+      var toTop = function () { if (!grp.isConnected) return; log.style.scrollBehavior = "auto"; log.scrollTop = 0; log.style.scrollBehavior = ""; };
+      toTop(); requestAnimationFrame(function () { requestAnimationFrame(toTop); }); setTimeout(toTop, 400);
+    }
     if (AVATARS[0]) root.querySelectorAll(".kc-avatar:not(.kv-img)").forEach(function (a) {
       a.classList.add("kv-img"); a.style.backgroundImage = "url(" + AVATARS[0] + ")";
     });

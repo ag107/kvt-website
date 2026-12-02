@@ -267,4 +267,12 @@
 #rec6374219401{padding-bottom:24px !important;}
 #rec6374288801,#rec6374299701,#rec6374303201,#rec6374309201,#rec6374314401,#rec6374328201,#rec6374339301,#rec6374351201,#rec6374361601,#rec6374370401,#rec6374380101,#rec6374394501{padding-top:8px !important;}
 }
+#rec6477076101 h1,#rec6477076101 h2{font-family:Unbounded,Arial,sans-serif !important;font-weight:500 !important;line-height:1.3 !important;}
+#rec6477076101 h2{font-size:28px !important;margin:0 0 20px !important;}
+#rec6477076101 h3{font-family:Manrope,Arial,sans-serif !important;font-weight:600 !important;font-size:18px !important;line-height:1.4 !important;margin:28px 0 12px !important;}
+#rec6477076101 p,#rec6477076101 ul,#rec6477076101 ol{font-family:Manrope,Arial,sans-serif !important;font-size:16px !important;line-height:1.6 !important;color:#14213D !important;}
+#rec6477076101 img{border-radius:16px;}
+@media (max-width:480px){#rec6477076101 h2{font-size:22px !important;}
+#rec6477076101 h3{font-size:17px !important;}
+}
 

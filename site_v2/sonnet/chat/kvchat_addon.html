@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-01b.
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02.
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -18,6 +18,13 @@
 #kvchat .kc-pill.kc-rec{border-color:#14213D}
 #kvchat .kc-avatar.kv-img{background:#EEF0F3 center/cover no-repeat;color:transparent}
 #kvchat .kc-head .kc-dot{display:none}
+@media (max-width:560px){
+#kvchat .kc-pills .kc-pill.kv-kind{width:100%;min-width:0}
+#kvchat .kv-avas img{width:28px;height:28px}
+#kvchat .kc-head{gap:10px;padding:12px 14px}
+#kvchat .kc-head span{font-size:13px;line-height:1.35}
+#kvchat .kc-restart{white-space:nowrap}
+}
 </style>
 <script>
 !function(){
@@ -29,6 +36,7 @@
   // ───────────────────────────────────────────────────────────────────
   var HEAD_TITLE = "КВ-Техно";
   var HEAD_SUB = "Бот отвечает сразу, эксперт подключится, если нужно";
+  var HEAD_SUB_MOBILE = "Эксперт подключится, если нужно";
   var GREETING = "Здравствуйте! Для кого считаем стоимость?";
   var KINDS = {
     "Для себя": "машина, квартира, наследство",
@@ -79,7 +87,7 @@
       });
       if (av.children.length) head.insertBefore(av, head.firstChild);
       var txt = head.querySelector("div:not(.kv-avas)");
-      if (txt) txt.innerHTML = "<strong>" + HEAD_TITLE + "</strong><br><span>" + HEAD_SUB + "</span>";
+      if (txt) txt.innerHTML = "<strong>" + HEAD_TITLE + "</strong><br><span>" + (window.matchMedia && matchMedia("(max-width:560px)").matches ? HEAD_SUB_MOBILE : HEAD_SUB) + "</span>";
     }
     var first = root.querySelector(".kc-log .kc-row .kc-bubble");
     if (first && /^Здравствуйте! Это КВ-Техно/.test(first.textContent)) first.textContent = GREETING;

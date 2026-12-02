@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02b (первый экран — в ядре чата).
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02c (первый экран — в ядре чата; 360: «Заново», первый экран сверху).
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -34,6 +34,7 @@
   var HEAD_TITLE = "КВ-Техно";
   var HEAD_SUB = "Бот отвечает сразу, эксперт подключится, если нужно";
   var HEAD_SUB_MOBILE = "Эксперт подключится, если нужно";
+  var RESTART_MOBILE = "Заново";
 
   var root = document.getElementById("kvchat");
   if (!root || root.dataset.addon) return;
@@ -88,6 +89,11 @@
       var prev = f.previousElementSibling, t = prev ? prev.textContent : "";
       goal(/голосом/.test(t) ? "kvchat_idle_form" : "kvchat_form", {}, true);
     }
+    var mob = window.matchMedia && matchMedia("(max-width:560px)").matches;
+    var rs = root.querySelector(".kc-restart");
+    if (mob && rs && rs.textContent !== RESTART_MOBILE) { rs.textContent = RESTART_MOBILE; rs.setAttribute("aria-label", "Начать заново"); }
+    var log = root.querySelector(".kc-log");          // первый экран: показываем с приветствия, а не с конца
+    if (log && !log.querySelector(".kc-me") && log.querySelector(".kc-group") && log.scrollTop) log.scrollTop = 0;
     if (AVATARS[0]) root.querySelectorAll(".kc-avatar:not(.kv-img)").forEach(function (a) {
       a.classList.add("kv-img"); a.style.backgroundImage = "url(" + AVATARS[0] + ")";
     });

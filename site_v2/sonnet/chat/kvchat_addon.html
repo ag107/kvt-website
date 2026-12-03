@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-03e (вход #chat-photo — форма проверки по фото; первый экран — в ядре чата; 360: «Заново», аватары 24, первый экран сверху без анимации).
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-03f (кнопка к чату по типу страницы, подпись шапки; вход #chat-photo — форма проверки по фото; первый экран — в ядре чата; 360: «Заново», аватары 24, первый экран сверху без анимации).
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -32,8 +32,13 @@
   ];
   // ───────────────────────────────────────────────────────────────────
   var HEAD_TITLE = "КВ-Техно";
-  var HEAD_SUB = "Бот отвечает сразу, эксперт подключится, если нужно";
-  var HEAD_SUB_MOBILE = "Эксперт подключится, если нужно";
+  var HEAD_SUB = "Бот отвечает сразу. Сложный случай эксперт или юрист разберёт по телефону";
+  var HEAD_SUB_MOBILE = "Бот отвечает сразу";
+  // Кнопка к чату (Шеф 03.12): на страницах споров — «Проверить мой случай», на оценках — «Рассчитать стоимость».
+  // Плавающая кнопка на телефоне и заголовок блока с чатом (в SYS · footer-chat — «Проверить мой случай») меняются по адресу страницы.
+  var CTA_MAIN = "Проверить мой случай", CTA_VALUATION = "Рассчитать стоимость";
+  var IS_VALUATION = /\/ocenka-(?!ushcherb)/.test(location.pathname);
+  var CTA = IS_VALUATION ? CTA_VALUATION : CTA_MAIN;
   var RESTART_MOBILE = "Заново";
 
   var root = document.getElementById("kvchat");
@@ -98,6 +103,14 @@
       grp.dataset.top = "1";
       var toTop = function () { if (!grp.isConnected) return; log.style.scrollBehavior = "auto"; log.scrollTop = 0; log.style.scrollBehavior = ""; };
       toTop(); requestAnimationFrame(function () { requestAnimationFrame(toTop); }); setTimeout(toTop, 400);
+    }
+    var fab = document.getElementById("kvchat-fab");
+    if (fab && fab.textContent !== CTA) fab.textContent = CTA;
+    if (IS_VALUATION && !root.dataset.cta) {        // заголовок блока с чатом: «Проверить мой случай» → «Рассчитать стоимость»
+      root.dataset.cta = "1";
+      document.querySelectorAll(".t-title, .t-section__title, .t-name, h1, h2, h3").forEach(function (h) {
+        if (h.textContent.trim() === CTA_MAIN && !h.closest(".t-btn, a, button")) h.textContent = CTA_VALUATION;
+      });
     }
     if (AVATARS[0]) root.querySelectorAll(".kc-avatar:not(.kv-img)").forEach(function (a) {
       a.classList.add("kv-img"); a.style.backgroundImage = "url(" + AVATARS[0] + ")";

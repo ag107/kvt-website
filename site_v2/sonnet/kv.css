@@ -844,7 +844,8 @@
    Перенесено из head страницы 440771209. Tilda ставит перед блоком
    <a name="kv-…"></a>, поэтому селектор — этот якорь + соседний .t-rec:
    правило работает на любой странице с тем же якорем и не задевает v1.
-   Якоря: kv-advantages / kv-cards-white / kv-plate / kv-section / kv-faq / kv-expert. */
+   Якоря: kv-advantages / kv-cards-white / kv-plate / kv-plate-dark /
+   kv-plate-dark-note / kv-section / kv-faq / kv-expert. */
 
 /* uc-kv-anchor-advantages · 844 «SHARED · преимущества · оценка» ·
    карточки #F4F5F7, радиус 20, без тени, внутри 24; на ≤960 поля 20 · 03.12 */
@@ -880,6 +881,37 @@ a[name="kv-section"] + .t-rec .t-card__col:last-child { margin-bottom: 0 !import
    в 106 нет полей фона и радиуса · 03.12 */
 a[name="kv-plate"] + .t-rec .t004 { padding-top: 0 !important; padding-bottom: 0 !important; }
 a[name="kv-plate"] + .t-rec .t-text { box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 24px; }
+
+/* uc-kv-anchor-plate-dark · 580 тёмная плашка: карточка 1160, радиус 20 сверху и прямые снизу,
+   внутри 72 сверху / 40 снизу, поля 60 (20 на телефоне). Копия правил ДТП #rec6353374501,
+   чтобы плашка выглядела одинаково на всех страницах · 03.12 */
+a[name="kv-plate-dark"] + .t-rec .t580 { box-sizing: border-box; max-width: 1160px; margin: 0 auto; background: #14213D; border-radius: 20px; padding: 60px; }
+a[name="kv-plate-dark"] + .t-rec .t580 { border-radius: 20px 20px 0 0; padding-bottom: 40px; }
+a[name="kv-plate-dark"] + .t-rec .t580 { padding: 72px 60px 40px; }
+@media (max-width: 960px) {
+  a[name="kv-plate-dark"] + .t-rec .t580 { margin: 0 20px; padding: 40px 20px; }
+}
+@media screen and (max-width: 960px) {
+  a[name="kv-plate-dark"] + .t-rec .t580 { padding-bottom: 28px; }
+  a[name="kv-plate-dark"] + .t-rec .t580 { padding: 32px 20px 28px; }
+}
+@media screen and (max-width: 480px) {
+  a[name="kv-plate-dark"] + .t-rec { padding-top: 40px !important; }
+}
+
+/* uc-kv-anchor-plate-dark-note · 106 подпись внутри тёмной плашки: нижняя часть той же
+   карточки 1160, фон #14213D, нижние углы 20, текст 14 белый 70 %, слева 80 (40 на телефоне),
+   чтобы край совпал с текстом плашки. Копия правил ДТП #rec6381153101 · 03.12 */
+a[name="kv-plate-dark-note"] + .t-rec .t004 { padding-top: 0 !important; padding-bottom: 0 !important; }
+a[name="kv-plate-dark-note"] + .t-rec .t-container { width: 100% !important; max-width: 1200px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; }
+a[name="kv-plate-dark-note"] + .t-rec .t-col { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; float: none !important; }
+a[name="kv-plate-dark-note"] + .t-rec .t-text { width: 100%; box-sizing: border-box; background: #14213D; border-radius: 0 0 20px 20px; padding: 0 60px 44px 80px; font-family: Manrope, sans-serif; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,.7); }
+a[name="kv-plate-dark-note"] + .t-rec .t-text p { margin: 0; max-width: 550px; }
+a[name="kv-plate-dark-note"] + .t-rec .t-text a { color: #FFFFFF !important; font-family: Manrope, sans-serif; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }
+a[name="kv-plate-dark-note"] + .t-rec .t-text { padding: 0 60px 32px 80px; }
+@media screen and (max-width: 960px) {
+  a[name="kv-plate-dark-note"] + .t-rec .t-text { padding: 0 20px 32px 40px; }
+}
 
 /* uc-kv-anchor-expert · 544 «SHARED · оценщик · Горобец»: имя Unbounded 500 24 (20),
    роль и текст Manrope 16, ссылка #14213D · 03.12 */

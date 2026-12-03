@@ -1,4 +1,4 @@
-<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-02d (первый экран — в ядре чата; 360: «Заново», аватары 24, первый экран сверху без анимации).
+<!-- КВ-Техно · чат · блок 3 из 3: надстройка (вид первого экрана + цели Метрики). Версия 2026-12-03e (вход #chat-photo — форма проверки по фото; первый экран — в ядре чата; 360: «Заново», аватары 24, первый экран сверху без анимации).
      Ядро чата (блоки 1 и 2) не меняется. Скрыть этот блок = вернуть всё как было. -->
 <style>
 #kvchat .kc-pill{background:#fff;border:1.5px solid rgba(20,33,61,.35);border-radius:999px;color:#14213D}
@@ -103,6 +103,27 @@
       a.classList.add("kv-img"); a.style.backgroundImage = "url(" + AVATARS[0] + ")";
     });
   }
+  // ── Вход «Показать фото эксперту» со страницы: ссылка #chat-photo → чат с формой проверки по фото (02e) ──
+  function openPhoto() {
+    var chat = root.querySelector(".kc-chat") || root;
+    var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    chat.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+    if (!window.kvChat || typeof window.kvChat.photo !== "function") return;   // ядро без патча: просто прокрутка к чату
+    var tries = 0;
+    (function run() {                // ждём первый экран чата, иначе его кнопки встанут под формой
+      if (!root.querySelector(".kc-pills") && tries++ < 30) { setTimeout(run, 100); return; }
+      path.push("Показать фото эксперту"); goal("kvchat_start", {}, true); goal("kvchat_photo", { from: "page" }, true);
+      window.kvChat.photo();
+    })();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href$="#chat-photo"]');
+    if (!a) return;
+    e.preventDefault(); e.stopPropagation();
+    openPhoto();
+  }, true);
+  if (location.hash === "#chat-photo") setTimeout(openPhoto, 300);
+
   new MutationObserver(decorate).observe(root, { childList: true, subtree: true });
   decorate();
 }();

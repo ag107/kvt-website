@@ -941,3 +941,25 @@ a[name="kv-faq"] + .t-rec .t232__text p:last-child { margin-bottom: 0; }
   a[name="kv-faq"] + .t-rec .t232 .t-col_8 { width: 100% !important; }
   a[name="kv-faq"] + .t-rec .t232__title { font-size: 16px !important; }
 }
+
+/* uc-kv-prices · 513 «Цены на оценку автомобиля»: заголовок, лид и ссылка по левому краю,
+   линия #E5E5E5, цена без переноса, условие #666F81; 360 — цена над названием · 03.12 */
+a[name="kv-prices"] + .t-rec .js-block-header-title,
+a[name="kv-prices"] + .t-rec .js-block-header-descr { text-align: left !important; margin-left: 0 !important; margin-right: 0 !important; }
+a[name="kv-prices"] + .t-rec .js-block-header-descr { max-width: 560px; }
+a[name="kv-prices"] + .t-rec .t-section__title { margin-bottom: 16px; }
+a[name="kv-prices"] + .t-rec .t-section__descr { margin-bottom: 40px; }
+a[name="kv-prices"] + .t-rec .t513__leftcol { width: 25%; }
+a[name="kv-prices"] + .t-rec .t513__rightcol { width: 58.33%; }
+a[name="kv-prices"] + .t-rec .t513__time { white-space: nowrap; }
+a[name="kv-prices"] + .t-rec .t513__line { background: #E5E5E5; opacity: 1; }
+a[name="kv-prices"] + .t-rec .t513__text { color: #666F81; }
+@media screen and (max-width: 960px) {
+  a[name="kv-prices"] + .t-rec .t513__leftcol { width: 100%; }
+  a[name="kv-prices"] + .t-rec .t513__rightcol { width: 100%; }
+  a[name="kv-prices"] + .t-rec .t513__time { white-space: normal; }
+  a[name="kv-prices"] + .t-rec .t-section__descr { margin-bottom: 24px; }
+}
+
+/* uc-kv-prices-note · 106 под блоком цен: 14 px, вторичный цвет, по левому краю · 03.12 */
+a[name="kv-prices-note"] + .t-rec .t-text { color: #666F81; }

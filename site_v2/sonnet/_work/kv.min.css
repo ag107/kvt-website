@@ -336,23 +336,26 @@ a[name="kv-prices"] + .t-rec .js-block-header-title,a[name="kv-prices"] + .t-rec
 a[name="kv-prices"] + .t-rec .js-block-header-descr{max-width:560px;}
 a[name="kv-prices"] + .t-rec .t-section__title{margin-bottom:20px !important;}
 a[name="kv-prices"] + .t-rec .t-section__descr{margin-bottom:40px !important;}
-a[name="kv-prices"] + .t-rec .t513__linewrapper,a[name="kv-prices"] + .t-rec .t513__leftcol,a[name="kv-prices"] + .t-rec .t513__rightcol{box-sizing:border-box !important;max-width:none !important;margin-left:0 !important;margin-right:0 !important;padding-left:20px !important;padding-right:20px !important;}
-a[name="kv-prices"] + .t-rec .t513__linewrapper{width:100% !important;}
-a[name="kv-prices"] + .t-rec .t513__leftcol{width:280px !important;margin-top:28px !important;margin-bottom:28px !important;}
-a[name="kv-prices"] + .t-rec .t513__rightcol{width:calc(100% - 280px) !important;margin-top:28px !important;margin-bottom:28px !important;}
-a[name="kv-prices"] + .t-rec .t513__title.t513__bottommargin{margin-bottom:8px !important;}
-a[name="kv-prices"] + .t-rec .t513__personwrapper.t513__bottommargin{margin-bottom:4px !important;}
-a[name="kv-prices"] + .t-rec .t513__title{line-height:1.25 !important;}
-a[name="kv-prices"] + .t-rec .t513__persname,a[name="kv-prices"] + .t-rec .t513__text{line-height:1.35 !important;}
+a[name="kv-prices"] + .t-rec .t513__linewrapper{box-sizing:border-box !important;max-width:none !important;width:100% !important;margin:0 !important;padding:0 20px !important;}
+a[name="kv-prices"] + .t-rec .t513__row{display:grid !important;box-sizing:border-box !important;width:100% !important;margin:0 !important;padding:28px 20px !important;grid-template-columns:minmax(0,1fr) 200px;grid-template-areas:"name price" "cond price" "term price";column-gap:40px;align-items:start;}
+a[name="kv-prices"] + .t-rec .t513__row::after{display:none !important;}
+a[name="kv-prices"] + .t-rec .t513__rightcol{display:contents !important;}
+a[name="kv-prices"] + .t-rec .t513__title{grid-area:name;margin:0 0 8px !important;line-height:1.25 !important;}
+a[name="kv-prices"] + .t-rec .t513__text{grid-area:cond;margin:0 0 4px !important;line-height:1.35 !important;color:#14213D !important;}
+a[name="kv-prices"] + .t-rec .t513__personwrapper{grid-area:term;margin:0 !important;}
+a[name="kv-prices"] + .t-rec .t513__persname{line-height:1.35 !important;font-weight:400 !important;color:#666F81 !important;}
+a[name="kv-prices"] + .t-rec .t513__leftcol{grid-area:price;width:auto !important;max-width:none !important;margin:0 !important;padding:0 !important;text-align:right !important;}
 a[name="kv-prices"] + .t-rec .t513__time{white-space:nowrap;}
 a[name="kv-prices"] + .t-rec .t513__line{background:#E5E5E5;opacity:1;}
-a[name="kv-prices"] + .t-rec .t513__text{color:#666F81;}
 @media screen and (max-width:960px){a[name="kv-prices"] + .t-rec .t-section__title{margin-bottom:20px !important;}
 a[name="kv-prices"] + .t-rec .t-section__descr{margin-bottom:24px !important;}
-a[name="kv-prices"] + .t-rec .t513__linewrapper{width:100% !important;}
-a[name="kv-prices"] + .t-rec .t513__leftcol{width:100% !important;margin-top:20px !important;margin-bottom:8px !important;}
-a[name="kv-prices"] + .t-rec .t513__rightcol{width:100% !important;margin-top:0 !important;margin-bottom:20px !important;}
+a[name="kv-prices"] + .t-rec .t513__row{grid-template-columns:1fr;grid-template-areas:"name" "price" "cond" "term";padding:20px !important;column-gap:0;}
+a[name="kv-prices"] + .t-rec .t513__title{margin-bottom:0 !important;}
+a[name="kv-prices"] + .t-rec .t513__leftcol{margin-top:8px !important;text-align:left !important;}
 a[name="kv-prices"] + .t-rec .t513__time{white-space:normal;}
+a[name="kv-prices"] + .t-rec .t513__text{margin-top:8px !important;margin-bottom:0 !important;}
+a[name="kv-prices"] + .t-rec .t513__personwrapper{margin-top:4px !important;}
 }
 a[name="kv-prices-note"] + .t-rec .t-text{color:#666F81;}
+a[name="kv-prices-note"] + .t-rec .t-text p + p{margin-top:12px;font-size:16px;line-height:1.4;}
 

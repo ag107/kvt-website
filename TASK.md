@@ -27,7 +27,7 @@
    - `/services/ekspertiza-rulevoy-reyki` — A02
    - `/services/ekspertiza-traktora` — A03
    - `/services/ekspertiza-selskohozyaystvennoy-tehniki` — A04
-   - `/services/ekspertiza-kvadrocikla` — A05
+   - `/services/ekspertiza-kvadrocikla` — A05 (исправлено 04.12, 00:50: поломка в первые месяцы, заводской брак — забери `meta.csv` заново)
 4. **301 со старых карточек** — только после того, как страница из п. 3 открывается (200). Старый адрес — колонка `old_url` в `page_list_v5.csv`:
    - `/tproduct/1-982300039481-ekspertiza-lkp-avtomobilya` → `/services/ekspertiza-lkp-avtomobilya`
    - `/tproduct/1-327411085321-ekspertiza-rulevoi-reiki` → `/services/ekspertiza-rulevoy-reyki`

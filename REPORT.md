@@ -1,137 +1,153 @@
-# REPORT — KV-2026-12-04-01
+# REPORT
 
-**Выполнено:** 04.12.2026, ночная сборка. **Проверено только то, что указано ниже.**
+| Поле | Значение |
+|---|---|
+| Задача | `KV-2026-12-04-02` |
+| Выполнено | 04.12.2026, ~03:10 |
+| Проверено | только то, что указано ниже |
 
-## Часть В. Первое — откат глобального
+## 1. Подвал: кнопка «Проверить мой случай»
 
-| Что | Было | Стало |
-|---|---|---|
-| `headerpageid` | **38326068** («Главное меню Header») | **418694209** (`SYS · header`) |
-| `footerpageid` | **15043803** («Footer») | **415637709** (`SYS · footer-chat`) |
+- `SYS · footer-plain` **415637609**, блок `977` **6271139601**, поле `text`:
+  `<a href="#chat" class="uc-kv-footer-btn">Узнать стоимость</a>` → **«Проверить мой случай»**. Больше в подвале ничего не менялось.
+- BAK до правки: **441979009** `BAK · SYS · footer-plain · 04.12`, папка `99 Черновики` (10259109), alias пуст, `nosearch`, **не опубликован**.
+- Подвал переопубликован (415637609).
+- Проверено на двух страницах запросом HTML и в браузере:
+  - v2 `/services/ekspertiza-lkp-avtomobilya` — `uc-kv-footer-btn` = «Проверить мой случай»;
+  - старая `/about-company` — то же; дополнительно главная `/` — то же.
+- Переопубликованы **112** существующих живых страниц (список в п. 7; включая 18 базовых страниц ночи), подвал — отдельно. У витрин, служебных `SYS`/`TPL`-страниц, `/menu` и 404 стоит `nofooter` — подвал у них не выводится, их не переопубликовывала.
 
-Откат — одной правкой `update_project_settings` с этими двумя значениями.
+## 2. Статьи — базовые страницы (папка `03 Блог`)
 
-**Разведка 3 старых страниц (только чтение):** `/`, `/prices`, `/services/ekspertiza-zaliva-kvartiry` — у всех `noheader`/`nofooter` пустые, своих блоков шапки/подвала в записях нет (первый блок — `360` загрузка, затем `215` якорь/контент). Шапка и подвал приходили **из настроек сайта**, не блоками внутри страницы.
+Папка **`03 Блог` 10853109** создана. Все страницы — копия образца `TPL · T2 базовая` 441935509, лишние блоки скрыты (видны: 3 Alias шапки → обложка `3532` → 5 Alias `SYS · footer-chat` → 3 Alias `SYS · footer-plain`), `noheader`/`nofooter`, `nosearch`, опубликованы.
 
-Переопубликованы все опубликованные старые страницы, кроме витрин (`98 Витрины блоков`) и `BAK`/`OLD` — всего ~90 страниц. v2 (`429078809`, `440771209`, `441363809`, `440582009`, `/menu`) и новые страницы части Б **не переопубликовывались** (у них `noheader`/`nofooter`).
-
-### Домашняя `/` (19013450)
-
-После первой постраничной сборки на 360 обнаружилось наложение: фиксированная мобильная шапка (`tmenu-mobile`, 65 px) перекрывала первый экран (H1 начинался с y=20). Исправлено: 11 ручных Alias шапки/подвала **скрыты**, `noheader`/`nofooter` сняты (страница переведена на общие шапку и подвал), у обложки `712` `842596386` поставлен `margintop_res_480=75px`. Проверено 1440/360: шапка одна, H1 на 360 с y=95, чат один, `scrollWidth` 360/1440. BAK — **441947009** `BAK · Главная · 04.12`.
-
-### Старые страницы: проверка 1440/360
-
-Все, кроме отмеченных, — **200**, шапка одна и новая, меню открывается (`tmenu-mobile_opened`), `#kvchat` один, `#chat` ведёт к подвальному чату, `scrollWidth` = ширине.
-
-| url | 1440 | 360 | Примечание |
-|---|---|---|---|
-| `/` | ок | ок | глобальные шапка/подвал; H1 не перекрыт |
-| `/prices` | ок | ок | был свой старый чат — 4 блока скрыты (BAK **441954309**); старый якорь `chat` убран у `6269500001` |
-| `/services/ekspertiza-zaliva-kvartiry` | ок | ок | — |
-| `/services/ocenka-ushcherba-avtomobilya` | ок | ок | — |
-| `/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta` | ок | ок | — |
-| `/spory-s-avtoservisom` | ок | ок | — |
-| `/about-company` | ок | ок | — |
-| `/contact` | ок | ок | — |
-| `/nezavisimaya-ekspertiza` | ок | ок | — |
-| `/nezavisimaya-ocenka` | ок | ок | — |
-| `/ekspertiza-avtomobiley` | ок | ок | — |
-| `/strahovye-spory` | ок | ок | — |
-| `/ocenka-ushcherba` | ок | ок | — |
-| `/ocenka-dlya-suda` | ок | ок | — |
-| `/ocenka-dlya-nasledstva` | ок | ок | — |
-| `/ocenka-transporta` | ок | ок | — |
-| `/avtoyuristy` | ок | ок | — |
-| `/ekspertiza-tehniki` | ок | ок | — |
-| `/ocenka-oborudovaniya` | ок | ок | — |
-| `/avtotehnicheskaya-ekspertiza` | ок | ок | — |
-| `/ekspertiza-spectehniki` | ок | **401** | старый Zero Block 540 px + лента `1148`; к шапке не относится |
-| `/ocenka-gruzovyh-avtomobiley` | ок | ок | — |
-| `/ekspertiza-oborudovaniya` | ок | ок | — |
-| `/cases` | ок | **419** | старый `t915` feed, известно с 29.11 |
-| `/blog` | ок | **368** | старый `t915` feed |
-| `/garantii` | ок | **449** | старый скрытый `t795`, H2 шире контейнера |
-| `/dostavka-i-oplata` | ок | ок | — |
-| `/uslugi` | **404** | **404** | страницы нет; в новом меню ссылки нет |
-| `/blog/malo-vyplatili-po-osago` | ок | ок | — |
-| `/cases/kia-optima-strahovaya-malo-vyplatila-po-osago` | ок | ок | — |
-
-**Горизонтальный скролл на 360** остался на 4 старых страницах: `/ekspertiza-spectehniki`, `/cases`, `/blog`, `/garantii`. Это старый контент (Zero Block / `t915` / `t795`), не шапка и не подвал: у шапки и подвала `scrollWidth` 360. Шапка/подвал на них не откатывались.
-
-## Часть А. Образец
-
-**441935509** `TPL · T2 базовая` — копия оценки авто 441363809, папка `00 Система`, alias пуст, `nosearch`, не в поиске. Видимы только: 3 Alias шапки → обложка `3532` → 5 Alias `SYS · footer-chat` → 3 Alias `SYS · footer-plain`; остальные 28 видимых блоков скрыты. У обложки: H1 «Экспертиза для суда», лид — Description P229, факты `list=[]`, кнопка «Проверить мой случай» → `#chat`. Опубликован как `/page441935509.html` для скриншотов. Скриншоты: `review/KV-2026-12-04-01/base_1440.png`, `base_360.png` — шапка, обложка, чат, подвал; `scrollWidth` 1440/360.
-
-## Часть Б. Новые страницы (18)
-
-Все адреса были свободны; созданы копией образца, папка `02 Услуги` (разделы — `01 Разделы`, id **10852709**), `nosearch`, `noheader`/`nofooter`, опубликованы.
-
-| # | url | pageid | meta | статус |
+| URL | pageid | H1 (= meta H1) | обложка `3532` | статус |
 |---|---|---|---|---|
-| 1 | `/ekspertiza-dlya-suda` | 441938509 | P229 | 200; карточки `649` 6517247601: 3 услуги раздела |
-| 2 | `/dlya-biznesa` | 441938609 | P232 | 200; дочерних страниц в CSV нет — блок карточек не ставился |
-| 3 | `/services/ocenka-utraty-tovarnoy-stoimosti` | 441938809 | P179 | 200 |
-| 4 | `/services/ekspertiza-avtomobilya-dlya-suda` | 441938909 | P015 | 200 |
-| 5 | `/services/trasologicheskaya-ekspertiza` | 441939009 | P184 | 200 |
-| 6 | `/services/ekspertiza-dvigatelya` | 441939109 | P111 | 200 |
-| 7 | `/services/ekspertiza-akpp` | 441939309 | P176 | 200 |
-| 8 | `/services/recenzii-na-ekspertizy` | 441939409 | P007 | 200 |
-| 9 | `/services/ocenka-stroitelnoy-tehniki` | 441939609 | P112 | 200 |
-| 10 | `/services/ocenka-motocikla` | 441939709 | P180 | 200 |
-| 11 | `/services/ocenka-avtomobilya-dlya-suda` | 441939809 | P071 | 200 |
-| 12 | `/services/ocenka-nedvizhimosti-dlya-suda` | 441939909 | P087 | 200 |
-| 13 | `/services/ocenka-imushchestva-pri-bankrotstve` | 441940009 | P183 | 200 |
-| 14 | `/services/ocenka-akciy-i-doley-dlya-nasledstva` | 441940109 | P182 | 200 |
-| 15 | `/services/ocenka-nedvizhimosti-dlya-nasledstva` | 441940309 | P038 | 200 |
-| 16 | `/services/ocenka-oruzhiya-dlya-nasledstva` | 441940409 | P040 | 200 |
-| 17 | `/services/otsenka-stankov` | 441940509 | P233 | 200 |
-| 18 | `/services/recenziya-na-ocenku` | 441940609 | P235 | 200 |
+| `/blog/akt-o-zalive-kvartiry` | **441979109** | Акт о заливе квартиры | 6517673801 | 200 |
+| `/blog/kak-vzyskat-ushcherb-ot-zaliva` | **441979309** | Как взыскать ущерб от залива квартиры | 6517681301 | 200 |
+| `/blog/dtp-bez-osago-u-vinovnika` | **441979509** | ДТП без ОСАГО у виновника | 6517690901 | 200 |
 
-H1/Title/Description — из `meta.csv`; кнопка: «Рассчитать стоимость» у страниц оценки, «Проверить мой случай» у экспертиз и разделов. Проверено на `/ekspertiza-dlya-suda`: 1440/360, `scrollWidth` 360/1440, `noindex`, canonical, 3 карточки, `#chat` (scrollY 1423, chatTop 0). Остальные 17 — выборочно не проверялись поштучно; публикация вернула 200-ссылки.
+Лид = Description из `build/data/meta.csv`, кнопка «Проверить мой случай» → `#chat`, `list=[]`. `meta_title` = Title, `meta_descr` = Description, `og:*` — те же Title/Description. `nosearch` включён, в HTML `<meta name="robots" content="noindex">`.
 
-## Часть Г. Обход ссылок
+## 3. Услуги с переносом адреса (папка `02 Услуги`)
 
-Ссылки собраны из шапки (`6227000501`, `6226999501`, `6271695701`), подвала (`6185157701`, `6271139601`, `6271145201`, `6271153401`) и `/menu` (1440; на 360 те же адреса + ME503). Коды — `fetch` с редиректами.
+Тем же способом; `nosearch` **выключен** — в HTML тега `robots` нет.
 
-### 200
+| URL | pageid | H1 (= meta H1) | обложка `3532` | статус |
+|---|---|---|---|---|
+| `/services/ekspertiza-lkp-avtomobilya` | **441979709** | Экспертиза ЛКП автомобиля | 6517699401 | 200 |
+| `/services/ekspertiza-rulevoy-reyki` | **441980009** | Экспертиза рулевой рейки | 6517706001 | 200 |
+| `/services/ekspertiza-traktora` | **441980109** | Экспертиза трактора | 6517712401 | 200 |
+| `/services/ekspertiza-selskohozyaystvennoy-tehniki` | **441980209** | Экспертиза сельскохозяйственной техники | 6517718901 | 200 |
+| `/services/ekspertiza-kvadrocikla` | **441980309** | Экспертиза квадроцикла | 6517725601 | 200 |
 
-**v2:** `/menu`, `/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp`, `/services/ocenka-avtomobilya-dlya-nasledstva`, `/services/ocenka-rynochnoj-stoimosti-avtomobilya`.
+Лид = Description, кнопка «Проверить мой случай» → `#chat`. `meta_title` = Title, `meta_descr` = Description. Title/Description всех 8 страниц (пп. 2 и 3) сверены с `meta.csv` программно (`<title>` и `<meta name="description">`) — **0 расхождений**.
 
-**Базовые (часть Б):** `/ekspertiza-dlya-suda`, `/dlya-biznesa`, `/services/ocenka-utraty-tovarnoy-stoimosti`, `/services/ekspertiza-avtomobilya-dlya-suda`, `/services/trasologicheskaya-ekspertiza`, `/services/ekspertiza-dvigatelya`, `/services/ekspertiza-akpp`, `/services/recenzii-na-ekspertizy`, `/services/ocenka-stroitelnoy-tehniki`, `/services/ocenka-motocikla`, `/services/ocenka-avtomobilya-dlya-suda`, `/services/ocenka-nedvizhimosti-dlya-suda`, `/services/ocenka-imushchestva-pri-bankrotstve`, `/services/ocenka-akciy-i-doley-dlya-nasledstva`, `/services/ocenka-nedvizhimosti-dlya-nasledstva`, `/services/ocenka-oruzhiya-dlya-nasledstva`, `/services/otsenka-stankov`, `/services/recenziya-na-ocenku`.
+## 4. 301 со старых карточек — **не работает, причина ниже**
 
-**Старые с новой шапкой:** `/`, `/prices`, `/about-company`, `/contact`, `/cases`, `/blog`, `/garantii`, `/jobs`, `/policy`, `/nezavisimaya-ekspertiza`, `/nezavisimaya-ocenka`, `/ekspertiza-avtomobiley`, `/avtoyuristy`, `/strahovye-spory`, `/spory-s-avtoservisom`, `/ocenka-ushcherba`, `/ocenka-dlya-suda`, `/ocenka-dlya-nasledstva`, `/ocenka-transporta`, `/ekspertiza-tehniki`, `/ekspertiza-oborudovaniya`, `/ocenka-oborudovaniya`, `/ocenka-gruzovyh-avtomobiley`, `/ekspertiza-spectehniki`, `/avtotehnicheskaya-ekspertiza`, `/dostavka-i-oplata`, `/blog/malo-vyplatili-po-osago` и др. из списка — 200. `/blog/akt-o-zalive-kvartiry` — 404 (см. ниже).
+### Список 301 ДО
 
-### 404 (отдельный список)
+1. `/contact/…chertanovo-centralnoe-yuao-moskvy` → `…chertanovo-centralnoe`
+2. `/contact/…veshnyaki-vao-moskvy` → `…veshnyaki`
+3. `/index.php` → `/`
+4. `/ekspertiza-remonta-v-avtoservise` → `/ekspertiza-remonta-avtomobilya`
+5. `/all-services` → `/services`
+6. `/ocenka-nedvizhimosti` → `/`
+7. `/kompleksnye-resheniya-po-vozmeshcheniyu-ushcherba` → `/`
+8. `/services/ehkspertiza-nekachestvennogo-remonta-avtomobilya` → `/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta`
 
-- `/blog/akt-o-zalive-kvartiry`
-- `/blog/kak-vzyskat-ushcherb-ot-zaliva`
-- `/blog/dtp-bez-osago-u-vinovnika`
-- `/services/ekspertiza-selskohozyaystvennoy-tehniki`
-- `/services/ekspertiza-lkp-avtomobilya`
-- `/services/ekspertiza-rulevoy-reyki`
-- `/uslugi` (из старого списка; в новой шапке/подвале не используется)
+### Список 301 ПОСЛЕ (добавлено 5)
 
-Внешние ссылки (VK, Max, Яндекс.Карты) не проверялись на код — внешние.
+9. `/tproduct/1-982300039481-ekspertiza-lkp-avtomobilya` → `/services/ekspertiza-lkp-avtomobilya`
+10. `/tproduct/1-327411085321-ekspertiza-rulevoi-reiki` → `/services/ekspertiza-rulevoy-reyki`
+11. `/tproduct/1-998804590991-ekspertiza-traktora` → `/services/ekspertiza-traktora`
+12. `/tproduct/1-776686130551-ekspertiza-selskohozyaistvennoi-tehniki` → `/services/ekspertiza-selskohozyaystvennoy-tehniki`
+13. `/tproduct/1-527322125971-ekspertiza-kvadrotsikla` → `/services/ekspertiza-kvadrocikla`
 
-## Часть Д. Блок цен на оценку авто
+Правила сохранены (`get_redirect_301s` вернул все 13).
 
-BAK **441970609** `BAK · Оценка авто · цены · 04.12` (99 Черновики, alias пуст, не опубликован). На **441363809** сразу после `106` 6510806601 («По документам оплата…») вставлены копии с витрины 441771709: `513` **6517563501**, `106` **6517565301**; якоря `kv-prices` / `kv-prices-note` на копиях. Порядок в DOM: после `6510806601` идут `6517563501`, `6517565301`.
+### Результат проверки (`curl`, kv-techno.ru и kv-techno.tilda.ws)
 
-Проверено 1440/360: 5 строк; 1440 — название x 140, цена x 1100 (справа), на одной линии; 360 — название y 2447, цена y 2500 (название над ценой), `scrollWidth` 360; ссылка «Рассчитать стоимость для своей машины» → `#chat`, `scrollY` 12189, чат один. Скриншоты `review/KV-2026-12-04-01/prices_page_1440.png`, `prices_page_360.png` (элементные, `513`).
+Все 5 адресов `/tproduct/…` отдают **200** — карточка товара, редиректа нет.
 
-## Скриншоты
+### Что проверено, чтобы отделить причину
 
-- `review/KV-2026-12-04-01/base_1440.png`, `base_360.png` — образец;
-- `home_1440.png`, `home_360.png` — главная с новой шапкой;
-- `zaliv_360.png` — залив квартиры, 360;
-- `prices_page_1440.png`, `prices_page_360.png` — блок цен.
+- Новое правило на свободный адрес работает: временно добавленное `/kv-test-301` → `/prices` дало `301` на обоих доменах (правило затем удалено).
+- Существующие правила тоже применяются: `/ekspertiza-remonta-v-avtoservise` → `301`, `/ocenka-nedvizhimosti` → `301`.
+- Правило на `/tproduct/1-982300039481-…` не срабатывает, пока карточка существует: сначала был `200` (карточка товара), после скрытия товара (`off=y`) — **404**, но **не 301**.
+- Вывод: Tilda применяет 301 только если адрес свободен; маршрут магазина `/tproduct/…` отвечает раньше правил. Чтобы 301 заработал, карточку нужно удалить или сменить ей адрес; задание запрещает удалять карточки. Карточка LKP возвращена в видимое состояние (`off` снят, снова 200) — вместе с остальными четырьмя не тронута.
+- Для справки: старые правила `/all-services` и `/services/ehkspertiza-nekachestvennogo-remonta-avtomobilya` тоже отдают 404 (существуют неопубликованные страницы с этими alias) — это состояние проекта до задачи, не правило 301.
+
+Вопрос: как поступить с карточками каталога — снять с продажи/переименовать (тогда 301 включится) или оставить как есть и считать, что 301 невозможен без удаления. Нужно решение Шефа.
+
+## 5. Проверка 25 базовых страниц
+
+Метод: `curl` по опубликованной странице (код, H1, `robots`, кнопка обложки, `#chat`) + Playwright 360/1440 (`document.documentElement.scrollWidth`, число `#kvchat`). H1 и лид сверены с `build/data/meta.csv` программно — **0 расхождений**.
+
+| # | URL | Код | H1=meta | robots | Кнопка | 360 / 1440 | Чат |
+|---|---|---|---|---|---|---|---|
+| 1 | `/dlya-biznesa` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 2 | `/services/ocenka-utraty-tovarnoy-stoimosti` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 3 | `/services/ekspertiza-avtomobilya-dlya-suda` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 4 | `/services/trasologicheskaya-ekspertiza` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 5 | `/services/ekspertiza-dvigatelya` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 6 | `/services/ekspertiza-akpp` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 7 | `/services/recenzii-na-ekspertizy` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 8 | `/services/ocenka-stroitelnoy-tehniki` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 9 | `/services/ocenka-motocikla` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 10 | `/services/ocenka-avtomobilya-dlya-suda` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 11 | `/services/ocenka-nedvizhimosti-dlya-suda` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 12 | `/services/ocenka-imushchestva-pri-bankrotstve` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 13 | `/services/ocenka-akciy-i-doley-dlya-nasledstva` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 14 | `/services/ocenka-nedvizhimosti-dlya-nasledstva` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 15 | `/services/ocenka-oruzhiya-dlya-nasledstva` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 16 | `/services/otsenka-stankov` | 200 | да | noindex | Рассчитать стоимость → #chat | 360 / 1440 | 1 |
+| 17 | `/services/recenziya-na-ocenku` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 18 | `/blog/akt-o-zalive-kvartiry` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 19 | `/blog/kak-vzyskat-ushcherb-ot-zaliva` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 20 | `/blog/dtp-bez-osago-u-vinovnika` | 200 | да | noindex | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 21 | `/services/ekspertiza-lkp-avtomobilya` | 200 | да | нет | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 22 | `/services/ekspertiza-rulevoy-reyki` | 200 | да | нет | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 23 | `/services/ekspertiza-traktora` | 200 | да | нет | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 24 | `/services/ekspertiza-selskohozyaystvennoy-tehniki` | 200 | да | нет | Проверить мой случай → #chat | 360 / 1440 | 1 |
+| 25 | `/services/ekspertiza-kvadrocikla` | 200 | да | нет | Проверить мой случай → #chat | 360 / 1440 | 1 |
+
+Замечания:
+- У страниц оценок кнопка обложки — «Рассчитать стоимость» (решение Шефа 03.12, надстройка чата меняет CTA на оценках); у экспертиз и разделов — «Проверить мой случай». Обе ведут на `#chat`.
+- H1 `/services/recenzii-na-ekspertizy` — «Рецензияна экспертизу автомобиля» (без пробела) в `meta.csv`; страница совпадает с meta дословно, текст не правился.
+- Найденных поломок нет; исправлять в этой задаче было нечего.
+- **Найдено и исправлено по ходу проверки:** у `/services/ekspertiza-rulevoy-reyki` в `meta_title`/`fb_title` стояло «претензиии суда» вместо «претензии и суда» — приведено к meta.csv, страница переопубликована; повторная сверка `<title>`/description с meta.csv — 0 расхождений.
+
+## 6. Образец снят с публикации
+
+`TPL · T2 базовая` **441935509** — `unpublish_page`. Проверено: `/page441935509.html` → **404** на kv-techno.tilda.ws и kv-techno.ru. Сама страница не удалена, `nosearch` остаётся.
+
+## 7. Переопубликованные страницы (112 существующих)
+
+- Главная и основные: 19013450, 14999744, 15520529, 14966950, 14999177, 14999541, 14999059, 14999302, 15162056, 38503921, 40182815, 65250881, 15043803, 15148396.
+- Услуги, оценка, юристы: 66652973, 110631576, 38146043, 38146045, 38146050, 38146051, 38146076, 38446750, 38446756, 38446758, 38465811, 38117760, 38117762, 38117785, 38117786, 38121278, 38121279, 38121450, 38145200, 38146035, 38146036, 38146041, 38146042, 38146079, 38146086, 38446728, 38446732, 38446733, 38446760, 20799704, 20957441, 21331957, 21353582, 21511826, 38117770, 38117774, 38117754, 15092144, 67221911, 155367336, 15041762, 64298835.
+- Районы: 28050946, 15068284, 15069272, 15069125, 15068796, 15068614, 15020562.
+- Источники/блоки: 37483395, 37482593, 37483234, 37496883, 37483474, 37483927, 39753095, 37484165, 50294683, 57889519, 37482888, 38044325, 37137633, 37697084, 37727886, 37735621, 57992441, 67160125, 67160333, 67161295, 67209551, 67443971, 102089706, 103126236, 155315406, 21458674, 21505089.
+- Служебные опубликованные: 415257409, 415280309, 415637409, 415637709.
+- 18 базовых страниц ночи: 441938509, 441938609, 441938809, 441938909, 441939009, 441939109, 441939309, 441939409, 441939609, 441939709, 441939809, 441939909, 441940009, 441940109, 441940309, 441940409, 441940509, 441940609.
+- 8 новых страниц — опубликованы отдельно (пп. 2–3).
+- Подвал 415637609 — отдельно.
+
+## 8. Ссылки подвала без 404
+
+Из опубликованного подвала (`#rec6271139601`) собрано 36 внутренних ссылок (разделы «Экспертиза», «Рецензии», «Оценка», «Компаниям и ИП», «Юристы», «Компания», «Полезное», логотип, телефон/почта исключены как `tel:`/`mailto:`). `curl` по `https://kv-techno.tilda.ws`: **36/36 — 200**, включая:
+`/blog/dtp-bez-osago-u-vinovnika`, `/blog/akt-o-zalive-kvartiry`, `/services/ekspertiza-selskohozyaystvennoy-tehniki`, `/services/recenzii-na-ekspertizy`, `/services/recenziya-na-ocenku`, `/dlya-biznesa`.
+
+## 9. Скриншоты
+
+- `review/KV-2026-12-04-02/footer_1440.png` — подвал (блок `977` 6271139601) на `/about-company`, 1440, кнопка «Проверить мой случай». 200.
+- `review/KV-2026-12-04-02/lkp_360.png` — `/services/ekspertiza-lkp-avtomobilya` целиком, 360 (360×3988). 200.
 
 ## Вопросы и отклонения
 
-1. **`/uslugi` — 404.** Адрес был в старом списке, страницы в проекте нет; в новой шапке/подвале не используется (там `/nezavisimaya-ekspertiza`, `/nezavisimaya-ocenka`, `/prices`).
-2. **4 старые страницы с горизонтальным скроллом на 360** — старый контент (см. таблицу); шапка/подвал не причина.
-3. **`/dlya-biznesa`** — в `page_list_v5.csv` нет дочерних строк с `parent=/dlya-biznesa`, поэтому блок `649` не ставился.
-4. **Домашняя** — вопреки первоначальному решению «оставить постранично», пришлось перевести на общие шапку/подвал: на 360 ручная шапка перекрывала H1. BAK снят, проверено.
-5. **Образец** `TPL · T2 базовая` опубликован как `/page441935509.html` (alias пуст, `nosearch`) только для скриншотов; если нужен непубличный — снять с публикации.
-6. **Скриншоты full page**: фиксированная шапка при `fullPage` не попадает в кадр (артефакт Playwright), поэтому `home_1440/360` и `prices_page_*` сняты по видимой области/элементу; `base_*` и `zaliv_360` — полная страница с временным `position: static` для шапки.
-7. **Не проверено:** поштучная проверка 1440/360 всех ~90 переопубликованных старых страниц (проверены 30 из списка); остальные — только переопубликованы.
+1. **301 с `/tproduct/…` не работает** — см. п. 4; правила сохранены, но маршрут магазина отвечает раньше. Нужно решение Шефа по карточкам (удалить/переименовать нельзя по заданию).
+2. **A01 `/blog/dtp-bez-osago-u-vinovnika`**: в `page_list_v5.csv` у строки есть пометка «301 с `/services/vinovnik-dtp-bez-strahovki-osago` (B)». В задании этого 301 нет — не добавляла; страница `/services/vinovnik-dtp-bez-strahovki-osago` (21331957) жива и 200.
+3. **`/uslugi`** по-прежнему 404 — вне этой задачи (в подвале ссылки нет).
+4. **Старые страницы с горизонтальным скроллом 360** (`/ekspertiza-spectehniki`, `/cases`, `/blog`, `/garantii`) — старый контент, не трогался; в переопубликованных шапка/подвал 360.
+5. **`fb_*` у новых страниц** заполнены теми же Title/Description, что meta (в ночных страницах остались унаследованные от образца) — расхождение с ночной сборкой, сделано сознательно.
+6. **Не проверено:** поштучный 1440/360 всех переопубликованных страниц (проверены только 2 + главная на подвал); индексация новых 5 услуг в поиске (только отсутствие `noindex`); работа 301 после возможного удаления карточек — не проверялась, т.к. карточки не удалялись.

@@ -1,0 +1,57 @@
+<!-- Главная v4 · блок 1 · первый экран. Вставить в T123 целиком. Шрифты и цвета — как на сайте; имена шрифтов сверить с H1 старой обложки (computed font-family). -->
+<style>
+#kvh-hero{background:#14213D;color:#fff;padding:72px 0 88px}
+#kvh-hero *{box-sizing:border-box}
+.kvh-w{max-width:1160px;margin:0 auto;padding:0 20px}
+.kvh-hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+.kvh-hero-text{grid-column:1 / span 6;display:flex;flex-direction:column;gap:24px}
+.kvh-hero-chat{grid-column:8 / span 5}
+#kvh-hero h1{font-family:'Unbounded',sans-serif;font-weight:500;font-size:50px;line-height:1.1;color:#fff;margin:0}
+.kvh-lead{font-family:'Manrope',sans-serif;font-size:19px;line-height:1.5;color:rgba(255,255,255,.85);margin:0}
+.kvh-hint{font-family:'Manrope',sans-serif;font-size:16px;line-height:1.5;color:#FCA311;font-weight:600;margin:0}
+.kvh-trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin-top:16px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.kvh-trust b{display:block;font-family:'Unbounded',sans-serif;font-weight:500;font-size:22px;color:#fff}
+.kvh-trust span{display:block;font-family:'Manrope',sans-serif;font-size:14px;color:rgba(255,255,255,.7);margin-top:4px}
+#kv-home-chat{background:#fff;border-radius:24px;overflow:hidden;min-height:440px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+@media (max-width:960px){
+#kvh-hero{padding:32px 0 48px}
+.kvh-hero-grid{display:flex;flex-direction:column;gap:20px;align-items:stretch}
+.kvh-hero-text{display:contents}
+#kvh-hero h1{font-size:26px;line-height:1.15;order:1}
+.kvh-lead{font-size:16px;order:2}
+.kvh-hero-chat{order:3}
+.kvh-hint{font-size:14px;text-align:center;order:4}
+.kvh-trust{order:5;margin-top:0;gap:14px}
+.kvh-trust b{font-size:18px}
+.kvh-trust span{font-size:12px}
+#kv-home-chat{border-radius:20px;min-height:360px}
+}
+</style>
+<section id="kvh-hero">
+<div class="kvh-w kvh-hero-grid">
+<div class="kvh-hero-text">
+<h1>Независимая экспертиза и оценка — от&nbsp;легковой машины до&nbsp;спецтехники</h1>
+<p class="kvh-lead">Считаем ущерб и стоимость для спора со страховой, сервисом и в суде. Работаем с людьми и с компаниями — по договору и счёту.</p>
+<p class="kvh-hint">Выберите, что случилось, — и сразу увидите цену по прайсу. Звонить не нужно.</p>
+<div class="kvh-trust">
+<div><b>★ 5,0</b><span>80 отзывов на Яндекс Картах</span></div>
+<div><b>№ 4126</b><span>эксперт-техник в реестре Минюста</span></div>
+<div><b>17 лет</b><span>в экспертизе, 7 из них — в страховых</span></div>
+<div><b>Выезд</b><span>по Москве и области</span></div>
+</div>
+</div>
+<div class="kvh-hero-chat"><div id="kv-home-chat" aria-label="Чат КВ-Техно"></div></div>
+</div>
+</section>
+<script>
+/* Переносит единственный чат сайта (#kvchat из общего подвала) в первый экран главной. Чат не копируется и не меняется. */
+(function(){
+  var tries=0;
+  function move(){
+    var chat=document.getElementById('kvchat'), slot=document.getElementById('kv-home-chat');
+    if(chat&&slot){ if(!slot.contains(chat)){ slot.appendChild(chat); document.documentElement.classList.add('kvh-chat-in-hero'); } return; }
+    if(++tries<50) setTimeout(move,200);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',move); else move();
+})();
+</script>

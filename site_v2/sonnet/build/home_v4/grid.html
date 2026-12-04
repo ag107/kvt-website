@@ -1,0 +1,124 @@
+<!-- Главная v4 · блок 2 · «С чем мы помогаем». Вставить в T123 целиком.
+     Заменить: {IMG_058}, {IMG_270}, {IMG_035} — ссылки static.tildacdn.com этих фото (уже залиты в задаче 04-09, лента 6539670501).
+     Плитки «Работаем с любым транспортом» — картинки и подписи из старого блока главной 858 (751973109), см. TASK п. 3. -->
+<style>
+#kvh-help{background:#F4F5F7;padding:96px 0}
+#kvh-help *{box-sizing:border-box}
+#kvh-help .kvh-w{max-width:1160px;margin:0 auto;padding:0 20px}
+#kvh-help h2{font-family:'Unbounded',sans-serif;font-weight:500;font-size:40px;line-height:1.15;color:#14213D;margin:0 0 40px}
+#kvh-help h3{font-family:'Unbounded',sans-serif;font-weight:500;margin:0;line-height:1.25}
+#kvh-help p{font-family:'Manrope',sans-serif;margin:0}
+.kvh-bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:20px}
+.kvh-c{position:relative;border-radius:24px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;padding:28px;color:#14213D;background:#fff}
+.kvh-c--big{grid-column:span 2;grid-row:span 2;padding:32px;justify-content:flex-end;color:#fff}
+.kvh-c--wide{grid-column:span 2;flex-direction:row;align-items:center;justify-content:flex-start;gap:24px}
+.kvh-c--dark{background:#14213D;color:#fff}
+.kvh-c--amber{background:#FCA311}
+.kvh-c--photo{color:#fff;justify-content:flex-end;padding:24px}
+.kvh-c img.kvh-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kvh-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,33,61,0) 30%,rgba(20,33,61,.92) 100%)}
+.kvh-shade--biz{background:linear-gradient(180deg,rgba(20,33,61,.15) 0%,rgba(20,33,61,.95) 62%)}
+.kvh-in{position:relative;display:flex;flex-direction:column;gap:12px}
+.kvh-c--big h3{font-size:32px;color:#fff}
+.kvh-c h3{font-size:20px}
+.kvh-c--big p{font-size:17px;color:rgba(255,255,255,.85)}
+.kvh-c p{font-size:14px;line-height:1.45}
+.kvh-c--dark p,.kvh-c--photo p{color:rgba(255,255,255,.8)}
+.kvh-price{font-family:'Manrope',sans-serif;font-weight:700;font-size:14px}
+.kvh-c--dark .kvh-price,.kvh-c--photo .kvh-price{color:#FCA311}
+.kvh-pill{align-self:flex-start;background:#FCA311;color:#14213D;border-radius:12px;padding:8px 14px;font-family:'Manrope',sans-serif;font-weight:700;font-size:15px}
+.kvh-big-num{font-family:'Unbounded',sans-serif;font-weight:500;font-size:40px;line-height:1}
+.kvh-fleet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.kvh-fleet a{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 14px;color:#fff;text-decoration:none;font-family:'Manrope',sans-serif;font-size:14px;font-weight:600}
+.kvh-fleet a:hover{background:rgba(255,255,255,.22)}
+.kvh-c:hover{filter:brightness(1.03)}
+.kvh-ico{flex:none}
+.kvh-kinds-title{font-family:'Unbounded',sans-serif;font-weight:500;font-size:22px;color:#14213D;margin:56px 0 20px}
+.kvh-kinds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px}
+.kvh-kind{background:#fff;border-radius:20px;padding:16px 12px 20px;display:flex;flex-direction:column;align-items:center;gap:12px;font-family:'Manrope',sans-serif;font-weight:700;font-size:15px;color:#14213D;text-align:center}
+.kvh-kind img{width:100%;height:96px;object-fit:contain}
+@media (max-width:960px){
+#kvh-help{padding:48px 0}
+#kvh-help h2{font-size:24px;margin-bottom:20px}
+.kvh-bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:12px}
+.kvh-c{padding:16px;border-radius:20px}
+.kvh-c--big{padding:20px}
+.kvh-c--big h3{font-size:22px}
+.kvh-c--big p{font-size:14px}
+.kvh-c h3{font-size:15px}
+.kvh-c p.kvh-hide-m{display:none}
+.kvh-c--wide{grid-column:span 1;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:8px}
+.kvh-c--wide p{display:none}
+.kvh-big-num{font-size:20px}
+.kvh-pill{font-size:13px;padding:6px 10px}
+.kvh-price{font-size:12px}
+.kvh-fleet{display:flex;flex-wrap:wrap;gap:6px}
+.kvh-fleet a{font-size:12px;padding:7px 10px}
+.kvh-kinds-title{font-size:17px;margin:32px 0 14px}
+.kvh-kinds{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kvh-kind{padding:10px 4px 12px;font-size:11px;gap:8px;border-radius:16px}
+.kvh-kind img{height:52px}
+}
+</style>
+<section id="kvh-help">
+<div class="kvh-w">
+<h2>С чем мы помогаем</h2>
+<div class="kvh-bento">
+
+<a class="kvh-c kvh-c--big" href="/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp">
+<img class="kvh-bg" src="{IMG_058}" alt="Эксперт КВ-Техно осматривает разбитый внедорожник на стоянке" loading="lazy">
+<span class="kvh-shade"></span>
+<span class="kvh-in"><h3>После ДТП</h3><p>Ущерб по ОСАГО и по рынку, спор со страховой и виновником</p><span class="kvh-pill">Выезд и осмотр — 6&nbsp;000&nbsp;₽</span></span>
+</a>
+
+<div class="kvh-c kvh-c--big">
+<img class="kvh-bg" src="{IMG_270}" alt="Эксперт КВ-Техно осматривает экскаватор-погрузчик на площадке" loading="lazy">
+<span class="kvh-shade kvh-shade--biz"></span>
+<span class="kvh-in">
+<a href="/dlya-biznesa" style="color:#fff;text-decoration:none"><h3>Компаниям и ИП</h3></a>
+<p>Грузовики, автобусы, спецтехника и оборудование. Договор, счёт, закрывающие документы</p>
+<span class="kvh-fleet"><a href="/dlya-biznesa">Ущерб парку после ДТП</a><a href="/dlya-biznesa">Списание и продажа техники</a><a href="/dlya-biznesa">Возврат из аренды и лизинга</a><a href="/dlya-biznesa">Договор на год и тендер</a></span>
+</span>
+</div>
+
+<a class="kvh-c kvh-c--dark" href="/services/ekspertiza-zaliva-kvartiry">
+<svg class="kvh-ico" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FCA311" stroke-width="1.6" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></svg>
+<span><h3>Залили квартиру</h3><p class="kvh-hide-m" style="margin:8px 0 12px">Ущерб отделке, мебели и технике</p><span class="kvh-price">Одна комната — 16&nbsp;000&nbsp;₽</span></span>
+</a>
+
+<a class="kvh-c kvh-c--photo" href="/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta">
+<img class="kvh-bg" src="{IMG_035}" alt="Эксперт фотографирует разобранный двигатель с масштабной линейкой" loading="lazy">
+<span class="kvh-shade"></span>
+<span class="kvh-in" style="gap:6px"><h3>Плохо отремонтировали</h3><p class="kvh-hide-m">Кузов, двигатель, коробка</p><span class="kvh-price">Выезд и осмотр — 10&nbsp;000&nbsp;₽</span></span>
+</a>
+
+<a class="kvh-c" href="/services/ocenka-ushcherba-avtomobilya">
+<svg class="kvh-ico" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="1.6" aria-hidden="true"><path d="M12 2l4 7h-3l4 7h-4v6h-2v-6H7l4-7H8z"/></svg>
+<span><h3>Дерево, яма, вандализм</h3><p class="kvh-hide-m" style="margin:8px 0 12px;color:#3D4659">Ущерб машине без ДТП</p><span class="kvh-price">Выезд и осмотр — 6&nbsp;000&nbsp;₽</span></span>
+</a>
+
+<a class="kvh-c kvh-c--amber" href="/services/recenzii-na-ekspertizy">
+<span class="kvh-big-num">15&nbsp;000&nbsp;₽</span>
+<span><h3>Рецензия на чужое заключение</h3><p class="kvh-hide-m" style="margin-top:8px">По документам — для спора и суда</p></span>
+</a>
+
+<a class="kvh-c kvh-c--wide" href="/ekspertiza-dlya-suda">
+<svg class="kvh-ico" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="1.6" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0zM8 21h8"/></svg>
+<span><h3>Экспертиза для суда</h3><p style="margin-top:8px;font-size:15px;color:#3D4659">Заключение, которое прикладывают к иску: ущерб, ремонт, трасология</p></span>
+</a>
+
+<a class="kvh-c kvh-c--wide" href="/ocenka-transporta">
+<svg class="kvh-ico" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="1.6" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+<span><h3>Оценка автомобиля и техники</h3><p style="margin-top:8px;font-size:15px;color:#3D4659">Рыночная стоимость — для продажи, суда и баланса компании</p></span>
+</a>
+
+</div>
+
+<h3 class="kvh-kinds-title">Работаем с любым транспортом</h3>
+<div class="kvh-kinds">
+<!-- одна плитка на каждую карточку старого блока 858 (751973109); порядок как в старом блоке -->
+<div class="kvh-kind"><img src="{IMG_KIND_1}" alt="{ALT_KIND_1}" loading="lazy">{TITLE_KIND_1}</div>
+</div>
+
+</div>
+</section>

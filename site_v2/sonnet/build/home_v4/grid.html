@@ -33,10 +33,18 @@
 .kvh-fleet a:hover{background:rgba(255,255,255,.22)}
 .kvh-c:hover{filter:brightness(1.03)}
 .kvh-ico{flex:none}
-.kvh-kinds-title{font-family:'Unbounded',sans-serif;font-weight:500;font-size:22px;color:#14213D;margin:56px 0 20px}
-.kvh-kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.kvh-kind{background:#fff;border-radius:20px;padding:20px 20px 24px;display:flex;flex-direction:column;gap:16px;font-family:'Unbounded',sans-serif;font-weight:500;font-size:17px;color:#14213D}
-.kvh-kind img{width:100%;height:150px;object-fit:contain}
+.kvh-shelf{background:#fff;border-radius:24px;padding:36px 40px 32px;margin-top:20px}
+.kvh-shelf-head{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:28px}
+.kvh-shelf h3{font-size:24px;color:#14213D}
+.kvh-shelf-head p{margin-top:8px;font-size:15px;color:#3D4659}
+.kvh-btn{flex:none;background:#14213D;color:#fff;text-decoration:none;padding:14px 22px;border-radius:14px;font-family:'Unbounded',sans-serif;font-weight:500;font-size:14px}
+.kvh-kinds{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.kvh-kind{display:flex;flex-direction:column;align-items:stretch}
+.kvh-kind .kvh-pic{height:104px;display:flex;align-items:flex-end;justify-content:center;border-bottom:2px solid #EEF0F3;padding-bottom:12px}
+.kvh-kind img{width:100%;object-fit:contain;object-position:center bottom;display:block}
+.kvh-kind span{font-family:'Manrope',sans-serif;font-weight:700;font-size:14px;line-height:1.3;color:#14213D;text-align:center;margin-top:12px}
+.kvh-s{height:54px}.kvh-m{height:60px}.kvh-l{height:72px}.kvh-xl{height:96px}
+@media (min-width:961px){.kvh-btn--bottom{display:none}}
 @media (max-width:960px){
 #kvh-help{padding:48px 0}
 #kvh-help h2{font-size:24px;margin-bottom:20px}
@@ -54,10 +62,16 @@
 .kvh-price{font-size:12px}
 .kvh-fleet{display:flex;flex-wrap:wrap;gap:6px}
 .kvh-fleet a{font-size:12px;padding:7px 10px}
-.kvh-kinds-title{font-size:17px;margin:32px 0 14px}
-.kvh-kinds{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.kvh-kind{padding:12px 12px 16px;font-size:13px;gap:10px;border-radius:16px}
-.kvh-kind img{height:80px}
+.kvh-shelf{padding:20px 16px;border-radius:20px;margin-top:12px}
+.kvh-shelf-head{display:block;margin-bottom:16px}
+.kvh-shelf h3{font-size:17px}
+.kvh-shelf-head p{font-size:13px;margin-top:6px}
+.kvh-btn{display:block;text-align:center;margin-top:18px;padding:14px}
+.kvh-btn--top{display:none}
+.kvh-kinds{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 8px}
+.kvh-kind .kvh-pic{height:58px;padding-bottom:4px}
+.kvh-kind span{font-size:11px;margin-top:6px}
+.kvh-s{height:38px}.kvh-m{height:42px}.kvh-l{height:48px}.kvh-xl{height:52px}
 }
 </style>
 <section id="kvh-help">
@@ -114,10 +128,24 @@
 
 </div>
 
-<h3 class="kvh-kinds-title">Работаем с любым транспортом</h3>
-<div class="kvh-kinds">
-<!-- 8 плиток: картинка + название из #rec6517275401 (страница 441947009). Цены, старые цены, описания и плашки «−25 %» НЕ переносить. -->
-<div class="kvh-kind"><img src="{IMG_KIND_1}" alt="{ALT_KIND_1}" loading="lazy">{TITLE_KIND_1}</div>
+<div class="kvh-shelf">
+<div class="kvh-shelf-head">
+<div><h3>Работаем с любым транспортом</h3><p>От мотоцикла до спецтехники — с частными клиентами и с парками компаний</p></div>
+<a class="kvh-btn kvh-btn--top" href="#chat">Проверить мой случай</a>
+</div>
+<!-- 8 картинок из #rec6517275401 (страница 441947009): только картинка и название; цены, старые цены, описания и «−25 %» НЕ переносить.
+     Порядок — от маленького к большому, как ниже. Класс высоты: kvh-s / kvh-m / kvh-l / kvh-xl — как ниже. Без ссылок: полоса только показывает, с чем работаем. -->
+<ul class="kvh-kinds">
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-s" src="{IMG_MOTO}" alt="Мотоцикл" loading="lazy"></div><span>Мотоциклы и скутеры</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-m" src="{IMG_LEGKOVYE}" alt="Легковой автомобиль" loading="lazy"></div><span>Легковые</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-s" src="{IMG_PREMIUM}" alt="Премиум-автомобиль" loading="lazy"></div><span>Премиум</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-m" src="{IMG_ELECTRO}" alt="Электромобиль" loading="lazy"></div><span>Электромобили</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-l" src="{IMG_FURGON}" alt="Лёгкий коммерческий фургон" loading="lazy"></div><span>Фургоны</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-l" src="{IMG_AVTOBUS}" alt="Автобус" loading="lazy"></div><span>Автобусы</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-xl" src="{IMG_GRUZOVYE}" alt="Грузовой тягач" loading="lazy"></div><span>Грузовые</span></li>
+<li class="kvh-kind"><div class="kvh-pic"><img class="kvh-xl" src="{IMG_SPECTECH}" alt="Спецтехника" loading="lazy"></div><span>Спецтехника</span></li>
+</ul>
+<a class="kvh-btn kvh-btn--bottom" href="#chat">Проверить мой случай</a>
 </div>
 
 </div>

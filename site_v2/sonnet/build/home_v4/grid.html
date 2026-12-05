@@ -4,7 +4,7 @@
 <style>
 #kvh-help{background:#F4F5F7;padding:96px 0}
 #kvh-help *{box-sizing:border-box}
-#kvh-help .kvh-w{max-width:1160px;margin:0 auto;padding:0 20px}
+#kvh-help .kvh-w{max-width:1200px;margin:0 auto;padding:0 20px}
 #kvh-help h2{font-family:'Unbounded',sans-serif;font-weight:500;font-size:40px;line-height:1.15;color:#14213D;margin:0 0 40px}
 #kvh-help h3{font-family:'Unbounded',sans-serif;font-weight:500;margin:0;line-height:1.25}
 #kvh-help p{font-family:'Manrope',sans-serif;margin:0}
@@ -21,7 +21,7 @@
 .kvh-shade--biz{background:linear-gradient(180deg,rgba(20,33,61,.15) 0%,rgba(20,33,61,.95) 62%)}
 .kvh-in{position:relative;display:flex;flex-direction:column;gap:12px}
 .kvh-c--big h3{font-size:32px;color:#fff}
-.kvh-c h3{font-size:20px}
+.kvh-c h3{font-size:18px;overflow-wrap:break-word;hyphens:manual}
 .kvh-c--big p{font-size:17px;color:rgba(255,255,255,.85)}
 .kvh-c p{font-size:14px;line-height:1.45}
 .kvh-c--dark p,.kvh-c--photo p{color:rgba(255,255,255,.8)}
@@ -32,7 +32,7 @@
 .kvh-fleet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kvh-fleet a{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 14px;color:#fff;text-decoration:none;font-family:'Manrope',sans-serif;font-size:14px;font-weight:600}
 .kvh-fleet a:hover{background:rgba(255,255,255,.22)}
-.kvh-c:hover{filter:brightness(1.03)}
+.kvh-c{transition:transform .2s ease,box-shadow .2s ease}.kvh-c img.kvh-bg{transition:transform .4s ease}a.kvh-c:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(20,33,61,.18)}a.kvh-c:hover img.kvh-bg{transform:scale(1.04)}a.kvh-c:focus-visible{outline:3px solid #FCA311;outline-offset:3px}
 .kvh-ico{flex:none}
 .kvh-shelf{background:#fff;border-radius:24px;padding:36px 40px 32px;margin-top:20px}
 .kvh-shelf-head{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:28px}
@@ -104,7 +104,7 @@
 <a class="kvh-c kvh-c--photo" href="/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta">
 <img class="kvh-bg" src="{IMG_035}" alt="Эксперт фотографирует разобранный двигатель с масштабной линейкой" loading="lazy">
 <span class="kvh-shade"></span>
-<span class="kvh-in" style="gap:6px"><h3>Плохо отремонтировали</h3><p class="kvh-hide-m">Кузов, двигатель, коробка</p><span class="kvh-price">Выезд и осмотр — 10&nbsp;000&nbsp;₽</span></span>
+<span class="kvh-in" style="gap:6px"><h3>Плохо отремонти&shy;ровали</h3><p class="kvh-hide-m">Кузов, двигатель, коробка</p><span class="kvh-price">Выезд и осмотр — 10&nbsp;000&nbsp;₽</span></span>
 </a>
 
 <a class="kvh-c" href="/services/ocenka-ushcherba-avtomobilya">

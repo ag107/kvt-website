@@ -33,6 +33,7 @@ scripts/build-css.sh
 
 # --- исключения внутри документации
 !site_v2/sonnet/_work/archive
+!site_v2/sonnet/_work/bak
 !site_v2/sonnet/_work/shots
 !site_v2/sonnet/_work/icons
 !site_v2/sonnet/_work/kv_icons_advantages

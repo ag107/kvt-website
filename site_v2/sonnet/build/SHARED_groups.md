@@ -29,7 +29,7 @@
 | О3 · Бизнес | `/services/ocenka-imushchestva-pri-bankrotstve`, `/services/otsenka-stankov`, `/services/ocenka-stroitelnoy-tehniki`, `/ocenka-oborudovaniya`, `/dlya-biznesa` |
 | О4 · Рыночная стоимость | `/services/ocenka-rynochnoj-stoimosti-avtomobilya`, `/services/ocenka-motocikla`, `/ocenka-gruzovyh-avtomobiley` |
 
-Правки Шефа 07.12: «Найдём, с кого требовать» — платная услуга, на карточке читается как обещание; «Назовём причину» — не всегда входит и не всегда возможно; О4 срок 1–3 — «да».
+Правки Шефа 07.12: «Найдём, с кого требовать» — платная услуга, на карточке читается как обещание; «Назовём причину» — не всегда входит и не всегда возможно; вопросы 1–3 (срок О4, общий набор на хабах, страховка только в оценке) — «да».
 
 ## Карточки преимуществ
 

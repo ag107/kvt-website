@@ -974,3 +974,110 @@ a[name="kv-prices"] + .t-rec .t513__line { background: #E5E5E5; opacity: 1; }
 /* uc-kv-prices-note · 106 под блоком цен: 14 px, вторичный цвет; вторая строка — ссылка 16 px · 03.12, 04.12 */
 a[name="kv-prices-note"] + .t-rec .t-text { color: #666F81; }
 a[name="kv-prices-note"] + .t-rec .t-text p + p { margin-top: 12px; font-size: 16px; line-height: 1.4; }
+
+/* ─────────── KV-2026-12-08-02 · ширина 960–1199, плашка, вкладки, кейсы, FAQ ───────────
+   Tilda на окне 960–1199 держит контейнер 960: H2 соседних блоков стоят на x 80 (1440 — 140),
+   а наши блоки с max-width 1160 оставались шире сетки. На этом диапазоне держим 940 px
+   (960 минус по 10 px колонки) — левый и правый край совпадают с H2. · 08.12 */
+@media screen and (min-width: 960px) and (max-width: 1199px) {
+  #rec6292656301 .t858__container { max-width: 940px; }
+  #rec6228805801 .t846__container,
+  #rec6228807101 .t846__container { max-width: 940px; }
+  #rec6271139601 .t977__wrapper { max-width: 940px; }
+  #rec6296376201 .t1034__col { width: 940px !important; max-width: 940px !important; margin-left: auto !important; margin-right: auto !important; }
+  #rec6353374501 .t580,
+  #rec6364768401 .t580 { max-width: 940px; }
+  #rec6374242001 .t232,
+  #rec6374288801 .t232,
+  #rec6374299701 .t232,
+  #rec6374303201 .t232,
+  #rec6374309201 .t232,
+  #rec6374314401 .t232,
+  #rec6374328201 .t232,
+  #rec6374339301 .t232,
+  #rec6374351201 .t232,
+  #rec6374361601 .t232,
+  #rec6374370401 .t232,
+  #rec6374380101 .t232,
+  #rec6374394501 .t232 { max-width: 940px; }
+  #rec6265530101 #kvchat { max-width: 940px; }
+  a[name="kv-plate-dark"] + .t-rec .t580 { max-width: 940px; }
+  a[name="kv-faq"] + .t-rec .t232 { max-width: 940px; }
+  #rec6381153101 .t-container,
+  a[name="kv-plate-dark-note"] + .t-rec .t-container { max-width: 940px; padding-left: 0; padding-right: 0; }
+  #rec6381153101 .t-text,
+  a[name="kv-plate-dark-note"] + .t-rec .t-text { padding-left: 70px; }
+}
+
+/* uc-kv-plate-dark-note · 106 подпись внутри тёмной плашки: 08.12 — начинается с той же
+   левой линии, что заголовок и текст плашки, правый край совпадает с плашкой.
+   У плашки перед подписью низ 12 px: от кнопки до подписи 32 px (было ~80). */
+#rec6353374501 .t580 { padding-bottom: 12px; }
+a[name="kv-plate-dark"] + .t-rec:has(+ a[name="kv-plate-dark-note"]) .t580 { padding-bottom: 12px; }
+@media screen and (max-width: 960px) {
+  #rec6353374501 .t580 { padding-bottom: 12px; }
+  a[name="kv-plate-dark"] + .t-rec:has(+ a[name="kv-plate-dark-note"]) .t580 { padding-bottom: 12px; }
+}
+
+/* uc-kv-shared-docs-tabs · 1281 · 08.12: вкладки начинаются с левой линии заголовка
+   «Дипломы и сертификаты» на 1440 / 1100 / 360. · 08.12 */
+@media screen and (min-width: 960px) and (max-width: 1199px) {
+  #rec6302125401 .t1281__col,
+  #rec6302255901 .t1281__col { width: 640px; margin-left: calc((100% - 960px) / 2 + 10px); margin-right: 0; }
+}
+
+/* uc-kv-shared-docs-tabs · 1281 · 08.12: неактивная вкладка #F4F5F7 с тёмным текстом,
+   активная #14213D с белым; радиус 12, обе одной высоты. Цвета в настройках 1281
+   задаются только hex, а активная белая сливалась с белым фоном страницы. */
+#rec6302125401 .t1281__tab.t1281__tab-style1,
+#rec6302255901 .t1281__tab.t1281__tab-style1 { background: #F4F5F7 !important; border-color: transparent !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1 .t1281__title-text,
+#rec6302255901 .t1281__tab.t1281__tab-style1 .t1281__title-text { color: #14213D !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active,
+#rec6302255901 .t1281__tab.t1281__tab-style1.t1281__tab_active { background: #14213D !important; border-color: #14213D !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active .t1281__title-text,
+#rec6302255901 .t1281__tab.t1281__tab-style1.t1281__tab_active .t1281__title-text { color: #FFFFFF !important; }
+#rec6302125401 .t1281__tab-style1_active::after,
+#rec6302255901 .t1281__tab-style1_active::after { background: transparent !important; }
+
+/* uc-kv-zone-dark · вкладки документов на тёмной зоне ДТП остаются как были:
+   неактивная rgba(255,255,255,.08), активная белая с тёмным текстом · 08.12 */
+#rec6302125401 .t1281__tab.t1281__tab-style1 { background: rgba(255,255,255,.08) !important; border-color: transparent !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1 .t1281__title-text { color: #FFFFFF !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active { background: #FFFFFF !important; border-color: #FFFFFF !important; }
+#rec6302125401 .t1281__tab.t1281__tab-style1.t1281__tab_active .t1281__title-text { color: #14213D !important; }
+#rec6302125401 .t1281__tab-style1_active::after { background: #FFFFFF !important; }
+
+/* uc-kv-cases · 3281 (2823) «Примеры работ»: 08.12 — зазор между карточками 24 px,
+   заголовок и текст карточки по левому краю фото (было 24 px отступа внутри).
+   На 360 лента остаётся в столбик, без налезания. */
+a[name="kv-cases"] + .t-rec .t-cms__card__cell_txt { padding-left: 0 !important; padding-right: 0 !important; }
+@media screen and (min-width: 961px) {
+  a[name="kv-cases"] + .t-rec .t2823__items { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 24px !important; }
+}
+
+/* uc-kv-stages · 513 без цены: «Как получить возмещение» на заливе — вертикальный список,
+   одна строка на всю ширину, номер и заголовок, под ним текст до 620 px · 08.12 */
+a[name="kv-stages"] + .t-rec .t513__row { grid-template-columns: minmax(0, 1fr) !important; grid-template-areas: "name" "cond" !important; column-gap: 0 !important; }
+a[name="kv-stages"] + .t-rec .t513__leftcol,
+a[name="kv-stages"] + .t-rec .t513__personwrapper { display: none !important; }
+a[name="kv-stages"] + .t-rec .t513__title { margin: 0 0 8px !important; }
+a[name="kv-stages"] + .t-rec .t513__text { max-width: 620px; margin: 0 !important; }
+
+/* uc-kv-faq-open · 106 открытые карточки FAQ: вопрос — H3, ответ открыт, карточка #F4F5F7,
+   радиус 16, одна колонка; между карточками 12 (8 на телефоне) · 08.12 */
+a[name="kv-faq-open"] + .t-rec .t004 { padding-top: 0 !important; padding-bottom: 0 !important; }
+a[name="kv-faq-open"] + .t-rec .t-text { box-sizing: border-box; background: #F4F5F7; border-radius: 16px; padding: 20px 30px; font-family: Manrope, sans-serif; font-size: 16px; line-height: 1.6; color: #14213D; }
+a[name="kv-faq-open"] + .t-rec .t-text h3 { margin: 0 0 12px; font-family: Manrope, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.3; color: #14213D; }
+a[name="kv-faq-open"] + .t-rec .t-text p { margin: 0 0 12px; }
+a[name="kv-faq-open"] + .t-rec .t-text p:last-child { margin-bottom: 0; }
+a[name="kv-faq-open"] + .t-rec .t-text ol,
+a[name="kv-faq-open"] + .t-rec .t-text ul { margin: 0 0 12px; padding-left: 22px; }
+a[name="kv-faq-open"] + .t-rec .t-text li { margin: 0 0 12px; padding-left: 2px; }
+a[name="kv-faq-open"] + .t-rec .t-text li:last-child { margin-bottom: 0; }
+a[name="kv-faq-open"] + .t-rec { margin-bottom: 12px; }
+@media screen and (max-width: 960px) {
+  a[name="kv-faq-open"] + .t-rec .t-text { padding: 16px 20px; }
+  a[name="kv-faq-open"] + .t-rec .t-text h3 { font-size: 16px; }
+  a[name="kv-faq-open"] + .t-rec { margin-bottom: 8px; }
+}

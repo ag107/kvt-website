@@ -1064,6 +1064,40 @@ a[name="kv-stages"] + .t-rec .t513__personwrapper { display: none !important; }
 a[name="kv-stages"] + .t-rec .t513__title { margin: 0 0 8px !important; }
 a[name="kv-stages"] + .t-rec .t513__text { max-width: 620px; margin: 0 !important; }
 
+/* uc-kv-cases · 3281 · 08.12: на ДТП и её копии карточка с белым фоном — вернуть текст
+   внутрь на 24 px слева, справа и снизу (на главной карточки без фона, там 0). */
+#rec6476652301 .t-cms__card__cell_txt,
+#rec6475620201 .t-cms__card__cell_txt { padding-left: 24px !important; padding-right: 24px !important; padding-bottom: 24px !important; }
+
+/* uc-kv-prices-html · 6662584601 · 08.12: блок цен ДТП собран в T123 — в 513 нельзя
+   зачеркнуть полную цену и поставить значок скидки. Сетка и отступы как у 513 с якорем
+   kv-prices: название, условие и срок слева, цена справа; на ≤960 название над ценой. */
+#rec6662584601 .kv-prices { box-sizing: border-box; width: 100%; max-width: 1160px; margin: 0 auto; font-family: Manrope, Arial, sans-serif; color: #14213D; }
+#rec6662584601 .kv-prices__title { margin: 0 0 20px; font-family: Unbounded, Arial, sans-serif; font-size: 32px; font-weight: 500; line-height: 1.12; }
+#rec6662584601 .kv-prices__descr { max-width: 560px; margin: 0 0 40px; font-size: 16px; line-height: 1.55; }
+#rec6662584601 .kv-prices__row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 200px; grid-template-areas: "name price" "cond price" "term price"; column-gap: 40px; align-items: start; padding: 28px 20px; }
+#rec6662584601 .kv-prices__row::after { content: ""; position: absolute; left: 20px; right: 20px; bottom: 0; height: 1px; background: #E5E5E5; }
+#rec6662584601 .kv-prices__row:last-child::after { display: none; }
+#rec6662584601 .kv-prices__name { grid-area: name; margin: 0 0 8px; font-family: Unbounded, Arial, sans-serif; font-size: 19px; font-weight: 500; line-height: 1.25; }
+#rec6662584601 .kv-prices__cond { grid-area: cond; margin: 0 0 4px; font-size: 14px; line-height: 1.35; }
+#rec6662584601 .kv-prices__term { grid-area: term; font-size: 14px; line-height: 1.35; color: #666F81; }
+#rec6662584601 .kv-prices__price { grid-area: price; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; gap: 2px 6px; text-align: right; }
+#rec6662584601 .kv-prices__old { font-size: 14px; font-weight: 400; color: #666F81; text-decoration: line-through; }
+#rec6662584601 .kv-prices__new { font-family: Unbounded, Arial, sans-serif; font-size: 19px; font-weight: 500; line-height: 1.3; white-space: nowrap; }
+#rec6662584601 .kv-prices__badge { display: inline-block; padding: 0 8px; border-radius: 8px; background: #FFFFFF; color: #1A7F4B; font-size: 13px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+@media screen and (min-width: 960px) and (max-width: 1199px) {
+  #rec6662584601 .kv-prices { max-width: 940px; }
+}
+@media screen and (max-width: 960px) {
+  #rec6662584601 .kv-prices__title { padding: 0 20px; font-size: 26px; }
+  #rec6662584601 .kv-prices__descr { margin-bottom: 24px; padding: 0 20px; }
+  #rec6662584601 .kv-prices__row { grid-template-columns: 1fr; grid-template-areas: "name" "price" "cond" "term"; column-gap: 0; padding: 20px; }
+  #rec6662584601 .kv-prices__name { font-size: 18px; margin-bottom: 0; }
+  #rec6662584601 .kv-prices__price { justify-content: flex-start; margin-top: 8px; text-align: left; }
+  #rec6662584601 .kv-prices__cond { margin: 8px 0 0; }
+  #rec6662584601 .kv-prices__term { margin-top: 4px; }
+}
+
 /* uc-kv-faq-open · 106 открытые карточки FAQ: вопрос — H3, ответ открыт, карточка #F4F5F7,
    радиус 16, одна колонка; между карточками 12 (8 на телефоне) · 08.12 */
 a[name="kv-faq-open"] + .t-rec .t004 { padding-top: 0 !important; padding-bottom: 0 !important; }

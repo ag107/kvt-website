@@ -40,9 +40,24 @@ with open('site_v2/sonnet/data/links_inbound.csv', 'w', encoding='utf-8', newlin
     w.writerows(rows)
 
 # ---------- paddings.csv ----------
+# 10.12: соседи считаются по порядку в DOM (как на странице), а не по recordid.
 by = defaultdict(list)
 for b in a['blocks']:
-    by[b['pageid']].append(b)
+    by[str(b['pageid'])].append(b)
+
+
+def fam(bg):
+    """фон блока, сведённый к видимым группам (пусто = фон страницы, белый)"""
+    bg = (bg or '').strip().lower()
+    if bg in ('', 'transparent', '#ffffff', 'white'):
+        return '#ffffff'
+    if bg in ('#f4f5f7', '#f4f5f6'):
+        return '#f4f5f7'
+    if bg in ('#eef0f3', '#ecf2fa', '#f2f2f2', '#eeeeee', '#efefef'):
+        return 'light'
+    if bg in ('#1b1642', '#1c1642', '#111111'):
+        return '#14213d'
+    return bg
 
 
 def anchor(pid, rec):
@@ -53,11 +68,13 @@ def anchor(pid, rec):
     return m[-1] if m else ''
 
 
-FIXED = {(441994409, '6517885901'), (440771209, '6503275201'), (441363809, '6510811001')}
+FIXED = {(441994409, '6517885901'), (440771209, '6503275201'), (441363809, '6510811001'),
+         (15162056, '540933415'), (64298835, '879929401'),
+         (67221911, '965465141'), (15092144, '966116121')}
 rows = []
 for p in pages:
-    pid = p['pageid']
-    bl = sorted(by.get(pid, []), key=lambda x: int(x['rec']))
+    pid = str(p['pageid'])
+    bl = by.get(pid, [])
     for i, b in enumerate(bl):
         if b['tplid'] == '121':
             continue  # Alias: отступы у оригинала
@@ -67,30 +84,37 @@ for p in pages:
             continue
         prev = bl[i - 1] if i > 0 else None
         nxt = bl[i + 1] if i + 1 < len(bl) else None
-        an = anchor(pid, b['rec'])
+        an = anchor(p['pageid'], b['rec'])
         svyazka = ''
         if b['tplid'] == '215':
             svyazka = 'служебный'
         elif re.match(r'kv-(faq|stages|prices|plate|section|cases|docs|advantages|expert)', an):
             svyazka = 'связка (CSS)'
-        elif t is not None and t < 60 and prev and prev['bottom'] == 0 and prev['bg'] == b['bg']:
+        elif t is not None and t < 60 and prev and prev['bottom'] == 0 and fam(prev['bg']) == fam(b['bg']):
             svyazka = 'связка с %s' % prev['rec']
-        elif bot is not None and bot < 60 and nxt and nxt['top'] == 0 and nxt['bg'] == b['bg']:
+        elif bot is not None and bot < 60 and nxt and nxt['top'] == 0 and fam(nxt['bg']) == fam(b['bg']):
             svyazka = 'связка с %s' % nxt['rec']
         elif prev is None and t == 0:
             svyazka = 'первый блок страницы'
         else:
             svyazka = 'не в связке'
+        bg = fam(b['bg'])
+        nb = []
+        if t is not None and t < 60 and prev:
+            nb.append('верх: ' + ('тот же' if fam(prev['bg']) == bg else 'другой'))
+        if bot is not None and bot < 60 and nxt:
+            nb.append('низ: ' + ('тот же' if fam(nxt['bg']) == bg else 'другой'))
         fixed = ''
-        if (pid, b['rec']) in FIXED:
-            fixed = 'да: padding-bottom 60px / 40px'
+        if (int(p['pageid']), b['rec']) in FIXED:
+            fixed = 'да: 60px / 40px'
         rows.append({'url': p['path'], 'blockid': b['rec'], 'tplid': b['tplid'],
                      'top': '' if t is None else int(t),
                      'bottom': '' if bot is None else int(bot),
-                     'связка': svyazka, 'исправлено': fixed})
+                     'связка': svyazka, 'фон соседа': '; '.join(nb),
+                     'исправлено': fixed})
 with open('site_v2/sonnet/data/paddings.csv', 'w', encoding='utf-8', newline='') as f:
     w = csv.DictWriter(f, fieldnames=['url', 'blockid', 'tplid', 'top', 'bottom',
-                                      'связка', 'исправлено'], delimiter=';')
+                                      'связка', 'фон соседа', 'исправлено'], delimiter=';')
     w.writeheader()
     w.writerows(rows)
 

@@ -73,6 +73,134 @@ with ThreadPoolExecutor(max_workers=8) as ex:
         codes[p["pageid"]] = code
 
 
+# ===================== режим якорей (python3 links_edges.py anchors) =====================
+if len(sys.argv) > 1 and sys.argv[1] == "anchors":
+    ANCH_OUT = ROOT + "/data/links_anchors.csv"
+    ID_RE = re.compile(r'\bid\s*=\s*(["\'])(.*?)\1', re.S | re.I)
+    NAME_RE = re.compile(r'<a\b[^>]*?\bname\s*=\s*(["\'])(.*?)\1', re.S | re.I)
+    HREF_RE = re.compile(r'<a\b[^>]*?href\s*=\s*(["\'])(.*?)\1[^>]*>(.*?)</a>', re.S | re.I)
+    _TAG = re.compile(r'<[^>]+>')
+
+    def clean(x):
+        return re.sub(r"\s+", " ", _TAG.sub(" ", html.unescape(x or ""))).strip()[:60]
+
+    def targets_of(txt):
+        txt2 = STYLE.sub(" ", SCRIPT.sub(" ", txt))
+        out = set()
+        for rx in (ID_RE, NAME_RE):
+            for m in rx.finditer(txt2):
+                out.add(html.unescape(m.group(2)).strip())
+        return out
+
+    def frag_links(seg):
+        seg = STYLE.sub(" ", SCRIPT.sub(" ", seg))
+        res = []
+        for m in HREF_RE.finditer(seg):
+            href = html.unescape(m.group(2) or "").strip()
+            if "#" not in href:
+                continue
+            base, frag = href.split("#", 1)
+            if not frag:
+                continue
+            res.append((base, frag, clean(m.group(3))))
+        return res
+
+    # цели: полный документ каждой страницы (шапка/подвал входят)
+    tgt = {pid: targets_of(open(out, encoding="utf-8", errors="ignore").read())
+           for pid, out in html_by.items() if codes.get(pid) == 200}
+    path_by_pid = {p["pageid"]: p["path"] for p in pages}
+    pid_by_path = {p["path"]: p["pageid"] for p in pages}
+
+    def resolve(base, page_path):
+        """путь целевой страницы для base ('' = та же страница) или None для внешнего"""
+        if not base:
+            return page_path
+        low = base.lower()
+        if low.startswith(("tel:", "mailto:", "sms:", "javascript:", "whatsapp:", "telegram:",
+                           "viber:", "tg:", "skype:")):
+            return None
+        if base.startswith("//"):
+            return None
+        u = urlparse(base)
+        if u.scheme in ("http", "https"):
+            if u.netloc not in DOMAINS:
+                return None
+            path = u.path or "/"
+        elif u.scheme == "":
+            path = u.path
+        else:
+            return None
+        path = path.split("?")[0]
+        if not path:
+            path = page_path
+        if path.endswith("index.html"):
+            path = path[:-10] or "/"
+        if not path.startswith("/"):
+            path = "/" + path
+        return path
+
+    rows = []   # page, zone, blockid, tplid, href, anchor, exists, target_path
+
+    def blocks_of_local(txt):
+        ms = list(REC_RE.finditer(txt))
+        out = []
+        for i, m in enumerate(ms):
+            end = ms[i + 1].start() if i + 1 < len(ms) else len(txt)
+            tm = ATTR_TPL.search(m.group(0))
+            out.append({"rec": m.group(1), "tplid": tm.group(1) if tm else "",
+                        "seg": txt[m.end():end]})
+        return out
+
+    # шапка/подвал — один раз с общей страницы
+    shared_txt = open(html_by[SHARED_PAGE], encoding="utf-8", errors="ignore").read()
+    for b in blocks_of_local(shared_txt):
+        rid = b["rec"]
+        if rid in HEADER_IDS or rid == "6271695701":
+            frm, zone = "/contact", "mobile" if rid in MOBILE_IDS else "header"
+        elif rid in FOOTER_IDS or rid == "6271153401":
+            frm, zone = "/contact", "mobile" if rid in MOBILE_IDS else "footer"
+        else:
+            continue
+        for base, frag, text in frag_links(b["seg"]):
+            tp = resolve(base, frm)
+            ok = "unknown" if tp is None else ("yes" if (frag in tgt.get(pid_by_path.get(tp, -1), set())) else "no")
+            rows.append((frm, zone, rid, b["tplid"], "#" + frag if not base else base + "#" + frag, text, ok, tp or ""))
+
+    for p in pages:
+        if codes.get(p["pageid"]) != 200:
+            continue
+        txt = open(html_by[p["pageid"]], encoding="utf-8", errors="ignore").read()
+        for b in blocks_of_local(txt):
+            if b["rec"] in HEADER_IDS or b["rec"] in MOBILE_IDS or b["rec"] in FOOTER_IDS:
+                continue
+            for base, frag, text in frag_links(b["seg"]):
+                tp = resolve(base, p["path"])
+                ok = "unknown" if tp is None else ("yes" if (frag in tgt.get(pid_by_path.get(tp, -1), set())) else "no")
+                rows.append((p["path"], "body", b["rec"], b["tplid"],
+                             "#" + frag if not base else base + "#" + frag, text, ok, tp or ""))
+
+    rows.sort()
+    os.makedirs(os.path.dirname(ANCH_OUT), exist_ok=True)
+    with open(ANCH_OUT, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter=";")
+        w.writerow(["page", "zone", "blockid", "tplid", "href", "text", "exists", "target_path"])
+        w.writerows(rows)
+
+    same_bad = [r for r in rows if r[6] == "no" and r[7] == r[0]]
+    other_bad = [r for r in rows if r[6] == "no" and r[7] and r[7] != r[0]]
+    print("якорных ссылок:", len(rows), "без цели (та же страница):", len(same_bad),
+          "без цели (другая страница):", len(other_bad))
+    from collections import Counter
+    print("по адресам (та же страница):")
+    for k, v in Counter(r[0] for r in same_bad).most_common():
+        print("  %-60s %d" % (k, v))
+    print("по якорям (та же страница):")
+    for k, v in Counter(r[4] for r in same_bad).most_common():
+        print("  %-40s %d" % (k, v))
+    print("★ готово:", ANCH_OUT)
+    sys.exit(0)
+
+
 def norm(href):
     href = html.unescape(href or "").strip()
     if not href or href.startswith("#"):

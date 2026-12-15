@@ -35,6 +35,9 @@ def role_of(b, page, first):
     h = ' '.join(b['h']).lower(); t = (h + ' ' + b['text'][:300]).lower()
     if first: return 'hero'
     if page in HUBS and b['tpl'] in ('650', '649') and b['h']: return 'hub_cards'
+    if b['tpl'] == '43':
+        if re.search(r'вопрос', h): return 'faq'
+        if len(b['text']) > 250: return 'seo_text'
     for role, rx in KW:
         if re.search(rx, h or t[:120]): return role
     if b['rub'] >= 3: return 'prices'

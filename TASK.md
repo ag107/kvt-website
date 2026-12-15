@@ -2,21 +2,36 @@
 
 | Поле | Значение |
 |---|---|
-| ID | `KV-2026-12-15-02` |
-| Статус | **к выполнению** — заменено 15.12, 23:20 |
+| ID | `KV-2026-12-15-03` |
+| Статус | **к выполнению** |
 | Обновлено | `2026-12-15` |
-| Профиль Zed | **KV · Без Tilda** |
+| Профиль Zed | **KV · Статистика** |
 | Темы | — |
-| Забрать | `TASK.md`, `scripts/site-snapshot.py` |
+| Забрать | `TASK.md` |
 
-`KV-2026-12-15-01` — принято частично; карту дорабатывает архитектор сам по снимку сайта. **Скрипт `blocks_map.py` не править.**
+`KV-2026-12-15-02` — **принято** (снимок сайта). **Новый чат.** Только чтение Метрики: ничего не настраивать. Результат — сырые таблицы, разбирает архитектор. Не анализируй и не пересказывай цифры.
 
-Задача `KV-2026-12-15-01` закрыта — **не возвращайся к ней**.
+## Что выгрузить
 
-**Новый чат. Задача на 5 команд — не разбирай код, не открывай результат, только запусти.**
+1. `yd_metrika_counters_get` — найти счётчик сайта kv-techno.ru. `yd_metrika_goals_get` — список целей (id, название).
+2. Отчёты через `yd_metrika_report`, период `date1=2026-09-15`, `date2=2026-12-15`, если не сказано иначе. Во всех — фильтр по визитам со входом на цены: `filters=ym:s:startURL=@'/prices'`. Метрики везде: `ym:s:visits,ym:s:bounceRate,ym:s:pageDepth,ym:s:avgVisitDurationSeconds`.
 
-1. Забрать по одному: `sh scripts/gh-pull.sh CLAUDE.md`, `sh scripts/gh-pull.sh CONNECT.md`, `sh scripts/gh-pull.sh scripts/repo-manifest.txt`, `sh scripts/gh-pull.sh scripts/site-snapshot.py`. Твой локальный `CLAUDE.md` был старым и при sync затёр новый — теперь `CLAUDE.md` и `CONNECT.md` из sync убраны.
-2. `python3 scripts/site-snapshot.py` — печатает 4 строки итога.
-3. Если упал с ошибкой — один раз пришли текст ошибки в отчёт и остановись. Не исправляй сам.
-4. `REPORT.md` — 4 строки итога скрипта, больше ничего.
-5. Конец задачи по `CLAUDE.md` (active, строка в progress, `gh-sync.sh --dry-run`, `gh-sync.sh`). Проверь в выводе dry-run, что `site_v2/sonnet/data/snapshot/part-*.json` уходят.
+| Файл | dimensions | Дополнительно |
+|---|---|---|
+| `prices_sources.csv` | `ym:s:lastTrafficSource` | — |
+| `prices_phrases.csv` | `ym:s:lastSearchPhrase` | `limit=300`, `sort=-ym:s:visits` |
+| `prices_devices.csv` | `ym:s:deviceCategory` | — |
+| `prices_exit.csv` | `ym:s:endURL` | `limit=30`, `sort=-ym:s:visits` |
+| `prices_weeks.csv` | `ym:s:startOfWeek` | — |
+| `prices_goals.csv` | — | метрики: `ym:s:visits` + `ym:s:goal<ID>reaches` по каждой цели из п. 1 |
+| `compare_goals.csv` | `ym:s:startURL` | как `prices_goals`, но фильтр `ym:s:startURL=@'/prices' OR ym:s:startURL=@'posle-dtp' OR ym:s:startURL=='https://kv-techno.ru/'`, `limit=10` |
+
+Если отчёт отказал из-за имени поля — один раз попробовать ближайшее (`ym:s:searchPhrase` вместо `ym:s:lastSearchPhrase` и т. п.), не вышло — строка «не выгружено: <ошибка>» в отчёт.
+
+3. Каждую таблицу — CSV (`;`), первая строка — заголовки, без итоговых строк, в `site_v2/sonnet/data/metrika/`. Файлы маленькие — уходят обычным `gh-sync.sh`.
+
+## Отчёт — до 10 строк
+
+Счётчик (id), число целей, по каждому файлу — строк выгружено или ошибка.
+
+Конец задачи — по `CLAUDE.md`.

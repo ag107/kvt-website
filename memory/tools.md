@@ -7,8 +7,8 @@
 | Правка | существующие блоки | `get_pages`, `get_page_settings`, `get_page_records`, `edit_record`, `update_record`, `get_record_html`, `toggle_page_block_visibility`, `publish_page`, `upload_image` |
 | Сборка | новые блоки | Правка + `add_record`, `duplicate_record`, `move_selected_records`, `reorder_page_blocks`, `tpls_categories`, `tpls_list`, `update_page_settings`, `add_blank_page`, `duplicate_page`, `add_new_folder`, `rename_folder`, `list_library_blocks`, `add_library_block_to_page`, `add_page_block_to_library`, `sync_library_block_from_page`, `get_library_block_settings`, `update_library_block_settings` |
 | Настройки и SEO | проект, мета, код, техфайлы | `get_pages`, `get_page_settings`, `update_page_settings`, `get_project_settings`, `update_project_settings`, `get_head_code`, `update_page_head_code`, `update_project_head_code`, `get_project_css_code`, `get_redirect_301s`, `get_robots_txt`, `get_sitemap_xml`, `get_llms_txt`, `get_statistics_settings`, `get_yandex_webmaster_status`, `publish_page` |
-| Статистика | данные посещаемости | только `stats_*` |
-| Без Tilda | скрипты по HTML, файлы, отчёты | сервер Tilda выключен |
+| Статистика | данные посещаемости | `stats_get_site_top_table`, `get_statistics_settings`, Яндекс Метрика `yd_metrika_*` (4) |
+| Без Tilda | скрипты по HTML, файлы, отчёты | Tilda выключен; Playwright — снимки |
 
 ## Как экономить
 - **Читать сайт — скриптом** по опубликованному HTML (`curl` + разбор): в контекст попадает только итог скрипта (5–10 строк), не код страницы. Инструменты Tilda — для записи.
@@ -16,3 +16,5 @@
 - Однотипные правки — пачкой, минимумом вызовов.
 - Проверять только то, что сделал в задаче: свои блоки на своих страницах. Браузер — только если задание просит.
 - Заметки по инструменту (select — value, `button_styles` — JSON-строка и т. п.) — `00_ПРАВИЛА.md` §13.
+
+- Удаление (`delete_record`, `delete_selected_records`, `delete_library_block`) — нет в профилях и требует подтверждения Шефа.

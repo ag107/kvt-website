@@ -1,0 +1,568 @@
+"agent": {
+  "sandbox_permissions": {
+    "allow_unsandboxed": true,
+    "network_hosts": [
+      "static.tildacdn.com",
+      "kv-techno.ru"
+    ]
+  },
+  "tool_permissions": {
+    "tools": {
+      "mcp:tilda:rename_folder": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_trashed_pages": {
+        "default": "allow"
+      },
+      "mcp:yandex:yd_metrika_counter_get": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_type": {
+        "default": "allow"
+      },
+      "mcp:yandex:yd_metrika_report": {
+        "default": "allow"
+      },
+      "mcp:yandex:yd_metrika_goals_get": {
+        "default": "allow"
+      },
+      "mcp:yandex:yd_metrika_counters_get": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_pages_list_for_product_description": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_restore_products": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_products_from_trash": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_pages_list_for_part": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_delete_products": {
+        "default": "confirm"
+      },
+      "mcp:tilda:store_check_products_export": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_start_products_export": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_on_products_off": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_project_redirects_301": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_redirect_301s": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_zero_block": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_zero_block_partial": {
+        "default": "allow"
+      },
+      "mcp:tilda:zero_block_instructions": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_group_posts": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_feed_templates": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_update_feed": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_update_post": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_add_post": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_create_feed": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_zero_block": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_statistics_settings": {
+        "default": "allow"
+      },
+      "delete_path": {
+        "default": "allow",
+        "always_allow": [
+          {
+            "pattern": "^kvt-website/\\.work/"
+          },
+          {
+            "pattern": "^kvt-website/site_v2/sonnet/_work/"
+          }
+        ]
+      },
+      "mcp:tilda:get_profile": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_project_head_code": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_close": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_page_head_code": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_head_code": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_network_request": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_network_requests": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_navigate_back": {
+        "default": "allow"
+      },
+      "mcp:tilda:stats_get_site_top_table": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_post": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_sitemap_xml": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_feed_pages": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_feed": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_library_block_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:duplicate_record": {
+        "default": "allow"
+      },
+      "mcp:tilda:delete_library_block": {
+        "default": "confirm"
+      },
+      "mcp:tilda:add_page_block_to_library": {
+        "default": "allow"
+      },
+      "mcp:tilda:toggle_page_block_visibility": {
+        "default": "allow"
+      },
+      "copy_path": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_tabs": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_project_css_code": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_save_products": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_add_products_selected_products_to_part": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_create_products": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_products": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_products_list": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_parts": {
+        "default": "allow"
+      },
+      "mcp:tilda:store_get_parts_list": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_project_css_code": {
+        "default": "allow"
+      },
+      "move_path": {
+        "default": "allow"
+      },
+      "create_directory": {
+        "default": "allow"
+      },
+      "mcp:tilda:delete_selected_records": {
+        "default": "confirm"
+      },
+      "mcp:playwright:browser_find": {
+        "default": "allow"
+      },
+      "mcp:tilda:upload_image": {
+        "default": "allow"
+      },
+      "fetch": {
+        "default": "allow"
+      },
+      "mcp:tilda:reorder_page_blocks": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_snapshot": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_run_code_unsafe": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_hover": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_click": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_take_screenshot": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_wait_for": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_project_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_fonts_upload": {
+        "default": "allow"
+      },
+      "mcp:tilda:unpublish_page": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_evaluate": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_navigate": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_resize": {
+        "default": "allow"
+      },
+      "terminal": {
+        "default": "allow"
+      },
+      "mcp:playwright:browser_console_messages": {
+        "default": "allow"
+      },
+      "mcp:tilda:publish_page": {
+        "default": "allow"
+      },
+      "mcp:tilda:move_selected_records": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_projects": {
+        "default": "allow"
+      },
+      "write_file": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_posts": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_parts": {
+        "default": "allow"
+      },
+      "mcp:tilda:delete_record": {
+        "default": "confirm"
+      },
+      "mcp:tilda:page_preview": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_record_html": {
+        "default": "allow"
+      },
+      "mcp:tilda:duplicate_page": {
+        "default": "allow"
+      },
+      "mcp:tilda:add_new_folder": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_page_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:add_record": {
+        "default": "allow"
+      },
+      "mcp:tilda:update_record": {
+        "default": "allow"
+      },
+      "mcp:tilda:edit_record": {
+        "default": "allow"
+      },
+      "mcp:tilda:add_library_block_to_page": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_page_records": {
+        "default": "allow"
+      },
+      "mcp:tilda:add_blank_page": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_pages": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_page_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:get_project_settings": {
+        "default": "allow"
+      },
+      "mcp:tilda:feeds_get_feeds": {
+        "default": "allow"
+      },
+      "mcp:tilda:tpls_list": {
+        "default": "allow"
+      },
+      "mcp:tilda:list_library_blocks": {
+        "default": "allow"
+      },
+      "mcp:tilda:tpls_categories": {
+        "default": "allow"
+      }
+    }
+  },
+  "default_profile": "kv-pravka",
+  "default_model": {
+    "provider": "Nous2",
+    "model": "~deepseek/deepseek-flash-latest",
+    "enable_thinking": false
+  },
+  "favorite_models": [],
+  "model_parameters": [],
+  "profiles": {
+    "kv-pravka": {
+      "name": "KV · Правка",
+      "tools": {
+        "read_file": true,
+        "edit_file": true,
+        "write_file": true,
+        "find_path": true,
+        "grep": true,
+        "list_directory": true,
+        "create_directory": true,
+        "copy_path": true,
+        "move_path": true,
+        "terminal": true,
+        "now": true,
+        "thinking": true,
+        "delete_path": false,
+        "fetch": false,
+        "web_search": false,
+        "diagnostics": false,
+        "open": false
+      },
+      "enable_all_context_servers": false,
+      "context_servers": {
+        "tilda": {
+          "tools": {
+            "get_pages": true,
+            "get_page_settings": true,
+            "get_page_records": true,
+            "edit_record": true,
+            "update_record": true,
+            "get_record_html": true,
+            "toggle_page_block_visibility": true,
+            "publish_page": true,
+            "upload_image": true
+          }
+        }
+      }
+    },
+    "kv-sborka": {
+      "name": "KV · Сборка",
+      "tools": {
+        "read_file": true,
+        "edit_file": true,
+        "write_file": true,
+        "find_path": true,
+        "grep": true,
+        "list_directory": true,
+        "create_directory": true,
+        "copy_path": true,
+        "move_path": true,
+        "terminal": true,
+        "now": true,
+        "thinking": true,
+        "delete_path": false,
+        "fetch": false,
+        "web_search": false,
+        "diagnostics": false,
+        "open": false
+      },
+      "enable_all_context_servers": false,
+      "context_servers": {
+        "tilda": {
+          "tools": {
+            "get_pages": true,
+            "get_page_settings": true,
+            "get_page_records": true,
+            "edit_record": true,
+            "update_record": true,
+            "get_record_html": true,
+            "toggle_page_block_visibility": true,
+            "publish_page": true,
+            "upload_image": true,
+            "add_record": true,
+            "duplicate_record": true,
+            "move_selected_records": true,
+            "reorder_page_blocks": true,
+            "tpls_categories": true,
+            "tpls_list": true,
+            "update_page_settings": true,
+            "add_blank_page": true,
+            "duplicate_page": true,
+            "add_new_folder": true,
+            "rename_folder": true,
+            "list_library_blocks": true,
+            "add_library_block_to_page": true,
+            "add_page_block_to_library": true,
+            "get_library_block_settings": true,
+            "update_library_block_settings": true
+          }
+        },
+        "playwright": {
+          "tools": {
+            "browser_navigate": true,
+            "browser_resize": true,
+            "browser_wait_for": true,
+            "browser_take_screenshot": true,
+            "browser_evaluate": true,
+            "browser_close": true
+          }
+        }
+      }
+    },
+    "kv-seo": {
+      "name": "KV · Настройки и SEO",
+      "tools": {
+        "read_file": true,
+        "edit_file": true,
+        "write_file": true,
+        "find_path": true,
+        "grep": true,
+        "list_directory": true,
+        "create_directory": true,
+        "copy_path": true,
+        "move_path": true,
+        "terminal": true,
+        "now": true,
+        "thinking": true,
+        "delete_path": false,
+        "fetch": false,
+        "web_search": false,
+        "diagnostics": false,
+        "open": false
+      },
+      "enable_all_context_servers": false,
+      "context_servers": {
+        "tilda": {
+          "tools": {
+            "get_projects": true,
+            "get_pages": true,
+            "get_page_settings": true,
+            "update_page_settings": true,
+            "get_project_settings": true,
+            "update_project_settings": true,
+            "get_head_code": true,
+            "update_page_head_code": true,
+            "update_project_head_code": true,
+            "get_project_css_code": true,
+            "update_project_css_code": true,
+            "get_redirect_301s": true,
+            "update_project_redirects_301": true,
+            "get_sitemap_xml": true,
+            "get_statistics_settings": true,
+            "publish_page": true,
+            "unpublish_page": true
+          }
+        }
+      }
+    },
+    "kv-stats": {
+      "name": "KV · Статистика",
+      "tools": {
+        "read_file": true,
+        "edit_file": true,
+        "write_file": true,
+        "find_path": true,
+        "grep": true,
+        "list_directory": true,
+        "create_directory": true,
+        "copy_path": true,
+        "move_path": true,
+        "terminal": true,
+        "now": true,
+        "thinking": true,
+        "delete_path": false,
+        "fetch": false,
+        "web_search": false,
+        "diagnostics": false,
+        "open": false
+      },
+      "enable_all_context_servers": false,
+      "context_servers": {
+        "tilda": {
+          "tools": {
+            "stats_get_site_top_table": true,
+            "get_statistics_settings": true
+          }
+        },
+        "yandex": {
+          "tools": {
+            "yd_metrika_counters_get": true,
+            "yd_metrika_counter_get": true,
+            "yd_metrika_goals_get": true,
+            "yd_metrika_report": true
+          }
+        }
+      }
+    },
+    "kv-bez-tilda": {
+      "name": "KV · Без Tilda",
+      "tools": {
+        "read_file": true,
+        "edit_file": true,
+        "write_file": true,
+        "find_path": true,
+        "grep": true,
+        "list_directory": true,
+        "create_directory": true,
+        "copy_path": true,
+        "move_path": true,
+        "terminal": true,
+        "now": true,
+        "thinking": true,
+        "delete_path": false,
+        "fetch": false,
+        "web_search": false,
+        "diagnostics": false,
+        "open": false
+      },
+      "enable_all_context_servers": false,
+      "context_servers": {
+        "playwright": {
+          "tools": {
+            "browser_navigate": true,
+            "browser_resize": true,
+            "browser_wait_for": true,
+            "browser_take_screenshot": true,
+            "browser_evaluate": true,
+            "browser_close": true
+          }
+        }
+      }
+    }
+  }
+}

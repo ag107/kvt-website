@@ -36,3 +36,6 @@ scripts/build-css.sh
 !site_v2/sonnet/_work/icons
 !site_v2/sonnet/_work/kv_icons_advantages
 !site_v2/sonnet/build/shots
+
+# --- снимок сайта: большой, уходит через gh-upload.sh по файлу (15.12)
+!site_v2/sonnet/data/snapshot

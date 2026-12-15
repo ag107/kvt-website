@@ -19,3 +19,4 @@
 
 - Удаление (`delete_record`, `delete_selected_records`, `delete_library_block`) — нет в профилях и требует подтверждения Шефа.
 - Снимок сайта: `python3 scripts/site-snapshot.py`, отправка — `sh scripts/gh-upload.sh site_v2/sonnet/data/snapshot/part-NN.json` по одному файлу (в sync его нет: лимит 2 МБ).
+- Метрика: не через агента. `python3 scripts/metrika-export.py` (токен `METRIKA_TOKEN` и `METRIKA_COUNTER` в `.env.local`) → `site_v2/sonnet/data/metrika/*.csv`. Агент не переписывает таблицы в чат: данные в файлы пишет только скрипт.

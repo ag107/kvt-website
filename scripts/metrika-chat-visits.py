@@ -91,7 +91,7 @@ call("/logrequest/%s/clean" % rid, method="POST")
 
 def arr(s):
     s = s.strip("[]")
-    return [x.strip().strip("'") for x in s.split(",")] if s else []
+    return [x.strip().replace("\\", "").strip("'\"") for x in s.split(",")] if s else []
 
 out = []
 for r in rows:

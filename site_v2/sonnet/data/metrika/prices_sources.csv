@@ -1,6 +1,6 @@
 lastTrafficSource;visits;bounceRate;pageDepth;avgVisitDurationSeconds
-Search engine traffic;1698;18.61012956;1.66489988;57.59952886
-Link traffic;137;6.56934307;2.17518248;135.64963504
-Recommendation system traffic;127;1.57480315;1.8976378;144.20472441
-Direct traffic;86;20.93023256;2.05813953;70.08139535
-Internal traffic;22;9.09090909;1.95454545;128.63636364
+Search engine traffic;1698.0;18.61;1.66;57.6
+Link traffic;137.0;6.57;2.18;135.65
+Recommendation system traffic;127.0;1.57;1.9;144.2
+Direct traffic;86.0;20.93;2.06;70.08
+Internal traffic;22.0;9.09;1.95;128.64

@@ -9,6 +9,7 @@
   python3 scripts/tilda-mcp.py run <ops.json>       # пачка вызовов по порядку, стоп на первой ошибке
 
 ops.json: [{"tool": "...", "args": {...}, "save": "имя.json"?}, ...]
+  tool "patch": args pageid, recordid, projectid, tab, set {поле: значение}, replace [[поле, было, стало]] — читает блок и пишет только при точном совпадении
 Итог — одна строка на вызов; полные ответы — в site_v2/sonnet/data/tilda/.
 """
 import json, os, subprocess, sys, time
@@ -144,10 +145,31 @@ def main():
                 return {k: sub(x) for k, x in v.items()}
             return v
 
+        def patch(a):
+            """Прочитать вкладку, проверить поля, заменить подстроку / записать поля."""
+            base = {k: a[k] for k in ("pageid", "recordid", "projectid")}
+            tab = a.get("tab", "content")
+            cur = json.loads(c.call("edit_record", dict(base, tab=tab))["content"][0]["text"])
+            rec, known = cur["record"], cur.get("fields", {})
+            fields = {}
+            for f, v in a.get("set", {}).items():
+                if f not in known and f not in rec:
+                    raise RuntimeError(f"поля {f} нет в блоке {a['recordid']}")
+                fields[f] = v
+            for f, old, new in a.get("replace", []):
+                val = fields.get(f, rec.get(f, ""))
+                if val.count(old) != 1:
+                    raise RuntimeError(f"{a['recordid']}.{f}: «{old}» найдено {val.count(old)} раз")
+                fields[f] = val.replace(old, new)
+            return c.call("update_record", dict(base, tab=tab, fields=fields))
+
         for i, op in enumerate(ops, 1):
             t0 = time.time()
             try:
-                res = c.call(op["tool"], sub(op.get("args", {})))
+                if op["tool"] == "patch":
+                    res = patch(sub(op["args"]))
+                else:
+                    res = c.call(op["tool"], sub(op.get("args", {})))
             except Exception as e:
                 log.append({"n": i, "tool": op["tool"], "error": str(e)})
                 print(f"{i}/{len(ops)} {op['tool']} ОШИБКА: {e}")

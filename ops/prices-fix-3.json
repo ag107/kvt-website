@@ -1,0 +1,37 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 751065206,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "text",
+     "href=\"#calc\"",
+     "href=\"#chat\""
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 246511730,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

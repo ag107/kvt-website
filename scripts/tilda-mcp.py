@@ -144,6 +144,14 @@ def main():
                 sys.exit(1)
             if op.get("save"):
                 save(op["save"], res)
+            txt = " ".join(c.get("text", "") for c in res.get("content", []))
+            if op.get("expect") and op["expect"] not in txt:
+                print(f"{i}/{len(ops)} {op['tool']} НЕОЖИДАННЫЙ ОТВЕТ: {txt[:200]}")
+                log.append({"n": i, "tool": op["tool"], "unexpected": txt[:500]})
+                print("Стоп. Лог:", save("run_log.json", log))
+                sys.exit(1)
+            if op.get("show"):
+                print("   ", txt[:200])
             log.append({"n": i, "tool": op["tool"], "ok": True, "sec": round(time.time() - t0, 1)})
             print(f"{i}/{len(ops)} {op['tool']} ok")
         print("Готово. Лог:", save("run_log.json", log))

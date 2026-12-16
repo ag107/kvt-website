@@ -28,6 +28,10 @@ def token():
     sys.exit("ОШИБКА: в .env.local нет TILDA_MCP_TOKEN=...")
 
 
+def method_of(body):
+    return body.get("method", "?")
+
+
 class Client:
     def __init__(self):
         self.tok = token()
@@ -45,14 +49,18 @@ class Client:
         r = subprocess.run(cmd, input="\n".join(cfg), capture_output=True, text=True)
         if r.returncode != 0:
             raise RuntimeError(f"curl {r.returncode}: {r.stderr.strip()[:200]}")
-        head, _, data = r.stdout.partition("\r\n\r\n")
-        while head.startswith("HTTP/") and " 100 " in head.split("\r\n")[0]:
-            head, _, data = data.partition("\r\n\r\n")
-        status = head.split("\r\n")[0]
-        for h in head.split("\r\n")[1:]:
+        out = r.stdout.replace("\r\n", "\n")
+        head, _, data = out.partition("\n\n")
+        while data.startswith("HTTP/"):  # 100 Continue, прокси, редиректы — берём последний блок
+            head, _, data = data.partition("\n\n")
+        status = head.split("\n")[0]
+        if os.environ.get("KVT_DEBUG"):
+            safe = [h for h in head.split("\n") if not h.lower().startswith(("authorization", "set-cookie"))]
+            print("DEBUG", method_of(body), "|", " / ".join(safe)[:400], "| body:", data[:500].replace("\n", "⏎"), file=sys.stderr)
+        for h in head.split("\n")[1:]:
             if h.lower().startswith("mcp-session-id:"):
                 self.sid = h.split(":", 1)[1].strip()
-        if " 2" not in status[:13]:
+        if len(status.split()) < 2 or not status.split()[1].startswith("2"):
             raise RuntimeError(f"{status}: {data.strip()[:300]}")
         if not data.strip():
             return None
@@ -73,7 +81,7 @@ class Client:
         self.n += 1
         j = self.post({"jsonrpc": "2.0", "id": self.n, "method": method, "params": params or {}}, timeout)
         if j is None:
-            raise RuntimeError("пустой ответ")
+            raise RuntimeError("пустой ответ — запустите с KVT_DEBUG=1 и пришлите строку DEBUG")
         if "error" in j:
             raise RuntimeError(json.dumps(j["error"], ensure_ascii=False)[:300])
         return j["result"]

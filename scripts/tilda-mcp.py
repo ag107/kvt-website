@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""Tilda MCP без модели: прямые вызовы https://tilda.ru/api/mcp/ через curl.
+
+Токен — строка TILDA_MCP_TOKEN=... в .env.local (в вывод не попадает).
+
+  python3 scripts/tilda-mcp.py list                 # проверка связи: число инструментов
+  python3 scripts/tilda-mcp.py schema               # схемы всех инструментов -> data/tilda/tools.json
+  python3 scripts/tilda-mcp.py call <tool> '<json>' # один вызов -> data/tilda/<tool>.json
+  python3 scripts/tilda-mcp.py run <ops.json>       # пачка вызовов по порядку, стоп на первой ошибке
+
+ops.json: [{"tool": "...", "args": {...}, "save": "имя.json"?}, ...]
+Итог — одна строка на вызов; полные ответы — в site_v2/sonnet/data/tilda/.
+"""
+import json, os, subprocess, sys, time
+
+URL = "https://tilda.ru/api/mcp/"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "site_v2", "sonnet", "data", "tilda")
+
+
+def token():
+    p = os.path.join(ROOT, ".env.local")
+    for line in open(p, encoding="utf-8"):
+        if line.startswith("TILDA_MCP_TOKEN="):
+            v = line.split("=", 1)[1].strip().strip('"').strip("'")
+            if v:
+                return v
+    sys.exit("ОШИБКА: в .env.local нет TILDA_MCP_TOKEN=...")
+
+
+class Client:
+    def __init__(self):
+        self.tok = token()
+        self.sid = None
+        self.n = 0
+
+    def post(self, body, timeout=120):
+        cfg = [f'header = "Authorization: Bearer {self.tok}"',
+               'header = "Content-Type: application/json"',
+               'header = "Accept: application/json, text/event-stream"']
+        if self.sid:
+            cfg.append(f'header = "Mcp-Session-Id: {self.sid}"')
+        cmd = ["curl", "-sS", "-K", "-", "-D", "-", "--max-time", str(timeout),
+               "-X", "POST", URL, "--data-binary", json.dumps(body, ensure_ascii=False)]
+        r = subprocess.run(cmd, input="\n".join(cfg), capture_output=True, text=True)
+        if r.returncode != 0:
+            raise RuntimeError(f"curl {r.returncode}: {r.stderr.strip()[:200]}")
+        head, _, data = r.stdout.partition("\r\n\r\n")
+        while head.startswith("HTTP/") and " 100 " in head.split("\r\n")[0]:
+            head, _, data = data.partition("\r\n\r\n")
+        status = head.split("\r\n")[0]
+        for h in head.split("\r\n")[1:]:
+            if h.lower().startswith("mcp-session-id:"):
+                self.sid = h.split(":", 1)[1].strip()
+        if " 2" not in status[:13]:
+            raise RuntimeError(f"{status}: {data.strip()[:300]}")
+        if not data.strip():
+            return None
+        if data.lstrip().startswith("{"):
+            return json.loads(data)
+        msg = None  # SSE: берём последний data: с ответом
+        for line in data.splitlines():
+            if line.startswith("data:"):
+                try:
+                    j = json.loads(line[5:].strip())
+                except ValueError:
+                    continue
+                if "result" in j or "error" in j:
+                    msg = j
+        return msg
+
+    def rpc(self, method, params=None, timeout=120):
+        self.n += 1
+        j = self.post({"jsonrpc": "2.0", "id": self.n, "method": method, "params": params or {}}, timeout)
+        if j is None:
+            raise RuntimeError("пустой ответ")
+        if "error" in j:
+            raise RuntimeError(json.dumps(j["error"], ensure_ascii=False)[:300])
+        return j["result"]
+
+    def start(self):
+        self.rpc("initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
+                                "clientInfo": {"name": "kvt-tilda-mcp", "version": "1"}})
+        self.post({"jsonrpc": "2.0", "method": "notifications/initialized"})
+        return self
+
+    def call(self, tool, args, timeout=120):
+        res = self.rpc("tools/call", {"name": tool, "arguments": args}, timeout)
+        if res.get("isError"):
+            txt = " ".join(c.get("text", "") for c in res.get("content", []))
+            raise RuntimeError(f"isError: {txt[:300]}")
+        return res
+
+
+def save(name, obj):
+    os.makedirs(OUT, exist_ok=True)
+    p = os.path.join(OUT, name)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+    return os.path.relpath(p, ROOT)
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    c = Client().start()
+    cmd = sys.argv[1]
+    if cmd in ("list", "schema"):
+        tools = c.rpc("tools/list").get("tools", [])
+        if cmd == "list":
+            print(f"OK: {len(tools)} инструментов")
+        else:
+            print("OK:", save("tools.json", tools), f"({len(tools)})")
+    elif cmd == "call":
+        tool = sys.argv[2]
+        args = json.loads(sys.argv[3]) if len(sys.argv) > 3 else {}
+        res = c.call(tool, args)
+        print("OK:", save(f"{tool}.json", res))
+    elif cmd == "run":
+        ops = json.load(open(sys.argv[2], encoding="utf-8"))
+        log = []
+        for i, op in enumerate(ops, 1):
+            t0 = time.time()
+            try:
+                res = c.call(op["tool"], op.get("args", {}))
+            except Exception as e:
+                log.append({"n": i, "tool": op["tool"], "error": str(e)})
+                print(f"{i}/{len(ops)} {op['tool']} ОШИБКА: {e}")
+                print("Стоп. Лог:", save("run_log.json", log))
+                sys.exit(1)
+            if op.get("save"):
+                save(op["save"], res)
+            log.append({"n": i, "tool": op["tool"], "ok": True, "sec": round(time.time() - t0, 1)})
+            print(f"{i}/{len(ops)} {op['tool']} ok")
+        print("Готово. Лог:", save("run_log.json", log))
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()

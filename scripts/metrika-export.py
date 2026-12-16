@@ -66,7 +66,10 @@ if not COUNTER:
 
 os.makedirs(OUT, exist_ok=True)
 goals_raw = get("https://api-metrika.yandex.net/management/v1/counter/%s/goals" % COUNTER)
-goals = [] if goals_raw.startswith("ERROR") else json.loads(goals_raw).get("goals", [])
+if goals_raw.startswith("ERROR"):
+    print("goals:", goals_raw[:200]); goals = []
+else:
+    goals = json.loads(goals_raw).get("goals", [])
 with open(os.path.join(OUT, "goals.csv"), "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, delimiter=";"); w.writerow(["id", "name", "type"])
     for g in goals: w.writerow([g["id"], g.get("name", ""), g.get("type", "")])
@@ -88,9 +91,15 @@ if gm:
 
 for name, p in REPORTS.items():
     params = dict(ids=COUNTER, date1=D1, date2=D2, accuracy="full", **p)
-    txt = get("https://api-metrika.yandex.net/stat/v1/data.csv", params)
+    txt = get("https://api-metrika.yandex.net/stat/v1/data", params)
     if txt.startswith("ERROR"):
         print(name + ":", txt[:200]); continue
-    with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
-        f.write(txt.replace(",", ";") if txt.count(";") == 0 else txt)
-    print(name + ":", max(0, len(txt.strip().splitlines()) - 2), "строк")
+    d = json.loads(txt)
+    dims = [x.split(":")[-1] for x in (p.get("dimensions") or "").split(",") if x]
+    mets = [x.split(":")[-1] for x in p["metrics"].split(",")]
+    with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter=";"); w.writerow(dims + mets)
+        for row in d.get("data", []):
+            w.writerow([(x.get("name") if x.get("name") is not None else x.get("id", "")) for x in row["dimensions"]]
+                       + [round(v, 2) if isinstance(v, float) else v for v in row["metrics"]])
+    print(name + ":", len(d.get("data", [])), "строк", "(выборка)" if d.get("sampled") else "")

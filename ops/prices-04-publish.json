@@ -1,0 +1,143 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "only_field": "bbutton_styles",
+   "fields": {
+    "bbutton_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21505089,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

@@ -1,0 +1,251 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "text_typo": "{\"styleid\": \"MPXMI\"}",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "color": "#E5E5E5",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "content",
+   "only_field": "list",
+   "fields": {
+    "list": "[{\"lid\": \"8495115540550\", \"ls\": \"10\", \"loff\": \"\", \"li_uptitle\": \"1-2 дня\", \"li_title\": \"Перерасчет нашей калькуляции по#nbsp;Методике положения Банка России (Страхование ОСАГО)#nbsp;— на#nbsp;рыночные цены для#nbsp;претензий виновнику ДТП<br />\", \"li_text\": \"5 000 ₽\"}, {\"lid\": \"8495115540551\", \"ls\": \"20\", \"loff\": \"\", \"li_uptitle\": \"1-2 дня\", \"li_title\": \"УТС - утрата товарной стоимости<br />\", \"li_text\": \"3 000 ₽\"}, {\"lid\": \"8495115540552\", \"ls\": \"30\", \"loff\": \"\", \"li_uptitle\": \"1-2 дня\", \"li_title\": \"Расчет годных остатков<br />\", \"li_text\": \"3 000 ₽\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "content",
+   "only_field": "list",
+   "fields": {
+    "list": "[{\"lid\": \"6459369520310\", \"ls\": \"10\", \"loff\": \"\", \"li_uptitle\": \"2–3 дня\", \"li_title\": \"Перерасчет на#nbsp;рыночные цены для#nbsp;претензий виновнику ДТП по#nbsp;Акту осмотра или Экспертному заключению составленному в#nbsp;рамках ОСАГО.\", \"li_text\": \"7 000 ₽\"}, {\"lid\": \"6459369520311\", \"ls\": \"20\", \"loff\": \"\", \"li_uptitle\": \"3–5 дней\", \"li_title\": \"УТС - утрата товарной стоимости\", \"li_text\": \"10 000 ₽\"}, {\"lid\": \"6459369520312\", \"ls\": \"30\", \"loff\": \"\", \"li_uptitle\": \"3-5 дней\", \"li_title\": \"Расчет годных остатков, без заказа экспертизы<br />\", \"li_text\": \"15 000 ₽\"}, {\"lid\": \"6459369520313\", \"ls\": \"40\", \"loff\": \"\", \"li_uptitle\": \"5–10 дней\", \"li_title\": \"Рецензия на экспертизу автомобиля<br />\", \"li_text\": \"от 15 000 ₽\"}, {\"lid\": \"6459369520314\", \"ls\": \"50\", \"loff\": \"\", \"li_uptitle\": \"5 дней\", \"li_title\": \"Независимая экспертиза при тотальных повреждениях ТС<br />\", \"li_text\": \"от 15 000 ₽\"}, {\"lid\": \"6459369520315\", \"ls\": \"60\", \"loff\": \"\", \"li_uptitle\": \"3-5 дней\", \"li_title\": \"Дендрологическая экспертиза упавшего дерева<br />\", \"li_text\": \"от 9 000 ₽\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "content",
+   "only_field": "list",
+   "fields": {
+    "list": "[{\"lid\": \"7085592163090\", \"ls\": \"10\", \"loff\": \"\", \"li_uptitle\": \"2-3 дня\", \"li_title\": \"Выезд эксперта по Москве и Подмосковью, осмотр при разборе, изучение обстоятельств дела, предварительный расчет, судебные перспективы, консультация. <br />Является составной частью процедуры проведения экспертизы и в дальнейшем отдельно не оплачивается.\", \"li_text\": \"от 10 000 ₽\"}, {\"lid\": \"7085592163091\", \"ls\": \"20\", \"loff\": \"\", \"li_uptitle\": \"7–10 дней\", \"li_title\": \"Экспертиза лакокрасочного покрытия (ЛКП). Заключение по результатам осмотра.\", \"li_text\": \"от 25 000 ₽\"}, {\"lid\": \"7085592163092\", \"ls\": \"30\", \"loff\": \"\", \"li_uptitle\": \"7–10 дней\", \"li_title\": \"Экспертиза кузовного ремонта. Заключение по результатам осмотра.\", \"li_text\": \"от 25 000 ₽\"}, {\"lid\": \"7085592163093\", \"ls\": \"40\", \"loff\": \"\", \"li_uptitle\": \"7–10 дней\", \"li_title\": \"Экспертиза двигателя (ДВС). Заключение по результатам осмотра.\", \"li_text\": \"от 50 000 ₽\"}, {\"lid\": \"7085592163094\", \"ls\": \"50\", \"loff\": \"\", \"li_uptitle\": \"7–10 дней\", \"li_title\": \"Трансмиссия (АКПП, МКПП, редуктор). Заключение по результатам осмотра. \", \"li_text\": \"от 32 500 ₽\"}, {\"lid\": \"7085592163095\", \"ls\": \"60\", \"loff\": \"\", \"li_uptitle\": \"7–10 дней\", \"li_title\": \"Рулевая рейка (грузовые автомобили). Заключение по результатам осмотра.\", \"li_text\": \"от 30 000 ₽\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "content",
+   "only_field": "list",
+   "fields": {
+    "list": "[{\"lid\": \"7849369723110\", \"ls\": \"10\", \"loff\": \"\", \"li_uptitle\": \"до 3 дней\", \"li_title\": \"Составление письма в суд\", \"li_text\": \"от 500 ₽\"}, {\"lid\": \"1772457154524\", \"ls\": \"20\", \"loff\": \"\", \"li_uptitle\": \"7-14 дней\", \"li_title\": \"Стоимость восстановительного ремонта. Исследование транспортных средств в целях определения стоимости восстановительного ремонта и оценки ущерба<br />\", \"li_text\": \"от 50 000 ₽\"}, {\"lid\": \"7849369723111\", \"ls\": \"30\", \"loff\": \"\", \"li_uptitle\": \"7-14 дней\", \"li_title\": \"Исследование обстоятельств дорожно-транспортного происшествия<br />\", \"li_text\": \"от 70 000 ₽\"}, {\"lid\": \"7849369723112\", \"ls\": \"40\", \"loff\": \"\", \"li_uptitle\": \"7-14 дней\", \"li_title\": \"Исследование технического состояния транспортных средств<br />\", \"li_text\": \"от 50 000 ₽\"}, {\"lid\": \"7849369723113\", \"ls\": \"50\", \"loff\": \"\", \"li_uptitle\": \"7-14 дней\", \"li_title\": \"Транспортно-трасологическая диагностика. Исследование следов на транспортных средствах и месте дорожно-транспортного происшествия<br />\", \"li_text\": \"от 40 000 ₽\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 6940943801,
+   "projectid": 3181437,
+   "tab": "content",
+   "only_field": "descr",
+   "fields": {
+    "descr": ""
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980326_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980331_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980321_content.json"
+ }
+]

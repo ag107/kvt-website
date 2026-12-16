@@ -153,6 +153,8 @@ def main():
                 print(f"{i}/{len(ops)} {op['tool']} ОШИБКА: {e}")
                 print("Стоп. Лог:", save("run_log.json", log))
                 sys.exit(1)
+            log.append({"n": i, "tool": op["tool"], "ok": True, "sec": round(time.time() - t0, 1)})
+            print(f"{i}/{len(ops)} {op['tool']} ok")
             if op.get("save"):
                 save(op["save"], res)
             txt = " ".join(c.get("text", "") for c in res.get("content", []))
@@ -173,8 +175,6 @@ def main():
                 print("    новый блок", op["as"], "=", ids[op["as"]])
             if op.get("show"):
                 print("   ", txt[:200])
-            log.append({"n": i, "tool": op["tool"], "ok": True, "sec": round(time.time() - t0, 1)})
-            print(f"{i}/{len(ops)} {op['tool']} ok")
         print("Готово. Лог:", save("run_log.json", log))
     else:
         sys.exit(__doc__)

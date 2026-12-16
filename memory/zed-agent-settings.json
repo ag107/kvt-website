@@ -8,6 +8,21 @@
   },
   "tool_permissions": {
     "tools": {
+      "edit_file": { "default": "allow" },
+      "write_file": { "default": "allow" },
+      "create_directory": { "default": "allow" },
+      "copy_path": { "default": "allow" },
+      "move_path": { "default": "allow" },
+      "delete_path": { "default": "confirm" },
+      "terminal": {
+        "default": "confirm",
+        "always_allow": [
+          { "pattern": "^sh\\s+scripts/" },
+          { "pattern": "^python3\\s+" },
+          { "pattern": "^curl\\s+-s" }
+        ],
+        "always_confirm": [ { "pattern": "\\brm\\b" } ]
+      },
       "mcp:tilda:rename_folder": {
         "default": "allow"
       },

@@ -1,0 +1,19 @@
+[
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": 965465141
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

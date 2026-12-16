@@ -40,3 +40,4 @@ scripts/build-css.sh
 # --- снимок сайта: большой, уходит через gh-upload.sh по файлу (15.12)
 !site_v2/sonnet/data/snapshot
 !site_v2/sonnet/data/webmaster
+!site_v2/sonnet/data/tilda

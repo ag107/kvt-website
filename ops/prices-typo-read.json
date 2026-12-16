@@ -1,0 +1,72 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 751065206,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_751065206.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936915226,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_936915226.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352607577,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_352607577.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352729668,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_352729668.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936984846,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_936984846.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 6940944501,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_6940944501.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 350486147,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "s_350486147.json"
+ }
+]

@@ -133,10 +133,21 @@ def main():
     elif cmd == "run":
         ops = json.load(open(sys.argv[2], encoding="utf-8"))
         log = []
+        ids = {}
+
+        def sub(v):  # "$имя" -> recordid, полученный раньше в этой пачке
+            if isinstance(v, str) and v.startswith("$") and v[1:] in ids:
+                return ids[v[1:]]
+            if isinstance(v, list):
+                return [sub(x) for x in v]
+            if isinstance(v, dict):
+                return {k: sub(x) for k, x in v.items()}
+            return v
+
         for i, op in enumerate(ops, 1):
             t0 = time.time()
             try:
-                res = c.call(op["tool"], op.get("args", {}))
+                res = c.call(op["tool"], sub(op.get("args", {})))
             except Exception as e:
                 log.append({"n": i, "tool": op["tool"], "error": str(e)})
                 print(f"{i}/{len(ops)} {op['tool']} ОШИБКА: {e}")
@@ -150,6 +161,16 @@ def main():
                 log.append({"n": i, "tool": op["tool"], "unexpected": txt[:500]})
                 print("Стоп. Лог:", save("run_log.json", log))
                 sys.exit(1)
+            if op.get("as"):
+                import re
+                m = re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'(\d{9,})', txt)
+                if not m:
+                    print(f"{i}/{len(ops)} {op['tool']} нет recordid в ответе: {txt[:200]}")
+                    print("Стоп. Лог:", save("run_log.json", log))
+                    sys.exit(1)
+                ids[op["as"]] = int(m.group(1))
+                log[-1]["recordid"] = ids[op["as"]]
+                print("    новый блок", op["as"], "=", ids[op["as"]])
             if op.get("show"):
                 print("   ", txt[:200])
             log.append({"n": i, "tool": op["tool"], "ok": True, "sec": round(time.time() - t0, 1)})

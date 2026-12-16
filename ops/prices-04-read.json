@@ -1,0 +1,82 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980136_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980146_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980286_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980201_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980231_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_964980256_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6364771801,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "r_6364771801_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6364771801,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "r_6364771801_settings.json"
+ }
+]

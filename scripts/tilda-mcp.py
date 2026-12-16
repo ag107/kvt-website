@@ -108,7 +108,7 @@ def save(name, obj):
     os.makedirs(OUT, exist_ok=True)
     p = os.path.join(OUT, name)
     with open(p, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
     return os.path.relpath(p, ROOT)
 
 
@@ -122,7 +122,9 @@ def main():
         if cmd == "list":
             print(f"OK: {len(tools)} инструментов")
         else:
-            print("OK:", save("tools.json", tools), f"({len(tools)})")
+            skip = ("store", "product", "course", "member", "shop", "order", "zero")
+            keep = [t for t in tools if not any(k in t["name"].lower() for k in skip)]
+            print("OK:", save("tools.json", keep), f"({len(keep)} из {len(tools)}; без магазина, курсов, участников, Zero)")
     elif cmd == "call":
         tool = sys.argv[2]
         args = json.loads(sys.argv[3]) if len(sys.argv) > 3 else {}

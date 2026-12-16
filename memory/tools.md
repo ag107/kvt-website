@@ -22,3 +22,6 @@
 - Метрика: не через агента. `python3 scripts/metrika-export.py` (токен `METRIKA_TOKEN` и `METRIKA_COUNTER` в `.env.local`) → `site_v2/sonnet/data/metrika/*.csv`. Агент не переписывает таблицы в чат: данные в файлы пишет только скрипт.
 - Yandex MCP (Шеф 16.12): сервер `~/mcp/yandex-ads-mcp`, запуск только `run.sh`; токены — `~/mcp/yandex-ads-mcp/.env` (`YD_OAUTH_TOKEN` на все сервисы, не печатать и не копировать в проект). Метрика работает: счётчики `69311524` (kv-techno.ru), `98189971` (Локомотивный проезд). Директ — `API error 58` (заявка на API не одобрена). Изменяющие вызовы — только с `confirm: true`.
 - Вебмастер: `python3 scripts/webmaster-export.py [--url /путь]` → `site_v2/sonnet/data/webmaster/` (запросы страницы и все страницы, 2 недели); отправка — `sh scripts/gh-upload.sh <файл>` по одному (в sync нет: большие). Токен с правом Вебмастера — `YD_WEBMASTER_TOKEN` в `~/mcp/yandex-ads-mcp/.env`.
+- `get_page_records` с `include_html=true` показывает скрытые блоки: `off="y"` в HTML записи (проверено 16.12, /prices). Без `include_html` признака нет.
+- Кнопка отдельным блоком — `1331`, стиль `ZOTlW`, `size=lg` (каталог, `/menu`). `106` (TX01) — только текст, кнопки в нём нет.
+- Модель `deepseek-v4.1-flash` в Zed ломает вызовы инструментов (теги `DSML` в тексте, бесконечный хвост) — для заданий с Tilda не использовать (16.12).

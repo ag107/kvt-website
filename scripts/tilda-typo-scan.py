@@ -6,7 +6,7 @@
 
 Результат: site_v2/sonnet/data/tilda/typo_scan.csv (страница; блок; тип; поле; значение).
 """
-import csv, importlib.util, json, os, sys
+import csv, importlib.util, json, os, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location("tm", os.path.join(ROOT, "scripts", "tilda-mcp.py"))
@@ -55,6 +55,7 @@ for pid, url in pages:
         tpl = str(rec.get("tplid") or "")
         if not rid or tpl in SKIP_TPL or rec.get("aliasrecord") or str(rec.get("off", "")) == "y":
             continue
+        time.sleep(0.3)
         try:
             d = text(c.call("edit_record", {"pageid": pid, "recordid": int(rid), "projectid": P, "tab": "settings"}))
         except Exception as e:

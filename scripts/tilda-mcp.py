@@ -64,6 +64,19 @@ class Client:
         for h in head.split("\n")[1:]:
             if h.lower().startswith("mcp-session-id:"):
                 self.sid = h.split(":", 1)[1].strip()
+        if len(status.split()) > 1 and status.split()[1] == "429" and getattr(self, "_retries", 0) < 6:
+            try:
+                ra = json.loads(data)["error"]["data"]["retry_at"]
+            except Exception:
+                ra = time.time() + 30
+            wait = max(2, ra - time.time() + 1)
+            print(f"    лимит Tilda — жду {int(wait)} с", file=sys.stderr)
+            time.sleep(wait)
+            self._retries = getattr(self, "_retries", 0) + 1
+            try:
+                return self.post(body, timeout)
+            finally:
+                self._retries = 0
         if len(status.split()) < 2 or not status.split()[1].startswith("2"):
             raise RuntimeError(f"{status}: {data.strip()[:300]}")
         if not data.strip():

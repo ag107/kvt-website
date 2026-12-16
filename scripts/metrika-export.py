@@ -86,6 +86,8 @@ REPORTS = {
     "prices_exit.csv": dict(dimensions="ym:s:endURL", metrics=M, filters=F_PRICES, limit=30, sort="-ym:s:visits"),
     "prices_weeks.csv": dict(dimensions="ym:s:startOfWeek", metrics=M, filters=F_PRICES, sort="ym:s:startOfWeek"),
     "prices_start_urls.csv": dict(dimensions="ym:s:startURL", metrics=M, filters=F_PRICES, limit=50, sort="-ym:s:visits"),
+    "compare_visits.csv": dict(dimensions="ym:s:startURLPath", metrics=M, limit=50,
+        filters="ym:s:startURLPath=='/prices' OR ym:s:startURLPath=='/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp' OR ym:s:startURLPath=='/' OR ym:s:startURLPath=='/services/ekspertiza-zaliva-kvartiry'"),
 }
 
 for name, p in REPORTS.items():
@@ -128,4 +130,6 @@ def goals_table(name, extra):
 
 if goals:
     goals_table("prices_goals.csv", dict(filters=F_PRICES))
-    goals_table("compare_goals.csv", dict(dimensions="ym:s:startURLPath", limit=40, sort="-ym:s:visits"))
+    goals_table("compare_goals.csv", dict(dimensions="ym:s:startURLPath", limit=50,
+        filters="ym:s:startURLPath=='/prices' OR ym:s:startURLPath=='/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp' OR ym:s:startURLPath=='/' OR ym:s:startURLPath=='/services/ekspertiza-zaliva-kvartiry'"))
+

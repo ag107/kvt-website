@@ -40,6 +40,13 @@ EXTCSS = re.compile(r'<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"|<link[^>]+hr
 TITLE = re.compile(r'<title>(.*?)</title>', re.S | re.I)
 DESC = re.compile(r'<meta\s+name="description"\s+content="([^"]*)"', re.I)
 
+BR = re.compile(r'<br\s*/?>|</(p|div|li|h[1-6]|tr|td)>', re.I)
+def clean_lines(x):
+    x = BR.sub('\n', x or '')
+    x = html.unescape(TAG.sub(' ', x))
+    lines = [re.sub(r'[ \t]+', ' ', l).strip() for l in x.split('\n')]
+    return '\n'.join(l for l in lines if l)
+
 def clean(x):
     return re.sub(r'\s+', ' ', TAG.sub(' ', html.unescape(x or ''))).strip()
 
@@ -76,7 +83,8 @@ def parse(txt):
             "rec": m.group(1), "tpl": tpl, "cls": cls[:120],
             "pad": {k: int(v) for k, v in pad},
             "h": [clean(h)[:120] for _, h in HN.findall(seg)][:6],
-            "text": text[:400], "rub": text.count('₽'),
+            "text": text if FULL else text[:400], "rub": text.count('₽'),
+            **({"lines": clean_lines(noscript)} if FULL else {}),
             "links": sorted(links)[:40], "anchors": sorted(anchors)[:20],
         })
     head_title = TITLE.search(txt); d = DESC.search(txt)
@@ -94,6 +102,9 @@ def parse(txt):
         "blocks": blocks,
     }
 
+ARGS = sys.argv[1:]
+FULL = "--full" in ARGS
+ONLY = ARGS[ARGS.index("--page") + 1] if "--page" in ARGS else None
 pages = []
 with open(PAGES_CSV, encoding='utf-8') as f:
     for r in csv.DictReader(f, delimiter=';'):
@@ -101,6 +112,7 @@ with open(PAGES_CSV, encoding='utf-8') as f:
             continue
         pid = int(r['pageid']); alias = (r.get('alias') or '').strip()
         path = '/' if pid == 19013450 else ('/' + alias if alias else '/page%s.html' % pid)
+        if ONLY and path != ONLY: continue
         pages.append({"pageid": pid, "url": path, "folder": r.get('folder', '')})
 
 def fetch(p):
@@ -119,6 +131,12 @@ def fetch(p):
 with ThreadPoolExecutor(max_workers=8) as ex:
     recs = list(ex.map(fetch, pages))
 
+if ONLY:
+    name = "page_" + (ONLY.strip("/").replace("/", "_") or "home") + ".json"
+    with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
+        json.dump(recs, fh, ensure_ascii=False, indent=1)
+    print(name + ":", len(recs), "стр.,", sum(len(r.get('blocks', [])) for r in recs), "блоков")
+    sys.exit(0)
 for fn in os.listdir(OUT):
     if fn.startswith('part-'): os.remove(os.path.join(OUT, fn))
 part, size, n = 1, 0, 0

@@ -85,6 +85,8 @@ REPORTS = {
     "prices_devices.csv": dict(dimensions="ym:s:deviceCategory", metrics=M, filters=F_PRICES),
     "prices_exit.csv": dict(dimensions="ym:s:endURL", metrics=M, filters=F_PRICES, limit=30, sort="-ym:s:visits"),
     "prices_weeks.csv": dict(dimensions="ym:s:startOfWeek", metrics=M, filters=F_PRICES, sort="ym:s:startOfWeek"),
+    "site_weeks.csv": dict(dimensions="ym:s:startOfWeek", metrics=M + ",ym:s:pageviews", sort="ym:s:startOfWeek"),
+    "site_devices_weeks.csv": dict(dimensions="ym:s:startOfWeek,ym:s:deviceCategory", metrics=M, sort="ym:s:startOfWeek", limit=100),
     "prices_start_urls.csv": dict(dimensions="ym:s:startURL", metrics=M, filters=F_PRICES, limit=50, sort="-ym:s:visits"),
     "compare_visits.csv": dict(dimensions="ym:s:startURLPath", metrics=M, limit=50,
         filters="ym:s:startURLPath=='/prices' OR ym:s:startURLPath=='/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp' OR ym:s:startURLPath=='/' OR ym:s:startURLPath=='/services/ekspertiza-zaliva-kvartiry'"),
@@ -113,7 +115,8 @@ def goals_table(name, extra):
     for i in range(0, len(ids), 19):
         part = ids[i:i + 19]
         params = dict(ids=COUNTER, date1=D1, date2=D2, accuracy="full",
-                      metrics=",".join("ym:s:goal%sreaches" % x for x in part), **extra)
+                      metrics=",".join("ym:s:goal%sreaches" % x for x in part))
+        params.update(extra)
         txt = get("https://api-metrika.yandex.net/stat/v1/data", params)
         if txt.startswith("ERROR"):
             print(name + ":", txt[:200]); return
@@ -133,3 +136,14 @@ if goals:
     goals_table("compare_goals.csv", dict(dimensions="ym:s:startURLPath", limit=50,
         filters="ym:s:startURLPath=='/prices' OR ym:s:startURLPath=='/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp' OR ym:s:startURLPath=='/' OR ym:s:startURLPath=='/services/ekspertiza-zaliva-kvartiry'"))
 
+
+# воронка чата по неделям (весь сайт) и по страницам входа
+if goals:
+    chat = [g for g in goals if str(g.get("name", "")).startswith("Чат")]
+    if chat:
+        saved = goals
+        goals = chat
+        goals_table("chat_weeks.csv", dict(dimensions="ym:s:startOfWeek", sort="ym:s:startOfWeek", limit=100,
+                                           date1="2026-10-01"))
+        goals_table("chat_pages.csv", dict(dimensions="ym:s:startURLPath", limit=60))
+        goals = saved

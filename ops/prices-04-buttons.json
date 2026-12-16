@@ -1,0 +1,141 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "r_964980136_settings.json"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "bbuttontitle": "Рассчитать стоимость",
+    "bbuttonlink": "#chat"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 511580561,
+   "projectid": 3181437,
+   "only_field": "rec_anchor",
+   "rec_anchor": "calc",
+   "fields": {}
+  },
+  "show": true
+ }
+]

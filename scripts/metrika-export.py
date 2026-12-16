@@ -3,11 +3,11 @@
 """
 Выгрузка Яндекс Метрики по /prices в CSV — без агента (16.12). Запуск из корня проекта:
 
-    python3 scripts/metrika-export.py
+    python3 scripts/metrika-export.py --env <путь к файлу переменных Яндекса>
 
-Нужно в .env.local (рядом с GITHUB_TOKEN):
-    METRIKA_TOKEN=<OAuth-токен с правом metrika:read>
-    METRIKA_COUNTER=<номер счётчика>        # если нет — скрипт покажет список счётчиков
+Токен ищется по порядку: METRIKA_TOKEN, YD_METRIKA_TOKEN, YD_OAUTH_TOKEN — в файле --env,
+затем в .env.local проекта, затем в переменных окружения. Пустые значения пропускаются.
+Номер счётчика: METRIKA_COUNTER там же или `--counter <номер>`; нет — скрипт покажет список.
 
 Результат: site_v2/sonnet/data/metrika/*.csv. В консоль — по строке на файл.
 Ничего в Метрике не меняет (только чтение).
@@ -19,15 +19,28 @@ D1, D2 = "2026-09-15", "2026-12-15"
 F_PRICES = "ym:s:startURL=@'/prices'"
 M = "ym:s:visits,ym:s:bounceRate,ym:s:pageDepth,ym:s:avgVisitDurationSeconds"
 
+args = sys.argv[1:]
+def arg(name):
+    return args[args.index(name) + 1] if name in args and args.index(name) + 1 < len(args) else None
+files = [f for f in (arg("--env"), ".env.local") if f]
 env = {}
-if os.path.exists(".env.local"):
-    for line in open(".env.local", encoding="utf-8"):
+for fn in files:
+    fn = os.path.expanduser(fn)
+    if not os.path.exists(fn):
+        if fn != ".env.local": sys.exit("ОШИБКА: нет файла " + fn)
+        continue
+    for line in open(fn, encoding="utf-8"):
         if "=" in line and not line.strip().startswith("#"):
-            k, v = line.strip().split("=", 1); env[k.strip()] = v.strip().strip('"').strip("'")
-TOKEN = os.environ.get("METRIKA_TOKEN") or env.get("METRIKA_TOKEN")
-COUNTER = os.environ.get("METRIKA_COUNTER") or env.get("METRIKA_COUNTER")
+            k, v = line.strip().split("=", 1); v = v.split(" #")[0].strip().strip('"').strip("'")
+            if v and k.strip() not in env: env[k.strip()] = v
+def pick(*names):
+    for n in names:
+        v = env.get(n) or os.environ.get(n)
+        if v: return v
+TOKEN = pick("METRIKA_TOKEN", "YD_METRIKA_TOKEN", "YD_OAUTH_TOKEN")
+COUNTER = arg("--counter") or pick("METRIKA_COUNTER")
 if not TOKEN:
-    sys.exit("ОШИБКА: нет METRIKA_TOKEN в .env.local")
+    sys.exit("ОШИБКА: токен не найден (METRIKA_TOKEN / YD_METRIKA_TOKEN / YD_OAUTH_TOKEN)")
 
 def get(url, params=None):
     if params: url += "?" + urllib.parse.urlencode(params)

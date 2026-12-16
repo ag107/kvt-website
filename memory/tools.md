@@ -25,3 +25,6 @@
 - `get_page_records` с `include_html=true` показывает скрытые блоки: `off="y"` в HTML записи (проверено 16.12, /prices). Без `include_html` признака нет.
 - Кнопка отдельным блоком — `1331`, стиль `ZOTlW`, `size=lg` (каталог, `/menu`). `106` (TX01) — только текст, кнопки в нём нет.
 - Модель `deepseek-v4.1-flash` в Zed ломает вызовы инструментов (теги `DSML` в тексте, бесконечный хвост) — для заданий с Tilda не использовать (16.12).
+- **Tilda без модели (16.12):** `python3 scripts/tilda-mcp.py run ops/<пачка>.json` — прямые вызовы `https://tilda.ru/api/mcp/` (curl, JSON-RPC; токен `TILDA_MCP_TOKEN` в `.env.local`; после `initialize` нужен заголовок `MCP-Protocol-Version`). Пачки пишет архитектор, запускает Шеф. Схемы — `data/tilda/tools.json` (147 инструментов без магазина/курсов). Ответы — `data/tilda/` (не в синке, только `gh-upload`). Механические правки — так, модель-исполнитель — только где нужно суждение.
+- Таблица цен `792` имеет свою кнопку: `bbuttontitle`, `bbuttonlink` (content), `bbutton_styles` (settings). Кнопка «Рассчитать стоимость» → `#chat` стоит в 9 оригиналах (Шеф 16.12), стиль `GzesUkBVR` md.
+- `reorder_page_blocks` в списке инструментов нет; перенос — `move_selected_records` (после `recordid`).

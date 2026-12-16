@@ -79,7 +79,6 @@ with open(os.path.join(OUT, "goals.csv"), "w", encoding="utf-8", newline="") as 
     for g in goals: w.writerow([g["id"], g.get("name", ""), g.get("type", "")])
 print("goals.csv:", len(goals), "целей")
 
-gm = ",".join("ym:s:goal%dreaches" % g["id"] for g in goals[:18])  # API: до 20 метрик
 REPORTS = {
     "prices_sources.csv": dict(dimensions="ym:s:lastTrafficSource", metrics=M, filters=F_PRICES),
     "prices_phrases.csv": dict(dimensions="ym:s:lastSearchPhrase", metrics=M, filters=F_PRICES, limit=300, sort="-ym:s:visits"),
@@ -88,10 +87,6 @@ REPORTS = {
     "prices_weeks.csv": dict(dimensions="ym:s:startOfWeek", metrics=M, filters=F_PRICES, sort="ym:s:startOfWeek"),
     "prices_start_urls.csv": dict(dimensions="ym:s:startURL", metrics=M, filters=F_PRICES, limit=50, sort="-ym:s:visits"),
 }
-if gm:
-    REPORTS["prices_goals.csv"] = dict(metrics="ym:s:visits," + gm, filters=F_PRICES)
-    REPORTS["compare_goals.csv"] = dict(
-        dimensions="ym:s:startURLPath", metrics="ym:s:visits," + gm, limit=40, sort="-ym:s:visits")
 
 for name, p in REPORTS.items():
     params = dict(ids=COUNTER, date1=D1, date2=D2, accuracy="full", **p)
@@ -107,3 +102,30 @@ for name, p in REPORTS.items():
             w.writerow([(x.get("name") if x.get("name") is not None else x.get("id", "")) for x in row["dimensions"]]
                        + [round(v, 2) if isinstance(v, float) else v for v in row["metrics"]])
     print(name + ":", len(d.get("data", [])), "строк", "(выборка)" if d.get("sampled") else "")
+
+# цели — пачками по 19 метрик (лимит API 20), столбцы — названия целей
+def goals_table(name, extra):
+    names = {str(g["id"]): g.get("name", "") for g in goals}
+    ids = [str(g["id"]) for g in goals]
+    rows, header_dims = {}, []
+    for i in range(0, len(ids), 19):
+        part = ids[i:i + 19]
+        params = dict(ids=COUNTER, date1=D1, date2=D2, accuracy="full",
+                      metrics=",".join("ym:s:goal%sreaches" % x for x in part), **extra)
+        txt = get("https://api-metrika.yandex.net/stat/v1/data", params)
+        if txt.startswith("ERROR"):
+            print(name + ":", txt[:200]); return
+        for row in json.loads(txt).get("data", []):
+            key = tuple((x.get("name") or x.get("id") or "") for x in row["dimensions"]) or ("всего",)
+            rows.setdefault(key, {}).update({part[j]: v for j, v in enumerate(row["metrics"])})
+    used = [x for x in ids if any(r.get(x) for r in rows.values())]
+    with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter=";")
+        w.writerow(["срез"] + [names[x] for x in used])
+        for key, r in rows.items():
+            w.writerow([" | ".join(key)] + [int(r.get(x, 0)) for x in used])
+    print(name + ":", len(rows), "строк,", len(used), "целей с достижениями")
+
+if goals:
+    goals_table("prices_goals.csv", dict(filters=F_PRICES))
+    goals_table("compare_goals.csv", dict(dimensions="ym:s:startURLPath", limit=40, sort="-ym:s:visits"))

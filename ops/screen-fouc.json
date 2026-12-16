@@ -1,0 +1,11 @@
+[
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-screen-fouc",
+   "css": "/* kv-screen-fouc: блоки «только для компьютера / только для телефона» скрыты сразу, до скриптов Tilda (16.12) */\n@media screen and (max-width:640px){.t-rec[data-screen-min=\"641px\"],.t-rec[data-screen-min=\"961px\"]{display:none !important;}}\n@media screen and (max-width:960px){.t-rec[data-screen-min=\"961px\"]{display:none !important;}}\n@media screen and (min-width:641px){.t-rec[data-screen-max=\"640px\"]{display:none !important;}}"
+  },
+  "show": true
+ }
+]

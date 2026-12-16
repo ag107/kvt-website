@@ -50,9 +50,13 @@ def get(url, params=None):
             return r.read().decode("utf-8-sig")
     except urllib.error.HTTPError as e:
         return "ERROR %s %s" % (e.code, e.read().decode("utf-8", "replace")[:300])
+    except Exception as e:
+        return "ERROR сеть: %s" % e
 
 if not COUNTER:
-    data = json.loads(get("https://api-metrika.yandex.net/management/v1/counters"))
+    raw = get("https://api-metrika.yandex.net/management/v1/counters")
+    if raw.startswith("ERROR"): sys.exit(raw)
+    data = json.loads(raw)
     for c in data.get("counters", []):
         print(c["id"], c.get("site"), c.get("name"))
     sys.exit("Впишите номер нужного счётчика в .env.local: METRIKA_COUNTER=...")

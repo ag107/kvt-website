@@ -1,0 +1,69 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 751065206,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "text_typo": "{\"styleid\": \"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936915226,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "text_typo": "{\"styleid\": \"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936984846,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "text_typo": "{\"styleid\": \"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352607577,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "text_typo": "{\"styleid\": \"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352729668,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

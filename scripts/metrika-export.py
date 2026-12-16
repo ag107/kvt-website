@@ -3,7 +3,10 @@
 """
 Выгрузка Яндекс Метрики по /prices в CSV — без агента (16.12). Запуск из корня проекта:
 
-    python3 scripts/metrika-export.py --env <путь к файлу переменных Яндекса>
+    python3 scripts/metrika-export.py
+
+По умолчанию: файл переменных ~/mcp/yandex-ads-mcp/.env (сервер Yandex MCP), счётчик 69311524 (kv-techno.ru).
+Другие: --env <файл>, --counter <номер>.
 
 Токен ищется по порядку: METRIKA_TOKEN, YD_METRIKA_TOKEN, YD_OAUTH_TOKEN — в файле --env,
 затем в .env.local проекта, затем в переменных окружения. Пустые значения пропускаются.
@@ -22,7 +25,7 @@ M = "ym:s:visits,ym:s:bounceRate,ym:s:pageDepth,ym:s:avgVisitDurationSeconds"
 args = sys.argv[1:]
 def arg(name):
     return args[args.index(name) + 1] if name in args and args.index(name) + 1 < len(args) else None
-files = [f for f in (arg("--env"), ".env.local") if f]
+files = [f for f in (arg("--env") or "~/mcp/yandex-ads-mcp/.env", ".env.local") if f]
 env = {}
 for fn in files:
     fn = os.path.expanduser(fn)
@@ -38,7 +41,7 @@ def pick(*names):
         v = env.get(n) or os.environ.get(n)
         if v: return v
 TOKEN = pick("METRIKA_TOKEN", "YD_METRIKA_TOKEN", "YD_OAUTH_TOKEN")
-COUNTER = arg("--counter") or pick("METRIKA_COUNTER")
+COUNTER = arg("--counter") or pick("METRIKA_COUNTER") or "69311524"  # kv-techno.ru
 if not TOKEN:
     sys.exit("ОШИБКА: токен не найден (METRIKA_TOKEN / YD_METRIKA_TOKEN / YD_OAUTH_TOKEN)")
 

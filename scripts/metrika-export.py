@@ -46,15 +46,19 @@ if not TOKEN:
     sys.exit("ОШИБКА: токен не найден (METRIKA_TOKEN / YD_METRIKA_TOKEN / YD_OAUTH_TOKEN)")
 
 def get(url, params=None):
+    """Запрос через curl: системные сертификаты macOS (у python.org-Python их может не быть).
+    Токен передаётся curl через stdin (-K -), в списке процессов его не видно."""
+    import subprocess
     if params: url += "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"Authorization": "OAuth " + TOKEN})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.read().decode("utf-8-sig")
-    except urllib.error.HTTPError as e:
-        return "ERROR %s %s" % (e.code, e.read().decode("utf-8", "replace")[:300])
-    except Exception as e:
-        return "ERROR сеть: %s" % e
+    cfg = 'header = "Authorization: OAuth %s"\nurl = "%s"\n' % (TOKEN, url)
+    r = subprocess.run(["curl", "-s", "-K", "-", "-w", "\n%{http_code}", "--max-time", "90"],
+                       input=cfg, capture_output=True, text=True)
+    body, _, code = r.stdout.rpartition("\n")
+    if r.returncode != 0:
+        return "ERROR сеть: curl %s %s" % (r.returncode, r.stderr.strip()[:200])
+    if code != "200":
+        return "ERROR %s %s" % (code, body[:300])
+    return body.lstrip("\ufeff")
 
 if not COUNTER:
     raw = get("https://api-metrika.yandex.net/management/v1/counters")

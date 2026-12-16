@@ -1,0 +1,11 @@
+[
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-menu-fouc",
+   "css": "/* kv-menu-fouc: мобильное меню скрыто до загрузки скриптов меню (16.12) */\n@media screen and (max-width:980px){.tmenu-mobile__menucontent_hidden{display:none;}}"
+  },
+  "show": true
+ }
+]

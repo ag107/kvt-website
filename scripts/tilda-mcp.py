@@ -168,6 +168,30 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет
+                    a = op["args"]
+                    cur = c.call("get_project_css_code", {"projectid": a["projectid"]})
+                    txt0 = " ".join(x.get("text", "") for x in cur.get("content", []))
+                    css = None
+                    try:
+                        d = json.loads(txt0)
+                        for k in ("csscode", "css", "code"):
+                            v = d.get(k) if isinstance(d, dict) else None
+                            if v is None and isinstance(d, dict) and isinstance(d.get("project"), dict):
+                                v = d["project"].get(k)
+                            if isinstance(v, str):
+                                css = v
+                                break
+                    except ValueError:
+                        pass
+                    if css is None:
+                        save("custom_css_before.css.json", cur)
+                        raise RuntimeError("не понял ответ get_project_css_code — ничего не записал, ответ в data/tilda/custom_css_before.css.json")
+                    save("custom_css_before.css.json", cur)
+                    if a["marker"] in css:
+                        res = {"content": [{"type": "text", "text": "уже есть"}]}
+                    else:
+                        res = c.call("update_project_css_code", {"projectid": a["projectid"], "csscode": css.rstrip() + "\n\n" + a["css"] + "\n"})
                 else:
                     res = c.call(op["tool"], sub(op.get("args", {})))
             except Exception as e:

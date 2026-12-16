@@ -36,6 +36,7 @@ class Client:
     def __init__(self):
         self.tok = token()
         self.sid = None
+        self.proto = None
         self.n = 0
 
     def post(self, body, timeout=120):
@@ -44,6 +45,8 @@ class Client:
                'header = "Accept: application/json, text/event-stream"']
         if self.sid:
             cfg.append(f'header = "Mcp-Session-Id: {self.sid}"')
+        if self.proto:
+            cfg.append(f'header = "MCP-Protocol-Version: {self.proto}"')
         cmd = ["curl", "-sS", "-K", "-", "-D", "-", "--max-time", str(timeout),
                "-X", "POST", URL, "--data-binary", json.dumps(body, ensure_ascii=False)]
         r = subprocess.run(cmd, input="\n".join(cfg), capture_output=True, text=True)
@@ -87,8 +90,9 @@ class Client:
         return j["result"]
 
     def start(self):
-        self.rpc("initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
-                                "clientInfo": {"name": "kvt-tilda-mcp", "version": "1"}})
+        r = self.rpc("initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
+                                    "clientInfo": {"name": "kvt-tilda-mcp", "version": "1"}})
+        self.proto = r.get("protocolVersion", "2025-06-18")
         self.post({"jsonrpc": "2.0", "method": "notifications/initialized"})
         return self
 

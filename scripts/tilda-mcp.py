@@ -182,7 +182,7 @@ def main():
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
                 elif op["tool"] == "list_texts":  # заменить тексты карточек в list, иконки и прочее сохранить
-                    a = op["args"]
+                    a = sub(op["args"])
                     base = {k: a[k] for k in ("pageid", "recordid", "projectid")}
                     cur = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])["record"]
                     lst = json.loads(cur[a.get("field", "list")])
@@ -197,7 +197,7 @@ def main():
                     fields.update(a.get("also", {}))
                     res = c.call("update_record", dict(base, tab="content", fields=fields))
                 elif op["tool"] == "find_alias":  # найти на странице Alias на оригинал -> $as
-                    a = op["args"]
+                    a = sub(op["args"])
                     cur = c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]})
                     recs = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
                     hit = [r for r in recs if str(r.get("aliasrecord")) == str(a["aliasrecord"])]
@@ -205,7 +205,7 @@ def main():
                         raise RuntimeError(f"Alias на {a['aliasrecord']} на странице {a['pageid']}: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]["recordid"]})}]}
                 elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
-                    a = op["args"]
+                    a = sub(op["args"])
                     cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})
                     save("redirects_before.json", cur)
                     d = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
@@ -233,7 +233,7 @@ def main():
                         res = c.call("update_project_redirects_301", {"projectid": a["projectid"], "data": data})
                         print(f"    добавлено {len(new)}, всего {len(data)}")
                 elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет
-                    a = op["args"]
+                    a = sub(op["args"])
                     cur = c.call("get_project_css_code", {"projectid": a["projectid"]})
                     txt0 = " ".join(x.get("text", "") for x in cur.get("content", []))
                     css = None

@@ -1,0 +1,182 @@
+[
+ {
+  "tool": "list_texts",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6986933701,
+   "projectid": 3181437,
+   "items": [
+    {
+     "li_title": "Оплата в две части",
+     "li_descr": "50 % при заключении договора, 50 % после решения суда."
+    },
+    {
+     "li_title": "Суд без вас",
+     "li_descr": "Представляем вас по доверенности, приходить на заседания не нужно."
+    },
+    {
+     "li_title": "Эксперт и юрист в одной компании",
+     "li_descr": "Заключение готовит наш эксперт, юрист знает его выводы и защищает их в суде."
+    },
+    {
+     "li_title": "Бесплатная консультация по ущербу",
+     "li_descr": "Разберём ситуацию и скажем, есть ли смысл идти в суд."
+    }
+   ]
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6986933701,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "Суд без вас"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$mr0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr0"
+  },
+  "as": "av0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$av0",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$mr1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr1"
+  },
+  "as": "av1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$av1",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$mr2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr2"
+  },
+  "as": "av2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$av2",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ }
+]

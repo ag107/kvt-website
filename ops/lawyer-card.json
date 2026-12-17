@@ -67,6 +67,73 @@
   "show": true
  },
  {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "tplid": 544,
+   "projectid": 3181437,
+   "afterid": "$law"
+  },
+  "as": "gor"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$gor",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "title": "Владимир Горобец",
+    "descr": "Оценщик, эксперт-товаровед КВ-Техно",
+    "text": "Квалификационный аттестат оценщика. Член Экспертного совета СРО, запись в реестре № 2871.<br /><br /><a href=\"/nezavisimaya-ocenka\">Оценка</a>",
+    "img": "https://static.tildacdn.com/tild3533-6331-4533-b536-623864623536/vladimir-gorobets-kv.jpg",
+    "img_alt": "Владимир Горобец"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$gor",
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "margintop": "60px",
+    "marginbottom": "90px",
+    "color": "#ff6e4e",
+    "align": "left",
+    "blockbackground": "#F4F5F7",
+    "columns": "5",
+    "valign": "middle",
+    "columns2": "6",
+    "prefix2": "1",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "descr_typo": "{\"styleid\":\"PnecGFutQQxx\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}",
+    "img_borderradius": "20px",
+    "heightpx": "4px",
+    "widthpx": "50px",
+    "img_borderradius_res_480": "20px",
+    "checkbox1": "on",
+    "margintop_res_480": "40px",
+    "marginbottom_res_480": "60px"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$gor",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "Горобец",
+  "show": true
+ },
+ {
   "tool": "find_alias",
   "args": {
    "pageid": 38117786,
@@ -86,26 +153,23 @@
   "show": true
  },
  {
-  "tool": "add_record",
+  "tool": "find_alias",
   "args": {
    "pageid": 38117786,
-   "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$oz0"
+   "aliasrecord": 605767948
   },
-  "as": "nl0"
+  "as": "mr0"
  },
  {
-  "tool": "update_record",
+  "tool": "toggle_page_block_visibility",
   "args": {
    "pageid": 38117786,
-   "recordid": "$nl0",
    "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$law"
-   }
-  }
+   "recordid": "$mr0"
+  },
+  "expect": "y",
+  "show": true
  },
  {
   "tool": "find_alias",
@@ -134,17 +198,61 @@
    "projectid": 3181437,
    "afterid": "$sp0"
   },
-  "as": "ne0"
+  "as": "t00"
  },
  {
   "tool": "update_record",
   "args": {
    "pageid": 38117786,
-   "recordid": "$ne0",
+   "recordid": "$t00",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
     "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t00"
+  },
+  "as": "t01"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$t01",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t01"
+  },
+  "as": "t02"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$t02",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$gor"
    }
   }
  },
@@ -175,26 +283,23 @@
   "show": true
  },
  {
-  "tool": "add_record",
+  "tool": "find_alias",
   "args": {
    "pageid": 38121450,
-   "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$oz1"
+   "aliasrecord": 605767948
   },
-  "as": "nl1"
+  "as": "mr1"
  },
  {
-  "tool": "update_record",
+  "tool": "toggle_page_block_visibility",
   "args": {
    "pageid": 38121450,
-   "recordid": "$nl1",
    "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$law"
-   }
-  }
+   "recordid": "$mr1"
+  },
+  "expect": "y",
+  "show": true
  },
  {
   "tool": "find_alias",
@@ -223,17 +328,61 @@
    "projectid": 3181437,
    "afterid": "$sp1"
   },
-  "as": "ne1"
+  "as": "t10"
  },
  {
   "tool": "update_record",
   "args": {
    "pageid": 38121450,
-   "recordid": "$ne1",
+   "recordid": "$t10",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
     "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t10"
+  },
+  "as": "t11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$t11",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t11"
+  },
+  "as": "t12"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$t12",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$gor"
    }
   }
  },
@@ -264,26 +413,23 @@
   "show": true
  },
  {
-  "tool": "add_record",
+  "tool": "find_alias",
   "args": {
    "pageid": 38117774,
-   "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$oz2"
+   "aliasrecord": 605767948
   },
-  "as": "nl2"
+  "as": "mr2"
  },
  {
-  "tool": "update_record",
+  "tool": "toggle_page_block_visibility",
   "args": {
    "pageid": 38117774,
-   "recordid": "$nl2",
    "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$law"
-   }
-  }
+   "recordid": "$mr2"
+  },
+  "expect": "y",
+  "show": true
  },
  {
   "tool": "find_alias",
@@ -312,17 +458,61 @@
    "projectid": 3181437,
    "afterid": "$sp2"
   },
-  "as": "ne2"
+  "as": "t20"
  },
  {
   "tool": "update_record",
   "args": {
    "pageid": 38117774,
-   "recordid": "$ne2",
+   "recordid": "$t20",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
     "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t20"
+  },
+  "as": "t21"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$t21",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$t21"
+  },
+  "as": "t22"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$t22",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$gor"
    }
   }
  },

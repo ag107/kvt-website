@@ -260,7 +260,7 @@ def main():
                 sys.exit(1)
             if op.get("as"):
                 import re
-                m = (re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'"?postuid"?\s*[:=]\s*"?([A-Za-z0-9]{6,})', txt)
+                m = (re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'"?(?:postuid|uid)"?\s*[:=]\s*"?([A-Za-z0-9]{6,})', txt)
                      or re.search(r'(\d{9,})', txt))
                 if not m:
                     print(f"{i}/{len(ops)} {op['tool']} нет recordid в ответе: {txt[:200]}")

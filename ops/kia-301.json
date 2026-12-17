@@ -1,0 +1,37 @@
+[
+ {
+  "tool": "redirects_add",
+  "args": {
+   "projectid": 3181437,
+   "add": [
+    {
+     "url_from": "/cases/kia-optima-strahovaya-malo-vyplatila-po-osago",
+     "url_to": "/tpost/fbid9lx1s1-strahovaya-viplatila-78-750-doplatila-es"
+    }
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 15041762,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 15041762,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "get_redirect_301s",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "redirects_after_kia.json"
+ }
+]

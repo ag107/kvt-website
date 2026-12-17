@@ -1,0 +1,119 @@
+[
+ {
+  "tool": "redirects_add",
+  "args": {
+   "projectid": 3181437,
+   "add": [
+    {
+     "url_from": "/offers/expertiza-posle-dtp-econom",
+     "url_to": "/prices"
+    },
+    {
+     "url_from": "/ocenka-imushchestva",
+     "url_to": "/nezavisimaya-ocenka"
+    },
+    {
+     "url_from": "/spory-s-uchastnikami-dtp",
+     "url_to": "/avtoyuristy"
+    },
+    {
+     "url_from": "/ekspertiza-remonta-avtomobilya",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta"
+    },
+    {
+     "url_from": "/ocenochnaya-ekspertiza",
+     "url_to": "/nezavisimaya-ocenka"
+    },
+    {
+     "url_from": "/nezavisimaya-ekspertiza-avtomobilya-v-rajone-nagatino-yuao-moskvy",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp"
+    },
+    {
+     "url_from": "/vzyskanie-ushcherba",
+     "url_to": "/avtoyuristy"
+    },
+    {
+     "url_from": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-marfino-svao",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp"
+    }
+   ],
+   "check": [
+    "/offers/skidka-na-ekspertizu-pri-zakaze-pretenzii",
+    "/spory-po-kasko",
+    "/ocenka-tehniki",
+    "/spory-po-osago",
+    "/spory-s-karsheringom",
+    "/spory-s-avtosalonom",
+    "/ocenka-imushchestva-pri-bankrotstve",
+    "/offers",
+    "/ocenka-ushcherba-posle-pozhara",
+    "/services/strahovaya-malo-naschitala-po-osago",
+    "/services/vozmeshchenie-ushcherba-bez-iznosa",
+    "/services/vinovnik-dtp-bez-strahovki-osago",
+    "/services/dtp-po-vine-dorozhnyh-sluzhb",
+    "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-chertanovo-centralnoe",
+    "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-novo-peredelkino-zao-moskvy",
+    "/pretenziya-v-strahovuyu",
+    "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-veshnyaki",
+    "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-medvedkovo-svao",
+    "/contact/nezavisimaya-ekspertiza-avtomobilya-v-danilovskom-rajone-yuao-moskvy"
+   ]
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 110631576,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 38146076,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 38121278,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 38446760,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 38446733,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 28050946,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 38117770,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "unpublish_page",
+  "args": {
+   "pageid": 15068614,
+   "projectid": 3181437
+  }
+ }
+]

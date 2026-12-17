@@ -181,6 +181,33 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
+                    a = op["args"]
+                    cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})
+                    save("redirects_before.json", cur)
+                    d = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
+                    def find(o):
+                        if isinstance(o, list) and (not o or isinstance(o[0], dict) and "url_from" in o[0]):
+                            return o
+                        if isinstance(o, dict):
+                            for v in o.values():
+                                r = find(v)
+                                if r is not None:
+                                    return r
+                        return None
+                    lst = find(d)
+                    if lst is None:
+                        raise RuntimeError("не понял ответ get_redirect_301s — ничего не записал")
+                    have = {x["url_from"].rstrip("/") for x in lst}
+                    for u in a.get("check", []):
+                        print("    301", "есть" if u.rstrip("/") in have else "НЕТ", u)
+                    new = [x for x in a["add"] if x["url_from"].rstrip("/") not in have]
+                    if not new:
+                        res = {"content": [{"type": "text", "text": "все уже есть"}]}
+                    else:
+                        data = [{"url_from": x["url_from"], "url_to": x["url_to"]} for x in lst] + new
+                        res = c.call("update_project_redirects_301", {"projectid": a["projectid"], "data": data})
+                        print(f"    добавлено {len(new)}, всего {len(data)}")
                 elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет
                     a = op["args"]
                     cur = c.call("get_project_css_code", {"projectid": a["projectid"]})

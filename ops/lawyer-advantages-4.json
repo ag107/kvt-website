@@ -1,0 +1,184 @@
+[
+ {
+  "tool": "list_texts",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6986933701,
+   "projectid": 3181437,
+   "items": [
+    {
+     "li_title": "Половина — после решения суда",
+     "li_descr": "50 % при заключении договора, остальное — когда суд вынесет решение.",
+     "li_img": "https://static.tildacdn.com/tila6130-3935-4138-a563-663063643164/calculator-kv.svg"
+    },
+    {
+     "li_title": "В суд ходит юрист",
+     "li_descr": "Он представляет вас по доверенности, приходить на заседания не нужно.",
+     "li_img": "https://static.tildacdn.com/tila3933-6536-4461-b138-623433623262/ekspert.svg"
+    },
+    {
+     "li_title": "Документы передаём сами",
+     "li_descr": "Эксперт и юрист обмениваются материалами без вас — не нужно быть посредником.",
+     "li_img": "https://static.tildacdn.com/tila3036-6137-4839-a662-666332326361/clipboard-text-kv.svg"
+    },
+    {
+     "li_title": "Бесплатная консультация",
+     "li_descr": "По спорам об ущербе.",
+     "li_img": "https://static.tildacdn.com/tila6338-6630-4162-b537-323366323230/panel-phone.svg"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6986933701,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "Половина",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 6986933701
+  },
+  "as": "la0"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 6623925001
+  },
+  "as": "tp0"
+ },
+ {
+  "tool": "move_selected_records",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$tp0",
+   "selects": [
+    "$la0"
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$tp0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 6986933701
+  },
+  "as": "la1"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 6623916801
+  },
+  "as": "tp1"
+ },
+ {
+  "tool": "move_selected_records",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$tp1",
+   "selects": [
+    "$la1"
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$tp1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 6986933701
+  },
+  "as": "la2"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 6623916801
+  },
+  "as": "tp2"
+ },
+ {
+  "tool": "move_selected_records",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$tp2",
+   "selects": [
+    "$la2"
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$tp2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ }
+]

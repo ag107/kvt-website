@@ -268,6 +268,9 @@ def main():
             if op.get("save"):
                 save(op["save"], res)
             txt = " ".join(c.get("text", "") for c in res.get("content", []))
+            if op.get("expect"):
+                import re as _re
+                txt = _re.sub(r'\\+u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), txt)
             if op.get("expect") and op["expect"] not in txt:
                 print(f"{i}/{len(ops)} {op['tool']} НЕОЖИДАННЫЙ ОТВЕТ: {txt[:200]}")
                 log.append({"n": i, "tool": op["tool"], "unexpected": txt[:500]})

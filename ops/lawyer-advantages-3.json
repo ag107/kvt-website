@@ -1,0 +1,146 @@
+[
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$mr0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr0"
+  },
+  "as": "av0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$av0",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$mr1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr1"
+  },
+  "as": "av1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$av1",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 605767948
+  },
+  "as": "mr2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$mr2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$mr2"
+  },
+  "as": "av2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$av2",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6986933701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ }
+]

@@ -1,0 +1,489 @@
+[
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442010909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442011009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442010809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441997809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441997909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 437283009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 454205609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 415280309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441999909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441999809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 454205509,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441996009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441997709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442005209,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442006509,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442004009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442006709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442005309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442006809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442006409,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442007209,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442003909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442000009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442003709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442007309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442003409,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442000209,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442003609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442003509,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442009709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442008709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442008809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442009609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442008909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442007409,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442007509,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442008609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418576609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 446351909,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 438972109,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442090009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442090409,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441488809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 438953809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441954309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 441979009,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 442010709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 428142609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 417535609,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418821509,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 420509409,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418833109,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 421913709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418833309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 423707709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418833209,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418863709,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 423707809,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418401309,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": 418817209,
+   "projectid": 3181437,
+   "folderid": 11127009
+  }
+ },
+ {
+  "tool": "get_pages",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "pages_after_move.json"
+ }
+]

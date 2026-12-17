@@ -4,13 +4,15 @@
   "url": "/about-company",
   "folder": "4 · Компания и служебные (11126709)",
   "code": 200,
-  "html_bytes": 20160,
+  "html_bytes": 383521,
   "title": "О компании КВ-Техно - независимая экспертиза в Москве.",
   "description": "Описание, лицензии и сертификаты, коллектив, отзывы.",
-  "h1": [],
-  "words": 418,
-  "scripts_inline_bytes": 406,
-  "styles_inline_bytes": 0,
+  "h1": [
+   "КВ-Техно — независимая экспертиза и оценка"
+  ],
+  "words": 798,
+  "scripts_inline_bytes": 180544,
+  "styles_inline_bytes": 85802,
   "ext_scripts": [
    "https://neo.tildaapi.com/js/tilda-fallback-1.0.min.js",
    "https://static.tildacdn.com/js/hammer.min.js",
@@ -55,6 +57,853 @@
    "https://static.tildacdn.com/ws/project3181437/custom.css?t=1797514220",
    "https://static.tildacdn.com/ws/project3181437/tilda-blocks-page15520529.min.css?t=1797514220"
   ],
-  "blocks": []
+  "blocks": [
+   {
+    "rec": "6227000501",
+    "tpl": "2083",
+    "cls": "r t-rec t-screenmin-980px",
+    "pad": {},
+    "h": [],
+    "text": "О компании Документы Отзывы Примеры работ Блог Оплата и гарантии Контакты +7 495 822 32 02 Проверить мой случай",
+    "rub": 0,
+    "lines": "О компании\nДокументы\nОтзывы\nПримеры работ\nБлог\nОплата и гарантии\nКонтакты\n+7 495 822 32 02\nПроверить мой случай",
+    "imgs": [],
+    "links": [
+     "/about-company",
+     "/blog",
+     "/cases",
+     "/contact",
+     "/garantii"
+    ],
+    "anchors": [
+     "#chat",
+     "#diploms",
+     "#otzyvy"
+    ]
+   },
+   {
+    "rec": "6226999501",
+    "tpl": "1261",
+    "cls": "r t-rec t-screenmin-980px",
+    "pad": {},
+    "h": [],
+    "text": "Экспертиза и оценка Автомобиль ДТП Упало дерево, яма Плохо отремонтировали Рыночная стоимость Утрата стоимости Все услуги Квартира Залили квартиру Акт о заливе Взыскать ущерб Оценка для суда Оценка для наследства Наследство Автомобиль Квартира, дом Доли и акции Оружие Все услуги Суд Экспертиза для суда Оценка для суда Рецензия на экспертизу Рецензия на оценку Компаниям и ИП Грузовики и автобусы Спецтехника Сельхозтехника Оборудование Банкротство Договор и счёт Юристы Автоюристы Страховые споры Спор с автосервисом Цены",
+    "rub": 0,
+    "lines": "Экспертиза и оценка\nАвтомобиль\nДТП\nУпало дерево, яма\nПлохо отремонтировали\nРыночная стоимость\nУтрата стоимости\nВсе услуги\nКвартира\nЗалили квартиру\nАкт о заливе\nВзыскать ущерб\nОценка для суда\nОценка для наследства\nНаследство\nАвтомобиль\nКвартира, дом\nДоли и акции\nОружие\nВсе услуги\nСуд\nЭкспертиза для суда\nОценка для суда\nРецензия на экспертизу\nРецензия на оценку\nКомпаниям и ИП\nГрузовики и автобусы\nСпецтехника\nСельхозтехника\nОборудование\nБанкротство\nДоговор и счёт\nЮристы\nАвтоюристы\nСтраховые споры\nСпор с автосервисом\nЦены",
+    "imgs": [
+     "https://static.tildacdn.com/tild3564-3164-4436-b766-353135653936/kv-techno-text-logo-.svg"
+    ],
+    "links": [
+     "/avtotehnicheskaya-ekspertiza",
+     "/avtoyuristy",
+     "/blog/akt-o-zalive-kvartiry",
+     "/blog/kak-vzyskat-ushcherb-ot-zaliva",
+     "/dlya-biznesa",
+     "/ekspertiza-avtomobiley",
+     "/ekspertiza-dlya-suda",
+     "/ekspertiza-oborudovaniya",
+     "/ekspertiza-spectehniki",
+     "/ekspertiza-tehniki",
+     "/ocenka-dlya-nasledstva",
+     "/ocenka-dlya-suda",
+     "/ocenka-gruzovyh-avtomobiley",
+     "/ocenka-oborudovaniya",
+     "/ocenka-transporta",
+     "/ocenka-ushcherba",
+     "/prices",
+     "/services/ekspertiza-akpp",
+     "/services/ekspertiza-dvigatelya",
+     "/services/ekspertiza-lkp-avtomobilya",
+     "/services/ekspertiza-rulevoy-reyki",
+     "/services/ekspertiza-selskohozyaystvennoy-tehniki",
+     "/services/ekspertiza-zaliva-kvartiry",
+     "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp",
+     "/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta",
+     "/services/ocenka-akciy-i-doley-dlya-nasledstva",
+     "/services/ocenka-avtomobilya-dlya-nasledstva",
+     "/services/ocenka-imushchestva-pri-bankrotstve",
+     "/services/ocenka-nedvizhimosti-dlya-nasledstva",
+     "/services/ocenka-nedvizhimosti-dlya-suda",
+     "/services/ocenka-oruzhiya-dlya-nasledstva",
+     "/services/ocenka-rynochnoj-stoimosti-avtomobilya",
+     "/services/ocenka-ushcherba-avtomobilya",
+     "/services/ocenka-utraty-tovarnoy-stoimosti",
+     "/services/recenzii-na-ekspertizy",
+     "/services/recenziya-na-ocenku",
+     "/services/trasologicheskaya-ekspertiza",
+     "/spory-s-avtoservisom",
+     "/strahovye-spory"
+    ],
+    "anchors": []
+   },
+   {
+    "rec": "6271695701",
+    "tpl": "1272",
+    "cls": "r t-rec t-screenmax-980px",
+    "pad": {},
+    "h": [],
+    "text": "Автомобиль Квартира Наследство Суд Компаниям и ИП Юристы Цены Контакты Проверить мой случай",
+    "rub": 0,
+    "lines": "Автомобиль\nКвартира\nНаследство\nСуд\nКомпаниям и ИП\nЮристы\nЦены\nКонтакты\nПроверить мой случай",
+    "imgs": [
+     "https://static.tildacdn.com/tild3564-3164-4436-b766-353135653936/kv-techno-text-logo-.svg"
+    ],
+    "links": [
+     "/",
+     "/avtoyuristy",
+     "/contact",
+     "/dlya-biznesa",
+     "/ekspertiza-avtomobiley",
+     "/ekspertiza-dlya-suda",
+     "/ocenka-dlya-nasledstva",
+     "/prices",
+     "/services/ekspertiza-zaliva-kvartiry"
+    ],
+    "anchors": [
+     "#chat",
+     "#opensearch"
+    ]
+   },
+   {
+    "rec": "6271696401",
+    "tpl": "985",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "296032986",
+    "tpl": "360",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6630274801",
+    "tpl": "3532",
+    "cls": "r t-rec t-rec_pt_0 t-rec_pt-res-480_75 t-rec_pb_0",
+    "pad": {
+     "top": 0,
+     "bottom": 0
+    },
+    "h": [
+     "КВ-Техно — независимая экспертиза и оценка"
+    ],
+    "text": "КВ-Техно — независимая экспертиза и оценка Эксперт-техник из госреестра, оценщик и юрист в одной компании. Готовим заключения и отчёты для претензии и суда. Проверить мой случай Выезд по Москве и области, приезжаем сами 5,0 на Яндекс Картах, 80 отзывов 18 лет опыт нашего эксперта",
+    "rub": 0,
+    "lines": "КВ-Техно — независимая экспертиза и оценка\nЭксперт-техник из госреестра, оценщик и юрист в одной компании. Готовим заключения и отчёты для претензии и суда.\nПроверить мой случай\nВыезд\nпо Москве и области, приезжаем сами\n5,0\nна Яндекс Картах, 80 отзывов\n18 лет\nопыт нашего эксперта",
+    "imgs": [],
+    "links": [],
+    "anchors": [
+     "#chat"
+    ]
+   },
+   {
+    "rec": "308559395",
+    "tpl": "670",
+    "cls": "r t-rec t-rec_pt_0 t-rec_pb_0",
+    "pad": {
+     "top": 0,
+     "bottom": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3166-3839-4462-b536-366532346137/kv-techno-outdoor-ma.jpg",
+     "https://static.tildacdn.com/tild3334-3032-4966-b838-653437323063/kv-techno-indoor-zon.jpg",
+     "https://static.tildacdn.com/tild3630-3236-4936-b733-663738386639/kv-techno-zdanie.jpg",
+     "https://static.tildacdn.com/tild3766-6665-4439-b130-303066303333/kv-techno-osmotr-avt.jpg",
+     "https://static.tildacdn.com/tild6132-6331-4663-a130-626666376561/kv-techno-indoor-con.jpg",
+     "https://static.tildacdn.com/tild6361-3361-4565-b261-616338356134/kv-techno-osmotr.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "313321562",
+    "tpl": "796",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "313332885",
+    "tpl": "594",
+    "cls": "r t-rec t-rec_pt_60 t-rec_pb_45",
+    "pad": {
+     "top": 60,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3033-3335-4764-b966-613234646233/minust.png",
+     "https://static.tildacdn.com/tild6234-3139-4533-b534-626436306565/rsa.png",
+     "https://static.tildacdn.com/tild6235-6632-4334-b036-303030633962/sudexpert.png",
+     "https://static.tildacdn.com/tild6336-3366-4935-b863-396662313832/politech.png",
+     "https://static.tildacdn.com/tild6635-6464-4234-b566-386533656264/audatex.png",
+     "https://thb.tildacdn.com/tild3033-3335-4764-b966-613234646233/-/empty/minust.png",
+     "https://thb.tildacdn.com/tild6234-3139-4533-b534-626436306565/-/empty/rsa.png",
+     "https://thb.tildacdn.com/tild6235-6632-4334-b036-303030633962/-/empty/sudexpert.png",
+     "https://thb.tildacdn.com/tild6336-3366-4935-b863-396662313832/-/empty/politech.png",
+     "https://thb.tildacdn.com/tild6635-6464-4234-b566-386533656264/-/empty/audatex.png"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "254303613",
+    "tpl": "469",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pb_75",
+    "pad": {
+     "top": 45,
+     "bottom": 75
+    },
+    "h": [],
+    "text": "Справка о компании КВ-Техно Независимая экспертная организация ООО «КВ-Техно» проводит экспертизу и оценку транспортных средств и недвижимости в Москве и Подмосковье. Устанавливаем причины и последствия ДТП, пожаров, заливов. Оцениваем ущерб для предъявления претензий виновнику и дальнейшего суда. Выдаем заключение о стоимости восстановительного ремонта автомобиля, в том числе по ОСАГО. Определяем рыночную стоимость имущества для нотариуса, суда, банка. Наша цель — объективные, достоверные и точные выводы, с помощью которых заказчик получит справедливое возмещение ущерба. Сохраняем деньги и время на бесполезные суды и формальности, честно говорим, когда нет судебных перспектив. Беремся за работу, когда видим, что возможна победа и есть экономический смысл проводить экспертизу. К нам обращаются, чтобы получить ущерб с виновника ДТП, эксплуатирующих организаций, при страховых спорах, занижении страховых выплат, после залива квартиры и пожара. Знаем тонкости законодательства, изнутри знаем процедуры страховых компаний от осмотра до возмещения ущерба и судебных разбирательств. Умеем говорить с судами и страховыми компаниями на одном языке и разбираемся со сложными случаями: если подписано соглашение со страховщиком, требуется оспорить заключение судебной экспертизы. Сотрудники — квалифицированные оценщики, эксперты и юристы, выпускники МАМИ, с опытом работы в страховых компаниях.",
+    "rub": 0,
+    "lines": "Справка о компании\nКВ-Техно\nНезависимая экспертная организация ООО «КВ-Техно» проводит экспертизу и оценку транспортных средств и недвижимости в Москве и Подмосковье. Устанавливаем причины и последствия ДТП, пожаров, заливов. Оцениваем ущерб для предъявления претензий виновнику и дальнейшего суда. Выдаем заключение о стоимости восстановительного ремонта автомобиля, в том числе по ОСАГО. Определяем рыночную стоимость имущества для нотариуса, суда, банка. Наша цель — объективные, достоверные и точные выводы, с помощью которых заказчик получит справедливое возмещение ущерба. Сохраняем деньги и время на бесполезные суды и формальности, честно говорим, когда нет судебных перспектив. Беремся за работу, когда видим, что возможна победа и есть экономический смысл проводить экспертизу.\nК нам обращаются, чтобы получить ущерб с виновника ДТП, эксплуатирующих организаций, при страховых спорах, занижении страховых выплат, после залива квартиры и пожара. Знаем тонкости законодательства, изнутри знаем процедуры страховых компаний от осмотра до возмещения ущерба и судебных разбирательств. Умеем говорить с судами и страховыми компаниями на одном языке и разбираемся со сложными случаями: если подписано соглашение со страховщиком, требуется оспорить заключение судебной экспертизы. Сотрудники — квалифицированные оценщики, эксперты и юристы, выпускники МАМИ, с опытом работы в страховых компаниях.",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "254401995",
+    "tpl": "215",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "313532231",
+    "tpl": "796",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851775047",
+    "tpl": "241",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "383136700",
+    "tpl": "121",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3238-3666-4736-a534-323830656437/Kanushin-ekspertiza-.jpg",
+     "https://static.tildacdn.com/tild3764-6566-4438-b634-633064306161/Kanushin-nazavisimay.jpg",
+     "https://static.tildacdn.com/tild6634-6339-4234-b933-326333333866/Kanushin-ingener.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "416110067",
+    "tpl": "121",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3263-6664-4463-b235-633665376563/sudexpert_13_4.jpg",
+     "https://static.tildacdn.com/tild3633-3639-4466-b938-636162333632/sudexpert_13_1.jpg",
+     "https://static.tildacdn.com/tild3735-3539-4932-a430-646233653864/sudexpert_13_2.jpg",
+     "https://static.tildacdn.com/tild6138-6234-4563-a139-643031663263/sudexpert_13_3.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851757837",
+    "tpl": "215",
+    "cls": "r t-rec t-rec_pt_0",
+    "pad": {
+     "top": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "748085681",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pb_45",
+    "pad": {
+     "top": 45,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "Ведущие специалисты КВ-Техно Получите первичную консультацию профильного специалиста бесплатно! Судебный эксперт, руководитель Виктор Канушин Включен в государственный реестр экспертов-техников № 4126. Образование: Московский университет МАМИ. Судебный юрист Игорь Озеров Ведет юридическую практику с 1998 года. Выиграл более 10000 автомобильных споров. Оценщик, эксперт-товаровед Владимир Горобец Имеет квалификационный аттестат оценщика, состоит в Экспертном совете — СРО, запись номер 2871.",
+    "rub": 0,
+    "lines": "Ведущие специалисты КВ-Техно\nПолучите первичную консультацию профильного специалиста бесплатно!\nСудебный эксперт, руководитель\nВиктор Канушин\nВключен в государственный реестр экспертов-техников № 4126. Образование: Московский университет МАМИ.\nСудебный юрист\nИгорь Озеров\nВедет юридическую практику с 1998 года. Выиграл более 10000 автомобильных споров.\nОценщик, эксперт-товаровед\nВладимир Горобец\nИмеет квалификационный аттестат оценщика, состоит в Экспертном совете — СРО, запись номер 2871.",
+    "imgs": [
+     "https://static.tildacdn.com/tild3533-6331-4533-b536-623864623536/vladimir-gorobets-kv.jpg",
+     "https://static.tildacdn.com/tild6365-6461-4536-b331-356639383462/viktor-kanushin-neza.jpg",
+     "https://static.tildacdn.com/tild6661-3961-4333-b932-643764313365/sudebni-urist-igor-o.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "254402251",
+    "tpl": "215",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851757839",
+    "tpl": "215",
+    "cls": "r t-rec t-rec_pt_0",
+    "pad": {
+     "top": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "826531983",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pb_15 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 45,
+     "bottom": 15
+    },
+    "h": [
+     "Дипломы и сертификаты"
+    ],
+    "text": "Дипломы и сертификаты У нас есть все необходимые разрешительные документы для проведения независимой технической экспертизы колесных транспортных средств после ДТП, в том числе автотехнической по назначению суда. Копии необходимых документов и прилагаются к каждому экспертному заключению. Скачать одним файлом PDF",
+    "rub": 0,
+    "lines": "Дипломы и сертификаты\nУ нас есть все необходимые разрешительные документы для проведения независимой технической экспертизы колесных транспортных средств после ДТП, в том числе автотехнической по назначению суда. Копии необходимых документов и прилагаются к каждому экспертному заключению.\nСкачать одним файлом PDF",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "747731027",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_45 t-rec_pb_0 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 45,
+     "bottom": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3038-6665-4236-b531-353739646263/vladimir-gorobec-att.jpg",
+     "https://static.tildacdn.com/tild3938-6663-4961-b038-333539326364/vladimir-gorobec-svi.jpg",
+     "https://static.tildacdn.com/tild6237-3138-4230-b233-363464343534/vypiska-iz-gosudarst.jpg",
+     "https://static.tildacdn.com/tild6338-6664-4537-a564-656564653461/Audatex-certificate-.jpg",
+     "https://static.tildacdn.com/tild6639-3531-4761-a230-353437366166/vladimir-gorobec-vyp.jpg",
+     "https://thb.tildacdn.com/tild3038-6665-4236-b531-353739646263/-/empty/vladimir-gorobec-att.jpg",
+     "https://thb.tildacdn.com/tild3938-6663-4961-b038-333539326364/-/empty/vladimir-gorobec-svi.jpg",
+     "https://thb.tildacdn.com/tild6237-3138-4230-b233-363464343534/-/empty/vypiska-iz-gosudarst.jpg",
+     "https://thb.tildacdn.com/tild6338-6664-4537-a564-656564653461/-/empty/Audatex-certificate-.jpg",
+     "https://thb.tildacdn.com/tild6639-3531-4761-a230-353437366166/-/empty/vladimir-gorobec-vyp.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "747746890",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_30 t-rec_pb_0 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 45,
+     "bottom": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3337-6131-4162-b435-666139366436/13-4-issledovanie-tr.jpg",
+     "https://static.tildacdn.com/tild3463-6531-4931-a131-613663343962/13-6-issledovanie-tr.jpg",
+     "https://static.tildacdn.com/tild3763-6236-4830-b362-653966336538/13-1-issledovanie-ob.jpg",
+     "https://static.tildacdn.com/tild6333-6566-4434-a539-383466636434/13-3-issledovanie-sl.jpg",
+     "https://static.tildacdn.com/tild6432-3062-4331-a563-373333343961/13-2-issledovanie-te.jpg",
+     "https://thb.tildacdn.com/tild3337-6131-4162-b435-666139366436/-/empty/13-4-issledovanie-tr.jpg",
+     "https://thb.tildacdn.com/tild3463-6531-4931-a131-613663343962/-/empty/13-6-issledovanie-tr.jpg",
+     "https://thb.tildacdn.com/tild3763-6236-4830-b362-653966336538/-/empty/13-1-issledovanie-ob.jpg",
+     "https://thb.tildacdn.com/tild6333-6566-4434-a539-383466636434/-/empty/13-3-issledovanie-sl.jpg",
+     "https://thb.tildacdn.com/tild6432-3062-4331-a563-373333343961/-/empty/13-2-issledovanie-te.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "747748476",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_30 t-rec_pb_0 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 45,
+     "bottom": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3039-3033-4164-b838-636232316538/7-3-issledovanie-vid.jpg",
+     "https://static.tildacdn.com/tild3136-3563-4363-b030-616365366363/10-2-issledovanie-la.jpg",
+     "https://static.tildacdn.com/tild3161-6561-4366-a162-643132646338/19-3-issledovanie-tr.jpg",
+     "https://static.tildacdn.com/tild6462-3239-4435-b734-633138613734/25-1-issledovanie-ra.jpg",
+     "https://static.tildacdn.com/tild6631-3633-4937-a164-643633616436/34-1-sudebnaya-oceno.jpg",
+     "https://thb.tildacdn.com/tild3039-3033-4164-b838-636232316538/-/empty/7-3-issledovanie-vid.jpg",
+     "https://thb.tildacdn.com/tild3136-3563-4363-b030-616365366363/-/empty/10-2-issledovanie-la.jpg",
+     "https://thb.tildacdn.com/tild3161-6561-4366-a162-643132646338/-/empty/19-3-issledovanie-tr.jpg",
+     "https://thb.tildacdn.com/tild6462-3239-4435-b734-633138613734/-/empty/25-1-issledovanie-ra.jpg",
+     "https://thb.tildacdn.com/tild6631-3633-4937-a164-643633616436/-/empty/34-1-sudebnaya-oceno.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "747744539",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_30 t-rec_pb_0 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 45,
+     "bottom": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3536-3030-4537-b238-343434333536/vladimir-gorobec-dip.jpg",
+     "https://static.tildacdn.com/tild3939-3264-4630-b835-303835376364/vladimir-gorobec-dip.jpg",
+     "https://static.tildacdn.com/tild6661-3064-4333-b232-363930633436/vladimir-gorobec-dip.jpg",
+     "https://thb.tildacdn.com/tild3536-3030-4537-b238-343434333536/-/empty/vladimir-gorobec-dip.jpg",
+     "https://thb.tildacdn.com/tild3939-3264-4630-b835-303835376364/-/empty/vladimir-gorobec-dip.jpg",
+     "https://thb.tildacdn.com/tild6661-3064-4333-b232-363930633436/-/empty/vladimir-gorobec-dip.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "747749883",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_45 t-rec_pb_45 t-rec_pb-res-480_45",
+    "pad": {
+     "top": 45,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [
+     "https://static.tildacdn.com/tild3335-3465-4464-a438-343430363437/viktor-kanushin-dipl.jpg",
+     "https://static.tildacdn.com/tild3832-6565-4461-b732-626639643636/viktor-kanushin-dipl.jpg",
+     "https://static.tildacdn.com/tild3961-6435-4533-b465-353534353030/viktor-kanushin-dipl.jpg",
+     "https://thb.tildacdn.com/tild3335-3465-4464-a438-343430363437/-/empty/viktor-kanushin-dipl.jpg",
+     "https://thb.tildacdn.com/tild3832-6565-4461-b732-626639643636/-/empty/viktor-kanushin-dipl.jpg",
+     "https://thb.tildacdn.com/tild3961-6435-4533-b465-353534353030/-/empty/viktor-kanushin-dipl.jpg"
+    ],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851757846",
+    "tpl": "215",
+    "cls": "r t-rec t-rec_pt_0",
+    "pad": {
+     "top": 0
+    },
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "823013495",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pb_45",
+    "pad": {
+     "top": 45,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "Больше отзывов на Яндекс Картах",
+    "rub": 0,
+    "lines": "Больше отзывов на Яндекс Картах",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851757852",
+    "tpl": "215",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "851757854",
+    "tpl": "215",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "938253256",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_75 t-rec_pb_75 t-rec_pb-res-480_0",
+    "pad": {
+     "top": 75,
+     "bottom": 75
+    },
+    "h": [
+     "Контакты"
+    ],
+    "text": "Контакты",
+    "rub": 0,
+    "lines": "Контакты",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "748247361",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pb_45",
+    "pad": {
+     "top": 45,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "Москва, 127238, Локомотивный проезд, 21с5, офис 605 Телефон: +7 495 822-32-02 Перезвонить Эл. почта: start@kv-techno.ru Работаем: пн — чт 09:00−18:00 пт — 09:00−17:00 сб, вс — выходной",
+    "rub": 0,
+    "lines": "Москва, 127238,\nЛокомотивный проезд, 21с5, офис 605\nТелефон:\n+7 495 822-32-02 Перезвонить\nЭл. почта: start@kv-techno.ru\nРаботаем:\nпн — чт 09:00−18:00\nпт — 09:00−17:00\nсб, вс — выходной",
+    "imgs": [],
+    "links": [],
+    "anchors": [
+     "#chat"
+    ]
+   },
+   {
+    "rec": "851753985",
+    "tpl": "215",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "347266835",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_75 t-rec_pb_45",
+    "pad": {
+     "top": 75,
+     "bottom": 45
+    },
+    "h": [
+     "Реквизиты"
+    ],
+    "text": "Реквизиты Работаем с физическими и юридическими лицами. Принимаем участие в тендерах коммерческих и государственных организаций.",
+    "rub": 0,
+    "lines": "Реквизиты\nРаботаем с физическими и юридическими лицами.\nПринимаем участие в тендерах коммерческих и государственных организаций.",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "347266945",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_75 t-rec_pb_30",
+    "pad": {
+     "top": 75,
+     "bottom": 30
+    },
+    "h": [],
+    "text": "КВ-Техно Общество с ограниченной ответственностью \"КВ-Техно\" ОГРН 1057747551180 ИНН 7733547608 КПП 773301001 Юридический адрес: 125476, Россия, г. Москва, Василия Петушкова, д. 17 Адрес электронной почты: info@kv-techno.ru Телефон: +7 495 822 32 02 Номер расчетного счета: 40702810001100020081 Полное наименование банка: АО \"АЛЬФА-БАНК\" г. Москва Адрес банка: 107078, Москва, ул. Каланчевская, 27 Кор. счет: 30101810200000000593 в ГУ БАНКА РОССИИ ПО ЦФО БИК: 044525593 Генеральный директор: Канушин Виктор Борисович",
+    "rub": 0,
+    "lines": "КВ-Техно\nОбщество с ограниченной ответственностью \"КВ-Техно\"\nОГРН 1057747551180\nИНН 7733547608\nКПП 773301001\nЮридический адрес: 125476, Россия, г. Москва, Василия Петушкова, д. 17\nАдрес электронной почты: info@kv-techno.ru\nТелефон: +7 495 822 32 02\nНомер расчетного счета: 40702810001100020081\nПолное наименование банка: АО \"АЛЬФА-БАНК\" г. Москва\nАдрес банка: 107078, Москва, ул. Каланчевская, 27\nКор. счет: 30101810200000000593 в ГУ БАНКА РОССИИ ПО ЦФО\nБИК: 044525593\nГенеральный директор: Канушин Виктор Борисович",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "347267678",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_0 t-rec_pb_45",
+    "pad": {
+     "top": 0,
+     "bottom": 45
+    },
+    "h": [],
+    "text": "Скачать карточку организации",
+    "rub": 0,
+    "lines": "Скачать карточку организации",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6185157701",
+    "tpl": "43",
+    "cls": "r t-rec t-rec_pt_90 t-rec_pt-res-480_60 t-rec_pb_45 t-rec_pb-res-480_30",
+    "pad": {
+     "top": 90,
+     "bottom": 45
+    },
+    "h": [
+     "Проверить мой случай"
+    ],
+    "text": "Проверить мой случай Ответьте на несколько вопросов — покажем цену для вашей машины и порядок оплаты. Звонить не нужно, личные данные тоже.",
+    "rub": 0,
+    "lines": "Проверить мой случай\nОтветьте на несколько вопросов — покажем цену для вашей машины и порядок оплаты. Звонить не нужно, личные данные тоже.",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6265520301",
+    "tpl": "131",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6265530101",
+    "tpl": "131",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "КВ-Техно отвечает сразу Начать заново Отправить",
+    "rub": 0,
+    "lines": "КВ-Техно\nотвечает сразу\nНачать заново\nОтправить",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6446719901",
+    "tpl": "131",
+    "cls": "r t-rec",
+    "pad": {},
+    "h": [],
+    "text": "",
+    "rub": 0,
+    "lines": "",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6185167501",
+    "tpl": "106",
+    "cls": "r t-rec t-rec_pt_45 t-rec_pt-res-480_30 t-rec_pb_90 t-rec_pb-res-480_60",
+    "pad": {
+     "top": 45,
+     "bottom": 90
+    },
+    "h": [],
+    "text": "Удобнее голосом — +7 495 822 32 02 , пн–чт 9:00–18:00, пт 9:00–17:00",
+    "rub": 0,
+    "lines": "Удобнее голосом — +7 495 822 32 02 , пн–чт 9:00–18:00, пт 9:00–17:00",
+    "imgs": [],
+    "links": [],
+    "anchors": []
+   },
+   {
+    "rec": "6271139601",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_80 t-rec_pt-res-480_60 t-rec_pb_48 t-rec_pb-res-480_30",
+    "pad": {
+     "top": 80,
+     "bottom": 48
+    },
+    "h": [],
+    "text": "+7 495 822 32 02 start@kv-techno.ru Локомотивный проезд, 21с5, офис 605, Москва, 127238 Офис: пн–чт 9:00–18:00, пт 9:00–17:00 Проверить мой случай Экспертиза Независимая экспертиза После ДТП Качество ремонта Залив квартиры Для суда Автотехническая Трасологическая Рецензии На экспертизу На отчёт об оценке Оценка Независимая оценка Ущерб Рыночная стоимость авто Для наследства Для суда Транспорт При банкротстве Доли и акции Компаниям и ИП Работа с компаниями Грузовики и автобусы Спецтехника Сельхозтехника Оборудование Юристы Автоюристы Страховые споры Споры с автосервисом Компания О компании Документы Отзывы Примеры работ Оплата и гарантии Цены Работа у нас Контакты Полезное Блог Мало выплатили по ОСАГО Виновник без ОСАГО Акт о заливе",
+    "rub": 0,
+    "lines": "+7 495 822 32 02 start@kv-techno.ru Локомотивный проезд, 21с5, офис 605, Москва, 127238\nОфис: пн–чт 9:00–18:00, пт 9:00–17:00\nПроверить мой случай\nЭкспертиза\nНезависимая экспертиза\nПосле ДТП\nКачество ремонта\nЗалив квартиры\nДля суда\nАвтотехническая\nТрасологическая\nРецензии\nНа экспертизу\nНа отчёт об оценке\nОценка\nНезависимая оценка\nУщерб\nРыночная стоимость авто\nДля наследства\nДля суда\nТранспорт\nПри банкротстве\nДоли и акции\nКомпаниям и ИП\nРабота с компаниями\nГрузовики и автобусы\nСпецтехника\nСельхозтехника\nОборудование\nЮристы\nАвтоюристы\nСтраховые споры\nСпоры с автосервисом\nКомпания\nО компании\nДокументы\nОтзывы\nПримеры работ\nОплата и гарантии\nЦены\nРабота у нас\nКонтакты\nПолезное\nБлог\nМало выплатили по ОСАГО\nВиновник без ОСАГО\nАкт о заливе",
+    "imgs": [
+     "https://static.tildacdn.com/tild6532-3366-4863-a132-306365373135/kv-techno-text-logo-.svg"
+    ],
+    "links": [
+     "/",
+     "/about-company",
+     "/avtotehnicheskaya-ekspertiza",
+     "/avtoyuristy",
+     "/blog",
+     "/blog/akt-o-zalive-kvartiry",
+     "/blog/dtp-bez-osago-u-vinovnika",
+     "/blog/malo-vyplatili-po-osago",
+     "/cases",
+     "/contact",
+     "/dlya-biznesa",
+     "/ekspertiza-dlya-suda",
+     "/ekspertiza-spectehniki",
+     "/garantii",
+     "/jobs",
+     "/nezavisimaya-ekspertiza",
+     "/nezavisimaya-ocenka",
+     "/ocenka-dlya-nasledstva",
+     "/ocenka-dlya-suda",
+     "/ocenka-gruzovyh-avtomobiley",
+     "/ocenka-oborudovaniya",
+     "/ocenka-transporta",
+     "/ocenka-ushcherba",
+     "/prices",
+     "/services/ekspertiza-selskohozyaystvennoy-tehniki",
+     "/services/ekspertiza-zaliva-kvartiry",
+     "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp",
+     "/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta",
+     "/services/ocenka-akciy-i-doley-dlya-nasledstva",
+     "/services/ocenka-imushchestva-pri-bankrotstve",
+     "/services/ocenka-rynochnoj-stoimosti-avtomobilya",
+     "/services/recenzii-na-ekspertizy",
+     "/services/recenziya-na-ocenku",
+     "/services/trasologicheskaya-ekspertiza",
+     "/spory-s-avtoservisom",
+     "/strahovye-spory"
+    ],
+    "anchors": [
+     "#chat",
+     "#diploms",
+     "#otzyvy"
+    ]
+   },
+   {
+    "rec": "6271145201",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pt_0 t-rec_pt-res-480_0 t-rec_pb_40 t-rec_pb-res-480_135",
+    "pad": {
+     "top": 0,
+     "bottom": 40
+    },
+    "h": [],
+    "text": "★ 5,0 · 80 отзывов на Яндекс Картах · Реестр экспертов-техников Минюста № 4126 ООО «КВ-Техно» · ОГРН 1057747551180 · ИНН 7733547608 · 125476, Москва, ул. Василия Петушкова, д. 17 · Политика конфиденциальности Цены носят информационный характер и не являются публичной офертой. Материалы сайта не являются юридической консультацией. Мы используем файлы «cookie» — небольшие файлы в служебных директориях интернет-браузера, содержащие информацию о предыдущих посещениях веб-сайта для того, чтобы сделать взаимодействие с сайтом kv-techno.ru более удобным для пользователей. Подробности читайте в политике использования. Если вы не хотите использовать файлы «cookie», измените настройки браузера. © 2021–2026 ООО «КВ-Техно»",
+    "rub": 0,
+    "lines": "★ 5,0 · 80 отзывов на Яндекс Картах · Реестр экспертов-техников Минюста № 4126\nООО «КВ-Техно» · ОГРН 1057747551180 · ИНН 7733547608 · 125476, Москва, ул. Василия Петушкова, д. 17 · Политика конфиденциальности\nЦены носят информационный характер и не являются публичной офертой. Материалы сайта не являются юридической консультацией.\nМы используем файлы «cookie» — небольшие файлы в служебных директориях интернет-браузера, содержащие информацию о предыдущих посещениях веб-сайта для того, чтобы сделать взаимодействие с сайтом kv-techno.ru более удобным для пользователей. Подробности читайте в политике использования. Если вы не хотите использовать файлы «cookie», измените настройки браузера.\n© 2021–2026 ООО «КВ-Техно»",
+    "imgs": [],
+    "links": [
+     "/policy"
+    ],
+    "anchors": [
+     "#cookie"
+    ]
+   },
+   {
+    "rec": "6271153401",
+    "tpl": "121",
+    "cls": "r t-rec t-rec_pb_0 t-rec_pb-res-480_0 t-screenmax-640px",
+    "pad": {
+     "bottom": 0
+    },
+    "h": [],
+    "text": "Позвонить Мой случай Цены Меню",
+    "rub": 0,
+    "lines": "Позвонить\nМой случай\nЦены\nМеню",
+    "imgs": [
+     "https://static.tildacdn.com/tila3030-6662-4933-a138-353361343334/panel-prices.svg",
+     "https://static.tildacdn.com/tila3637-3361-4230-b833-646236643131/panel-cost.svg",
+     "https://static.tildacdn.com/tila6338-6630-4162-b537-323366323230/panel-phone.svg",
+     "https://static.tildacdn.com/tila6466-6333-4731-a438-343535316163/panel-menu.svg"
+    ],
+    "links": [
+     "/menu",
+     "/prices"
+    ],
+    "anchors": [
+     "#chat"
+    ]
+   }
+  ]
  }
 ]

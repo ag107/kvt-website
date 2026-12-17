@@ -153,23 +153,26 @@
   "show": true
  },
  {
-  "tool": "find_alias",
+  "tool": "add_record",
   "args": {
    "pageid": 38117786,
+   "tplid": 121,
    "projectid": 3181437,
-   "aliasrecord": 605767948
+   "afterid": "$oz0"
   },
-  "as": "mr0"
+  "as": "nl0"
  },
  {
-  "tool": "toggle_page_block_visibility",
+  "tool": "update_record",
   "args": {
    "pageid": 38117786,
+   "recordid": "$nl0",
    "projectid": 3181437,
-   "recordid": "$mr0"
-  },
-  "expect": "y",
-  "show": true
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
  },
  {
   "tool": "find_alias",
@@ -189,72 +192,6 @@
   },
   "expect": "y",
   "show": true
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38117786,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$sp0"
-  },
-  "as": "t00"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38117786,
-   "recordid": "$t00",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "6351401701"
-   }
-  }
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38117786,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$t00"
-  },
-  "as": "t01"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38117786,
-   "recordid": "$t01",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$law"
-   }
-  }
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38117786,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$t01"
-  },
-  "as": "t02"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38117786,
-   "recordid": "$t02",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$gor"
-   }
-  }
  },
  {
   "tool": "publish_page",
@@ -283,23 +220,26 @@
   "show": true
  },
  {
-  "tool": "find_alias",
+  "tool": "add_record",
   "args": {
    "pageid": 38121450,
+   "tplid": 121,
    "projectid": 3181437,
-   "aliasrecord": 605767948
+   "afterid": "$oz1"
   },
-  "as": "mr1"
+  "as": "nl1"
  },
  {
-  "tool": "toggle_page_block_visibility",
+  "tool": "update_record",
   "args": {
    "pageid": 38121450,
+   "recordid": "$nl1",
    "projectid": 3181437,
-   "recordid": "$mr1"
-  },
-  "expect": "y",
-  "show": true
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
  },
  {
   "tool": "find_alias",
@@ -319,72 +259,6 @@
   },
   "expect": "y",
   "show": true
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38121450,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$sp1"
-  },
-  "as": "t10"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38121450,
-   "recordid": "$t10",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "6351401701"
-   }
-  }
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38121450,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$t10"
-  },
-  "as": "t11"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38121450,
-   "recordid": "$t11",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$law"
-   }
-  }
- },
- {
-  "tool": "add_record",
-  "args": {
-   "pageid": 38121450,
-   "tplid": 121,
-   "projectid": 3181437,
-   "afterid": "$t11"
-  },
-  "as": "t12"
- },
- {
-  "tool": "update_record",
-  "args": {
-   "pageid": 38121450,
-   "recordid": "$t12",
-   "projectid": 3181437,
-   "tab": "content",
-   "fields": {
-    "aliasrecord": "$gor"
-   }
-  }
  },
  {
   "tool": "publish_page",
@@ -413,23 +287,26 @@
   "show": true
  },
  {
-  "tool": "find_alias",
+  "tool": "add_record",
   "args": {
    "pageid": 38117774,
+   "tplid": 121,
    "projectid": 3181437,
-   "aliasrecord": 605767948
+   "afterid": "$oz2"
   },
-  "as": "mr2"
+  "as": "nl2"
  },
  {
-  "tool": "toggle_page_block_visibility",
+  "tool": "update_record",
   "args": {
    "pageid": 38117774,
+   "recordid": "$nl2",
    "projectid": 3181437,
-   "recordid": "$mr2"
-  },
-  "expect": "y",
-  "show": true
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
  },
  {
   "tool": "find_alias",
@@ -451,20 +328,46 @@
   "show": true
  },
  {
-  "tool": "add_record",
+  "tool": "publish_page",
   "args": {
    "pageid": 38117774,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "aliasrecord": 748085681
+  },
+  "as": "ab"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$ab"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
    "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$sp2"
+   "afterid": "$ab"
   },
-  "as": "t20"
+  "as": "a0"
  },
  {
   "tool": "update_record",
   "args": {
-   "pageid": 38117774,
-   "recordid": "$t20",
+   "pageid": 15520529,
+   "recordid": "$a0",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
@@ -475,18 +378,18 @@
  {
   "tool": "add_record",
   "args": {
-   "pageid": 38117774,
+   "pageid": 15520529,
    "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$t20"
+   "afterid": "$a0"
   },
-  "as": "t21"
+  "as": "a1"
  },
  {
   "tool": "update_record",
   "args": {
-   "pageid": 38117774,
-   "recordid": "$t21",
+   "pageid": 15520529,
+   "recordid": "$a1",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
@@ -497,18 +400,18 @@
  {
   "tool": "add_record",
   "args": {
-   "pageid": 38117774,
+   "pageid": 15520529,
    "tplid": 121,
    "projectid": 3181437,
-   "afterid": "$t21"
+   "afterid": "$a1"
   },
-  "as": "t22"
+  "as": "a2"
  },
  {
   "tool": "update_record",
   "args": {
-   "pageid": 38117774,
-   "recordid": "$t22",
+   "pageid": 15520529,
+   "recordid": "$a2",
    "projectid": 3181437,
    "tab": "content",
    "fields": {
@@ -519,7 +422,7 @@
  {
   "tool": "publish_page",
   "args": {
-   "pageid": 38117774,
+   "pageid": 15520529,
    "projectid": 3181437
   }
  }

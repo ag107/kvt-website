@@ -1,0 +1,349 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 965465071,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "list": "[{\"lid\": \"2569410468760\", \"ls\": \"10\", \"loff\": \"\", \"li_title\": \"Консультация\", \"li_descr\": \"Разбираем вашу ситуацию, отвечаем на вопросы, договариваемся о месте и времени осмотра.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"2569410468761\", \"ls\": \"20\", \"loff\": \"\", \"li_title\": \"Осмотр в автосервисе\", \"li_descr\": \"Вы выбираете сервис и приглашаете туда эксперта. Он проверяет весь перечень работ и фиксирует недостатки. Помогаем договориться с сервисом об исправлении и составить акт.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"2569410468762\", \"ls\": \"30\", \"loff\": \"\", \"li_title\": \"Заключение\", \"li_descr\": \"Если сервис отказывается исправлять, готовим заключение для претензии и суда.\", \"li_img\": \"\", \"li_imgalt\": \"\"}]"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 965465071,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "input1": "1px",
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "bgcolor": "#F4F5F7",
+    "color2": "#B9BFCC",
+    "color3": "#14213D",
+    "blockbackground": "#F4F5F7",
+    "animationoff": "on",
+    "balign": "left",
+    "blocks": "3",
+    "bordersize": "0px",
+    "borderradius": "20px",
+    "borderradius_res_480": "20px",
+    "imgwidth": "40px",
+    "bgcolor2": "#F4F5F7",
+    "subtitle_fontsize": "24px",
+    "subtitle_fontsize_res_480": "24px",
+    "title_typo": "{\"fontfamily\":\"Unbounded\",\"fontweight\":\"400\",\"fontsize\":\"18px\",\"color\":\"#14213D\",\"lineheight\":\"1.3\"}",
+    "descr_typo": "{\"fontfamily\":\"Manrope\",\"fontweight\":\"400\",\"fontsize\":\"16px\",\"color\":\"#37425A\",\"lineheight\":\"1.5\"}",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "bbutton_styles": "{\"color\":\"#ffffff\",\"bgcolor\":\"#1f5bff\",\"size\":\"md\"}",
+    "title_tag": "h3",
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15092144,
+   "tplid": 948,
+   "projectid": 3181437,
+   "afterid": 553617198
+  },
+  "as": "u"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15092144,
+   "recordid": "$u",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "btitle": "Как возместить ущерб",
+    "list": "[{\"lid\": \"5100000000000\", \"ls\": \"10\", \"loff\": \"\", \"li_title\": \"Запись на осмотр\", \"li_descr\": \"Договариваемся о месте и времени. При серьёзных повреждениях осматриваем в автосервисе.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000001\", \"ls\": \"20\", \"loff\": \"\", \"li_title\": \"Телеграмма\", \"li_descr\": \"Приглашаем на осмотр управляющую компанию или виновника. Отправляем не позже чем за 3 рабочих дня, если адресат в том же регионе, и за 5, если в другом.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000002\", \"ls\": \"30\", \"loff\": \"\", \"li_title\": \"Осмотр\", \"li_descr\": \"Эксперт фиксирует все повреждения от происшествия.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000003\", \"ls\": \"40\", \"loff\": \"\", \"li_title\": \"Заключение\", \"li_descr\": \"Считаем ремонт по рыночным ценам и готовим заключение для суда.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000004\", \"ls\": \"50\", \"loff\": \"\", \"li_title\": \"Претензия и суд\", \"li_descr\": \"Добровольно УК обычно не платит: таких расходов нет в её бюджете. С заключением вы можете сами отправить претензию и подать иск. Если удобнее, это сделают наши юристы.\", \"li_img\": \"\", \"li_imgalt\": \"\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15092144,
+   "recordid": "$u",
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "input1": "1px",
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "bgcolor": "#F4F5F7",
+    "color2": "#B9BFCC",
+    "color3": "#14213D",
+    "blockbackground": "#F4F5F7",
+    "animationoff": "on",
+    "balign": "left",
+    "blocks": "3",
+    "bordersize": "0px",
+    "borderradius": "20px",
+    "borderradius_res_480": "20px",
+    "imgwidth": "40px",
+    "bgcolor2": "#F4F5F7",
+    "subtitle_fontsize": "24px",
+    "subtitle_fontsize_res_480": "24px",
+    "title_typo": "{\"fontfamily\":\"Unbounded\",\"fontweight\":\"400\",\"fontsize\":\"18px\",\"color\":\"#14213D\",\"lineheight\":\"1.3\"}",
+    "descr_typo": "{\"fontfamily\":\"Manrope\",\"fontweight\":\"400\",\"fontsize\":\"16px\",\"color\":\"#37425A\",\"lineheight\":\"1.5\"}",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "bbutton_styles": "{\"color\":\"#ffffff\",\"bgcolor\":\"#1f5bff\",\"size\":\"md\"}",
+    "title_tag": "h3",
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 15092144,
+   "projectid": 3181437,
+   "recordid": 553617198
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 15092144,
+   "projectid": 3181437,
+   "recordid": 413033463
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 15092144,
+   "recordid": 413033511,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 948,
+   "projectid": 3181437,
+   "afterid": 615916144
+  },
+  "as": "l"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$l",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "btitle": "Как мы ведём спор",
+    "list": "[{\"lid\": \"5100000000000\", \"ls\": \"10\", \"loff\": \"\", \"li_title\": \"Знакомство с делом\", \"li_descr\": \"Изучаем материалы и оцениваем перспективы.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000001\", \"ls\": \"20\", \"loff\": \"\", \"li_title\": \"Экспертиза\", \"li_descr\": \"Если она нужна, наш эксперт осматривает машину, квартиру, оборудование или груз.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000002\", \"ls\": \"30\", \"loff\": \"\", \"li_title\": \"Переговоры\", \"li_descr\": \"Предлагаем другой стороне решить спор до суда, готовим мировое соглашение.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000003\", \"ls\": \"40\", \"loff\": \"\", \"li_title\": \"Документы\", \"li_descr\": \"Составляем претензию и исковое заявление. Если ремонт по страховке сделали плохо, а страховая отказалась исправлять, помогаем обратиться к финансовому уполномоченному.\", \"li_img\": \"\", \"li_imgalt\": \"\"}, {\"lid\": \"5100000000004\", \"ls\": \"50\", \"loff\": \"\", \"li_title\": \"Суд\", \"li_descr\": \"Представляем вас по доверенности, приходить на заседания не нужно.\", \"li_img\": \"\", \"li_imgalt\": \"\"}]"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$l",
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "input1": "1px",
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "bgcolor": "#F4F5F7",
+    "color2": "#B9BFCC",
+    "color3": "#14213D",
+    "blockbackground": "#F4F5F7",
+    "animationoff": "on",
+    "balign": "left",
+    "blocks": "3",
+    "bordersize": "0px",
+    "borderradius": "20px",
+    "borderradius_res_480": "20px",
+    "imgwidth": "40px",
+    "bgcolor2": "#F4F5F7",
+    "subtitle_fontsize": "24px",
+    "subtitle_fontsize_res_480": "24px",
+    "title_typo": "{\"fontfamily\":\"Unbounded\",\"fontweight\":\"400\",\"fontsize\":\"18px\",\"color\":\"#14213D\",\"lineheight\":\"1.3\"}",
+    "descr_typo": "{\"fontfamily\":\"Manrope\",\"fontweight\":\"400\",\"fontsize\":\"16px\",\"color\":\"#37425A\",\"lineheight\":\"1.5\"}",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "bbutton_styles": "{\"color\":\"#ffffff\",\"bgcolor\":\"#1f5bff\",\"size\":\"md\"}",
+    "title_tag": "h3",
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": 615916144
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38446732,
+   "projectid": 3181437,
+   "recordid": 621394878
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38446732,
+   "projectid": 3181437,
+   "recordid": 621394881
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38146041,
+   "projectid": 3181437,
+   "recordid": 616398395
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38146041,
+   "projectid": 3181437,
+   "recordid": 616398398
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38446758,
+   "projectid": 3181437,
+   "recordid": 621395474
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38446758,
+   "projectid": 3181437,
+   "recordid": 621395477
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": 615916148
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": 615916151
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6351401701,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "b_6351401701_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6351401701,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "b_6351401701_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 15092144,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446732,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38146041,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446758,
+   "projectid": 3181437
+  }
+ }
+]

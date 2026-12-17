@@ -181,6 +181,21 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "list_texts":  # заменить тексты карточек в list, иконки и прочее сохранить
+                    a = op["args"]
+                    base = {k: a[k] for k in ("pageid", "recordid", "projectid")}
+                    cur = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])["record"]
+                    lst = json.loads(cur[a.get("field", "list")])
+                    if len(lst) != len(a["items"]):
+                        raise RuntimeError(f"в блоке {len(lst)} карточек, в пачке {len(a['items'])}")
+                    for it, new in zip(lst, a["items"]):
+                        for k, v in new.items():
+                            if k not in it:
+                                raise RuntimeError(f"нет поля {k} в карточке")
+                            it[k] = v
+                    fields = {a.get("field", "list"): json.dumps(lst, ensure_ascii=False)}
+                    fields.update(a.get("also", {}))
+                    res = c.call("update_record", dict(base, tab="content", fields=fields))
                 elif op["tool"] == "find_alias":  # найти на странице Alias на оригинал -> $as
                     a = op["args"]
                     cur = c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]})

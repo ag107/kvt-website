@@ -181,6 +181,14 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "find_alias":  # найти на странице Alias на оригинал -> $as
+                    a = op["args"]
+                    cur = c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]})
+                    recs = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
+                    hit = [r for r in recs if str(r.get("aliasrecord")) == str(a["aliasrecord"])]
+                    if len(hit) != 1:
+                        raise RuntimeError(f"Alias на {a['aliasrecord']} на странице {a['pageid']}: найдено {len(hit)}")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]["recordid"]})}]}
                 elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
                     a = op["args"]
                     cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})
@@ -252,12 +260,13 @@ def main():
                 sys.exit(1)
             if op.get("as"):
                 import re
-                m = re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'(\d{9,})', txt)
+                m = (re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'"?postuid"?\s*[:=]\s*"?([A-Za-z0-9]{6,})', txt)
+                     or re.search(r'(\d{9,})', txt))
                 if not m:
                     print(f"{i}/{len(ops)} {op['tool']} нет recordid в ответе: {txt[:200]}")
                     print("Стоп. Лог:", save("run_log.json", log))
                     sys.exit(1)
-                ids[op["as"]] = int(m.group(1))
+                ids[op["as"]] = int(m.group(1)) if m.group(1).isdigit() else m.group(1)
                 log[-1]["recordid"] = ids[op["as"]]
                 print("    новый блок", op["as"], "=", ids[op["as"]])
             if op.get("show"):

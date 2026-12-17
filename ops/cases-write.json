@@ -1,0 +1,359 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6476652301,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bdescr": "Примеры выполненных экспертиз и судебной практики"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6476652301,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bdescr_typo": "{\"color\": \"#FFFFFF\", \"fontfamily\": \"Manrope\", \"fontsize\": \"17px\", \"fontsize_res_480\": \"16px\", \"lineheight\": \"1.55\", \"marginbottom\": \"0px\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 15092144,
+   "projectid": 3181437,
+   "recordid": 966116121
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "recordid": 967068736
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "aliasrecord": 764098206
+  },
+  "as": "old0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "recordid": "$old0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 20957441,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$old0"
+  },
+  "as": "new0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 20957441,
+   "recordid": "$new0",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6476652301"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 20957441,
+   "recordid": "$new0",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "6476652301",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "recordid": 967067251
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "aliasrecord": 764098206
+  },
+  "as": "old1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "recordid": "$old1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21331957,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$old1"
+  },
+  "as": "new1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21331957,
+   "recordid": "$new1",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6476652301"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 21331957,
+   "recordid": "$new1",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "6476652301",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "recordid": 967070831
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "aliasrecord": 764098206
+  },
+  "as": "old2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "recordid": "$old2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21353582,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$old2"
+  },
+  "as": "new2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21353582,
+   "recordid": "$new2",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6476652301"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 21353582,
+   "recordid": "$new2",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "6476652301",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "recordid": 1309354741
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "aliasrecord": 764098206
+  },
+  "as": "old3"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "recordid": "$old3"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117754,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$old3"
+  },
+  "as": "new3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117754,
+   "recordid": "$new3",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6476652301"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 38117754,
+   "recordid": "$new3",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "6476652301",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 20799704,
+   "projectid": 3181437,
+   "recordid": 1649674191
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 20799704,
+   "projectid": 3181437,
+   "aliasrecord": 764098206
+  },
+  "as": "old4"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 20799704,
+   "projectid": 3181437,
+   "recordid": "$old4"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 20799704,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$old4"
+  },
+  "as": "new4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 20799704,
+   "recordid": "$new4",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6476652301"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 20799704,
+   "recordid": "$new4",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "6476652301",
+  "show": true
+ },
+ {
+  "tool": "feeds_get_post",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "i47hfhanb1"
+  },
+  "save": "case_post_lexus.json"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "tool": "update_project_redirects_301",
+  "args": {
+   "projectid": 3181437,
+   "data": [
+    {
+     "url_from": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-chertanovo-centralnoe-yuao-moskvy",
+     "url_to": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-chertanovo-centralnoe"
+    },
+    {
+     "url_from": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-veshnyaki-vao-moskvy",
+     "url_to": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-veshnyaki"
+    },
+    {
+     "url_from": "/index.php",
+     "url_to": "/"
+    },
+    {
+     "url_from": "/ekspertiza-remonta-v-avtoservise",
+     "url_to": "/ekspertiza-remonta-avtomobilya"
+    },
+    {
+     "url_from": "/all-services",
+     "url_to": "/services"
+    },
+    {
+     "url_from": "/ocenka-nedvizhimosti",
+     "url_to": "/"
+    },
+    {
+     "url_from": "/kompleksnye-resheniya-po-vozmeshcheniyu-ushcherba",
+     "url_to": "/"
+    },
+    {
+     "url_from": "/services/ehkspertiza-nekachestvennogo-remonta-avtomobilya",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta"
+    },
+    {
+     "url_from": "/tproduct/1-982300039481-ekspertiza-lkp-avtomobilya",
+     "url_to": "/services/ekspertiza-lkp-avtomobilya"
+    },
+    {
+     "url_from": "/tproduct/1-327411085321-ekspertiza-rulevoi-reiki",
+     "url_to": "/services/ekspertiza-rulevoy-reyki"
+    },
+    {
+     "url_from": "/tproduct/1-998804590991-ekspertiza-traktora",
+     "url_to": "/services/ekspertiza-traktora"
+    },
+    {
+     "url_from": "/tproduct/1-776686130551-ekspertiza-selskohozyaistvennoi-tehniki",
+     "url_to": "/services/ekspertiza-selskohozyaystvennoy-tehniki"
+    },
+    {
+     "url_from": "/tproduct/1-527322125971-ekspertiza-kvadrotsikla",
+     "url_to": "/services/ekspertiza-kvadrocikla"
+    },
+    {
+     "url_from": "/offers/expertiza-posle-dtp-econom",
+     "url_to": "/prices"
+    },
+    {
+     "url_from": "/ocenka-imushchestva",
+     "url_to": "/nezavisimaya-ocenka"
+    },
+    {
+     "url_from": "/spory-s-uchastnikami-dtp",
+     "url_to": "/avtoyuristy"
+    },
+    {
+     "url_from": "/ekspertiza-remonta-avtomobilya",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-remonta"
+    },
+    {
+     "url_from": "/ocenochnaya-ekspertiza",
+     "url_to": "/nezavisimaya-ocenka"
+    },
+    {
+     "url_from": "/nezavisimaya-ekspertiza-avtomobilya-v-rajone-nagatino-yuao-moskvy",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp"
+    },
+    {
+     "url_from": "/vzyskanie-ushcherba",
+     "url_to": "/avtoyuristy"
+    },
+    {
+     "url_from": "/contact/nezavisimaya-ekspertiza-avtomobilya-v-rajone-marfino-svao",
+     "url_to": "/services/nezavisimaya-ekspertiza-avtomobilya-posle-dtp"
+    }
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "get_redirect_301s",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "redirects_after_restore.json"
+ }
+]

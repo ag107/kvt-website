@@ -1,0 +1,336 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "tplid": 544,
+   "projectid": 3181437,
+   "afterid": 6351401701
+  },
+  "as": "law"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$law",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "title": "Игорь Озеров",
+    "descr": "Юрист КВ-Техно",
+    "text": "Ведёт споры о возмещении ущерба: претензии, иски, представительство в суде. 24 года практики.<br /><br /><a href=\"/avtoyuristy\">Юристы</a>",
+    "img": "https://static.tildacdn.com/tild6661-3961-4333-b932-643764313365/sudebni-urist-igor-o.jpg",
+    "img_alt": "Игорь Озеров"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$law",
+   "projectid": 3181437,
+   "tab": "settings",
+   "fields": {
+    "margintop": "60px",
+    "marginbottom": "90px",
+    "color": "#ff6e4e",
+    "align": "left",
+    "blockbackground": "#F4F5F7",
+    "columns": "5",
+    "valign": "middle",
+    "columns2": "6",
+    "prefix2": "1",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "descr_typo": "{\"styleid\":\"PnecGFutQQxx\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}",
+    "img_borderradius": "20px",
+    "heightpx": "4px",
+    "widthpx": "50px",
+    "img_borderradius_res_480": "20px",
+    "checkbox1": "on",
+    "margintop_res_480": "40px",
+    "marginbottom_res_480": "60px"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": "$law",
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "expect": "Озеров",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 605564677
+  },
+  "as": "oz0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$oz0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$oz0"
+  },
+  "as": "nl0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$nl0",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 613553354
+  },
+  "as": "sp0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$sp0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$sp0"
+  },
+  "as": "ne0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "recordid": "$ne0",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 605564677
+  },
+  "as": "oz1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$oz1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$oz1"
+  },
+  "as": "nl1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$nl1",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 613553354
+  },
+  "as": "sp1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$sp1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$sp1"
+  },
+  "as": "ne1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "recordid": "$ne1",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 605564677
+  },
+  "as": "oz2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$oz2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$oz2"
+  },
+  "as": "nl2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$nl2",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$law"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 613553354
+  },
+  "as": "sp2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$sp2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "tplid": 121,
+   "projectid": 3181437,
+   "afterid": "$sp2"
+  },
+  "as": "ne2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "recordid": "$ne2",
+   "projectid": 3181437,
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6351401701"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ }
+]

@@ -155,7 +155,7 @@ def main():
             if isinstance(v, list):
                 return [sub(x) for x in v]
             if isinstance(v, dict):
-                return {k: sub(x) for k, x in v.items()}
+                return {k: (str(sub(x)) if k == "aliasrecord" else sub(x)) for k, x in v.items()}
             return v
 
         def patch(a):

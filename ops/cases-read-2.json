@@ -1,0 +1,27 @@
+[
+ {
+  "tool": "feeds_get_posts",
+  "args": {
+   "projectid": 3181437,
+   "feeduid": "201696362491"
+  },
+  "save": "cases_posts.json"
+ },
+ {
+  "tool": "get_redirect_301s",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "redirects_now.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 6671136701,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "alias_content.json"
+ }
+]

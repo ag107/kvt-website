@@ -38,6 +38,7 @@ STYLE = re.compile(r'<style[^>]*>(.*?)</style>', re.S | re.I)
 EXTJS = re.compile(r'<script[^>]+src="([^"]+)"', re.I)
 EXTCSS = re.compile(r'<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"|<link[^>]+href="([^"]+\.css[^"]*)"', re.I)
 TITLE = re.compile(r'<title>(.*?)</title>', re.S | re.I)
+IMG = re.compile(r'(?:data-original|src|data-img-zoom-url|data-content-cover-bg)="(https://[^"]+\.(?:jpe?g|png|webp|svg|gif))"', re.I)
 DESC = re.compile(r'<meta\s+name="description"\s+content="([^"]*)"', re.I)
 
 BR = re.compile(r'<br\s*/?>|</(p|div|li|h[1-6]|tr|td)>', re.I)
@@ -84,7 +85,7 @@ def parse(txt):
             "pad": {k: int(v) for k, v in pad},
             "h": [clean(h)[:120] for _, h in HN.findall(seg)][:6],
             "text": text if FULL else text[:400], "rub": text.count('₽'),
-            **({"lines": clean_lines(noscript)} if FULL else {}),
+            **({"lines": clean_lines(noscript), "imgs": sorted(set(IMG.findall(seg)))[:40]} if FULL else {}),
             "links": sorted(links)[:40], "anchors": sorted(anchors)[:20],
         })
     head_title = TITLE.search(txt); d = DESC.search(txt)
@@ -104,7 +105,7 @@ def parse(txt):
 
 ARGS = sys.argv[1:]
 FULL = "--full" in ARGS
-ONLY = ARGS[ARGS.index("--page") + 1] if "--page" in ARGS else None
+ONLY = ARGS[ARGS.index("--page") + 1].split(",") if "--page" in ARGS else None
 pages = []
 with open(PAGES_CSV, encoding='utf-8') as f:
     for r in csv.DictReader(f, delimiter=';'):
@@ -112,7 +113,7 @@ with open(PAGES_CSV, encoding='utf-8') as f:
             continue
         pid = int(r['pageid']); alias = (r.get('alias') or '').strip()
         path = '/' if pid == 19013450 else ('/' + alias if alias else '/page%s.html' % pid)
-        if ONLY and path != ONLY: continue
+        if ONLY and path not in ONLY: continue
         pages.append({"pageid": pid, "url": path, "folder": r.get('folder', '')})
 
 def fetch(p):
@@ -132,10 +133,11 @@ with ThreadPoolExecutor(max_workers=8) as ex:
     recs = list(ex.map(fetch, pages))
 
 if ONLY:
-    name = "page_" + (ONLY.strip("/").replace("/", "_") or "home") + ".json"
-    with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
-        json.dump(recs, fh, ensure_ascii=False, indent=1)
-    print(name + ":", len(recs), "стр.,", sum(len(r.get('blocks', [])) for r in recs), "блоков")
+    for rec in recs:
+        name = "page_" + (rec['url'].strip("/").replace("/", "_") or "home") + ".json"
+        with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
+            json.dump([rec], fh, ensure_ascii=False, indent=1)
+        print(name + ":", len(rec.get('blocks', [])), "блоков")
     sys.exit(0)
 for fn in os.listdir(OUT):
     if fn.startswith('part-'): os.remove(os.path.join(OUT, fn))

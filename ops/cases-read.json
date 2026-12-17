@@ -1,0 +1,46 @@
+[
+ {
+  "tool": "feeds_get_feeds",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "feeds.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6476652301,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "cases_orig_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6476652301,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "cases_orig_settings.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  },
+  "save": "recs_67221911.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 15041762,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "recs_kia.json"
+ }
+]

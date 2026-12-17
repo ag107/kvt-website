@@ -127,9 +127,13 @@ def fetch(p):
     if code == 200 and os.path.exists(out):
         with open(out, encoding='utf-8', errors='replace') as fh:
             rec.update(parse(fh.read()))
+    if code == 200 and not rec.get('blocks') and p.get('_try', 0) < 3:  # защита от ботов отдала заглушку
+        import time; time.sleep(5)
+        return fetch(dict(p, _try=p.get('_try', 0) + 1))
+    rec.pop('_try', None)
     return rec
 
-with ThreadPoolExecutor(max_workers=8) as ex:
+with ThreadPoolExecutor(max_workers=1 if ONLY else 8) as ex:
     recs = list(ex.map(fetch, pages))
 
 if ONLY:

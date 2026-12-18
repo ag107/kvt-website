@@ -1,0 +1,663 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": 965465231
+  },
+  "as": "h"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$h",
+   "tab": "content",
+   "fields": {
+    "title": "Частые вопросы",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$h",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "40px",
+    "align": "left",
+    "blockbackground": "#FFFFFF",
+    "columns": "8",
+    "animationoff": "on",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\":\"vLEXyJZ5x3df\"}",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "24px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$h",
+   "only_field": "rec_anchor",
+   "rec_anchor": "faq",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$h"
+  },
+  "as": "q1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q1",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Забираю машину после ремонта по ОСАГО. Можете приехать на приёмку?</h3><p>Да. Позвоните или оставьте заявку в чате. Эксперт приедет на приёмку и проверит весь перечень работ, а не только то, что видно снаружи. Выезд по области и в регионы — по договорённости.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q1",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q1",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q1"
+  },
+  "as": "q2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q2",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Что написать в акте приёмки, если ремонт сделан плохо?</h3><p>Не подписывайте акт «без претензий». Напишите: «Так как я не являюсь специалистом по автомобильному ремонту, для проведения экспертизы качества выполненных работ буду вынужден привлечь независимую экспертную организацию».</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q2",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q2",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q2"
+  },
+  "as": "q3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q3",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Подписал акт, что претензий нет, а недостатки нашлись позже. Как быть?</h3><p>Экспертизу можно провести и после подписания акта. Закон на стороне потребителя: вы не обязаны разбираться в ремонте, чтобы принять машину (п. 3 ст. 720 ГК РФ).</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q3",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q3",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q3"
+  },
+  "as": "q4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q4",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>После ремонта появились зазоры. Что делать?</h3><p>Небольшое расхождение в зазорах — норма: у них есть допуски, а вернуть машину в заводское состояние после ремонта почти невозможно.</p><ul><li>Расхождение 2–3 мм → покажите недостатки сервису. Обычно он соглашается отрегулировать съёмные детали.</li><li>Сервис отказывается → возможно, нарушена технология и ремонт нужно переделать. Покажите машину нашему эксперту, он предложит варианты.</li></ul><p>Зазоры эксперт измеряет и сравнивает с допусками, обычно этого достаточно. Проверка геометрии кузова на стапеле нужна редко: это отдельная дорогая процедура, в стоимость экспертизы она не входит.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q4",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q4",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q4"
+  },
+  "as": "q5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q5",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Разнотон краски. Можно сделать экспертизу?</h3><p>Да, но сначала учтите: люди по-разному видят оттенки. На машине старше пяти лет цвет выгорает, на лаке появляется «паутина», и новая деталь рядом со старой кажется другой. Со временем разница обычно выравнивается.</p><ul><li>Прошло полгода, а цвет не выровнялся → закажите экспертизу. Эксперт проверит цвет спектрофотометром, с заключением можно требовать исправить работу.</li><li>Явно не попали в цвет → деталь нужно перекрасить целиком. Запишитесь на осмотр.</li></ul><p><a href=\"/services/ekspertiza-lkp-avtomobilya\">Экспертиза лакокрасочного покрытия</a></p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q5",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q5",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q5"
+  },
+  "as": "q6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q6",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Страховая плохо отремонтировала машину по ОСАГО. Сделаете экспертизу?</h3><p>Да, это одно из наших основных направлений. Эксперты включены в государственный реестр Минюста по Положению Банка России № 433-П от 19.09.2014. С заключением идут к страховой или в суд.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q6",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q6",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q6"
+  },
+  "as": "q7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q7",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Дилер отказал в гарантийном ремонте. Что делать?</h3><p>Закажите экспертизу: эксперт проверит, обоснован ли отказ. Если случай гарантийный, с заключением можно требовать ремонт по гарантии — самостоятельно или с помощью нашего юриста.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q7",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q7",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q7"
+  },
+  "as": "q8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q8",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Сколько времени занимает экспертиза?</h3><p>7–10 рабочих дней.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q8",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q8",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q8"
+  },
+  "as": "q9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q9",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Эксперт сам разберёт узел?</h3><p>Нет. Эксперт сам снимает только легкосъёмные накладки, без инструмента — так требует методика Минюста. Если нужно разобрать узел, это делает сервис: обычно не тот, где ремонтировали, а другой, независимый, с оборудованием и специалистами. Его работы оплачиваются отдельно.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q9",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q9",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q9"
+  },
+  "as": "q10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q10",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Какие документы нужны?</h3><p>Заказ-наряды, чеки на детали, фото и видео неисправности и её описание — всё, что есть.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q10",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q10",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q10"
+  },
+  "as": "q11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q11",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Примут ли заключение в суде?</h3><p>Да, мы даём гарантию приёма заключения в суде. Заключение подписывает эксперт-техник из государственного реестра № 4126.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q11",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q11",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$q11",
+   "tab": "content"
+  },
+  "expect": "4126",
+  "show": true
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": 7014484901,
+   "tab": "content",
+   "replace": [
+    [
+     "text",
+     "#rec965465231",
+     "#faq"
+    ]
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": 965465231
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

@@ -1,27 +1,21 @@
 [
  {
-  "tool": "feeds_get_posts",
-  "args": {
-   "projectid": 3181437,
-   "feeduid": "201696362491"
-  },
-  "save": "cases_posts.json"
- },
- {
-  "tool": "get_redirect_301s",
-  "args": {
-   "projectid": 3181437
-  },
-  "save": "redirects_now.json"
- },
- {
   "tool": "edit_record",
   "args": {
-   "pageid": 67221911,
-   "recordid": 6671136701,
+   "pageid": 429078809,
+   "recordid": 6476652301,
    "projectid": 3181437,
-   "tab": "content"
+   "tab": "settings"
   },
-  "save": "alias_content.json"
+  "save": "cases_orig_settings.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "pageid": 429078809,
+   "recordid": 6476652301,
+   "projectid": 3181437
+  },
+  "save": "html_6476652301.json"
  }
 ]

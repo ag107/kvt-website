@@ -1,0 +1,33 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 7018631101,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "0"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 7018631101,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "expect": "\"prefix\":\"0\"",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

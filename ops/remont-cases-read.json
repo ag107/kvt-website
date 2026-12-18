@@ -1,0 +1,46 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6623925001,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "b_6623925001_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 6623925001,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "b_6623925001_settings.json"
+ },
+ {
+  "tool": "upload_image",
+  "args": {
+   "projectid": 3181437,
+   "images": [
+    {
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/umbrella-kv.svg"
+    },
+    {
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/seal-warning-kv.svg"
+    },
+    {
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/garage-kv.svg"
+    },
+    {
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/gas-can-kv.svg"
+    },
+    {
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/warning-circle-kv.svg"
+    }
+   ]
+  },
+  "save": "upload_cases_icons.json"
+ }
+]

@@ -15,8 +15,8 @@
    "replace": [
     [
      "bdescr_typo",
-     "\"marginbottom\":\"0px\"",
-     "\"marginbottom\":\"40px\""
+     "\"marginbottom\": \"0px\"",
+     "\"marginbottom\": \"40px\""
     ]
    ]
   },

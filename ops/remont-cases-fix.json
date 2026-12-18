@@ -1,0 +1,43 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 7014484901,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "0",
+    "columns": "12"
+   }
+  },
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67221911,
+   "recordid": 7014484901,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "expect": "\"prefix\":\"0\"",
+  "show": true
+ },
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-cards-white-rows",
+   "css": "/* kv-cards-white-rows · 844 на якоре kv-cards-white: между рядами карточек 24 px вместо ~90 (18.12) */\na[name=\"kv-cards-white\"] + .t-rec .t844__separator { height: 0 !important; margin: 0 !important; }\n@media screen and (min-width: 961px) {\n  a[name=\"kv-cards-white\"] + .t-rec .t844__col { margin-bottom: 24px !important; }\n}"
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

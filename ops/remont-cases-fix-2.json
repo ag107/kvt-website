@@ -1,0 +1,18 @@
+[
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-cards-white-rows-2",
+   "css": "/* kv-cards-white-rows-2 · 844 на якоре kv-cards-white: ряды через row-gap 24 px. Зазор давал margin-top карточек\n   со 2-го ряда (Tilda, ~90 px); заменяет kv-cards-white-rows (18.12) */\n@media screen and (min-width: 961px) {\n  a[name=\"kv-cards-white\"] + .t-rec .t844__container { row-gap: 24px; }\n  a[name=\"kv-cards-white\"] + .t-rec .t844__col { margin-top: 0 !important; margin-bottom: 0 !important; }\n}"
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

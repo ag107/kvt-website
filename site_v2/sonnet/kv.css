@@ -1122,8 +1122,9 @@ a[name="kv-faq-open"] + .t-rec { margin-bottom: 12px; }
   a[name="kv-faq-open"] + .t-rec .t-text { width: 100%; max-width: 66.6667%; }
 }
 
-/* kv-cards-white-rows · 844 на якоре kv-cards-white: между рядами карточек 24 px вместо ~90 (18.12) */
-a[name="kv-cards-white"] + .t-rec .t844__separator { height: 0 !important; margin: 0 !important; }
+/* kv-cards-white-rows-2 · 844 на якоре kv-cards-white: ряды через row-gap 24 px. Зазор давал margin-top карточек
+   со 2-го ряда (Tilda, ~90 px); заменяет kv-cards-white-rows (18.12) */
 @media screen and (min-width: 961px) {
-  a[name="kv-cards-white"] + .t-rec .t844__col { margin-bottom: 24px !important; }
+  a[name="kv-cards-white"] + .t-rec .t844__container { row-gap: 24px; }
+  a[name="kv-cards-white"] + .t-rec .t844__col { margin-top: 0 !important; margin-bottom: 0 !important; }
 }

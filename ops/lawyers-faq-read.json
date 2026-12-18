@@ -1,0 +1,26 @@
+[
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  },
+  "save": "recs_38117774.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  },
+  "save": "recs_38117786.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  },
+  "save": "recs_38121450.json"
+ }
+]

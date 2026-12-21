@@ -9,6 +9,7 @@
   python3 scripts/tilda-mcp.py run <ops.json>       # пачка вызовов по порядку, стоп на первой ошибке
 
 ops.json: [{"tool": "...", "args": {...}, "save": "имя.json"?}, ...]
+  tool "head_remove_rules": args projectid, prefix, expect_min — убирает из head проекта CSS-правила с селектором от prefix (и пустые @media); копии head_before/after.json
   tool "css_remove": args projectid, start, until — вырезает из CSS проекта текст от start до until (until остаётся); иначе стоп
   tool "patch": args pageid, recordid, projectid, tab, set {поле: значение}, replace [[поле, было, стало]] — читает блок и пишет только при точном совпадении
 Итог — одна строка на вызов; полные ответы — в site_v2/sonnet/data/tilda/.
@@ -233,6 +234,26 @@ def main():
                         data = [{"url_from": x["url_from"], "url_to": x["url_to"]} for x in lst] + new
                         res = c.call("update_project_redirects_301", {"projectid": a["projectid"], "data": data})
                         print(f"    добавлено {len(new)}, всего {len(data)}")
+                elif op["tool"] == "head_remove_rules":  # убрать из head проекта CSS-правила, чей селектор начинается с prefix
+                    import re as _re
+                    a = sub(op["args"])
+                    cur = c.call("get_head_code", {"projectid": a["projectid"]})
+                    save("head_before.json", cur)
+                    raw = " ".join(x.get("text", "") for x in cur.get("content", []))
+                    try:
+                        d = json.loads(raw)
+                        head = next(v for v in (d.get(k) or (d.get("project") or {}).get(k) for k in ("headcode", "project_headcode", "code", "head")) if isinstance(v, str))
+                    except Exception:
+                        raise RuntimeError("не понял ответ get_head_code — ничего не записал, ответ в head_before.json")
+                    pat = _re.compile(_re.escape(a["prefix"]) + r"[^{}]*\{[^{}]*\}")
+                    n = len(pat.findall(head))
+                    if n < a.get("expect_min", 1):
+                        raise RuntimeError(f"нашёл правил: {n}, ждал не меньше {a.get('expect_min', 1)} — ничего не записал")
+                    new_head = pat.sub("", head)
+                    new_head = _re.sub(r"@media[^{}]*\{\s*\}", "", new_head)
+                    save("head_after.json", {"removed": n, "len_before": len(head), "len_after": len(new_head), "headcode": new_head})
+                    res = c.call("update_project_head_code", {"projectid": a["projectid"], "headcode": new_head})
+                    res = {"content": [{"type": "text", "text": f"убрано правил: {n}, head {len(head)} → {len(new_head)} знаков"}]}
                 elif op["tool"] == "css_remove":  # вырезать из custom.css кусок от start до until (until остаётся)
                     a = sub(op["args"])
                     cur = c.call("get_project_css_code", {"projectid": a["projectid"]})

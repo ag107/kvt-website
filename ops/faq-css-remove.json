@@ -1,0 +1,53 @@
+[
+ {
+  "tool": "head_remove_rules",
+  "args": {
+   "projectid": 3181437,
+   "prefix": "a[name=\"kv-faq-open\"]",
+   "expect_min": 10
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

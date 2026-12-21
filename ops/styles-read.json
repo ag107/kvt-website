@@ -1,0 +1,19 @@
+[
+ {
+  "tool": "get_project_settings",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "project_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 879504988,
+   "tab": "content"
+  },
+  "save": "b758_content.json"
+ }
+]

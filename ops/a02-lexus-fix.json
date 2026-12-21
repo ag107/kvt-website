@@ -1,0 +1,41 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 887635780,
+   "tab": "content",
+   "fields": {
+    "text": "Страховая выплатила за&nbsp;Lexus IS&nbsp;101&nbsp;900&nbsp;₽. Наш эксперт посчитал ремонт по&nbsp;ОСАГО в&nbsp;210&nbsp;200&nbsp;₽. По&nbsp;претензии страховая отказалась доплачивать, и&nbsp;юристы подготовили обращение к&nbsp;финансовому уполномоченному. Он&nbsp;согласился с&nbsp;доводами из&nbsp;нашего заключения и&nbsp;взыскал со&nbsp;страховой ещё <strong>85&nbsp;300&nbsp;₽</strong>."
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "settings"
+  },
+  "save": "cover3532_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "content"
+  },
+  "save": "cover3532_content.json"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "recordid": 6441750201,
+   "tab": "content"
+  },
+  "save": "dtp_slider_content.json",
+  "expect": "\u043b\u0438\u043d\u0435\u0439\u043a\u043e\u0439"
+ }
+]

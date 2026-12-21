@@ -190,10 +190,11 @@ def main():
                     import re as _re
                     CYR = _re.compile(r"[А-Яа-яЁё]")
                     SKIP = ("link", "url", "img", "alt", "typo", "style", "tag", "anchor", "color", "code", "css", "html")
+                    SKIPK = set(a.get("skip_keys", []))
                     def tp(v):
                         return to_entities(typograf(v))
                     def fix_val(k, v):
-                        if not isinstance(v, str) or not CYR.search(v) or any(s in k.lower() for s in SKIP) or "{{" in v:
+                        if not isinstance(v, str) or not CYR.search(v) or k in SKIPK or any(s in k.lower() for s in SKIP) or "{{" in v:
                             return v
                         if v.lstrip().startswith("[{"):
                             try:

@@ -1,0 +1,137 @@
+[
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441363809,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441994409,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 14999744,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "page_typograf",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 19013450,
+   "write": true,
+   "skip_keys": [
+    "btitle",
+    "buttontitle",
+    "formmsgsuccess"
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441363809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441994409
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 14999744
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 19013450
+  }
+ },
+ {
+  "tool": "feeds_get_feed_templates",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "cases_feed_templates.json"
+ },
+ {
+  "tool": "feeds_get_feed_pages",
+  "args": {
+   "projectid": 3181437,
+   "feeduid": "201696362491"
+  },
+  "save": "cases_feed_pages.json"
+ }
+]

@@ -25,5 +25,14 @@
    "projectid": 3181437
   },
   "save": "faq_v1_615980455.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "pageid": 38117774,
+   "recordid": 6705744301,
+   "projectid": 3181437
+  },
+  "save": "seo_6705744301.json"
  }
 ]

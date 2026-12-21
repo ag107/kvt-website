@@ -1,0 +1,9 @@
+[
+ {
+  "tool": "get_project_settings",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "project_settings.json"
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 879228325,
+   "tab": "settings"
+  },
+  "save": "b474_settings.json"
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 879228325,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 879228325,
+   "tab": "settings",
+   "set": {
+    "align": "left"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835
+  }
+ }
+]

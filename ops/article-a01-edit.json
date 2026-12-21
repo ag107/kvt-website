@@ -155,8 +155,7 @@
   "tool": "card_img",
   "args": {
    "projectid": 3181437,
-   "url": "https://static.tildacdn.com/tila3734-3733-4564-b732-346666353230/IMG_0021.jpg",
-   "alt": "Эксперт КВ-Техно составляет акт осмотра машины в сервисе",
+   "alt": "Акт осмотра и расчёт эксперта на капоте машины",
    "targets": [
     [
      429078809,
@@ -172,8 +171,14 @@
      38121450,
      7112217801,
      "Страховая насчитала мало"
+    ],
+    [
+     15162056,
+     7112218401,
+     "Страховая насчитала мало"
     ]
-   ]
+   ],
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/IMG_0032.jpg"
   }
  },
  {
@@ -213,6 +218,42 @@
    "tab": "settings",
    "set": {
     "title_tag": "h1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "recordid": 7112217501,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "recordid": 7112217801,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056,
+   "recordid": 7112218401,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
    }
   }
  },

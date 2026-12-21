@@ -11,14 +11,12 @@
    "recordid": 6364772001,
    "items": [
     {
-     "Страховая": "Страховая",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
-     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+     "li_subtitle": "Страховая",
+     "li_title": "<a href=\"/blog/malo-vyplatili-po-osago\">Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать</a>"
     },
     {
-     "Страховая": "Виновник",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
-     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+     "li_subtitle": "Виновник",
+     "li_title": "<a href=\"/blog/dtp-bez-osago-u-vinovnika\">ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб</a>"
     }
    ]
   }
@@ -44,14 +42,12 @@
    "beforeid": "$h38117774",
    "items": [
     {
-     "Страховая": "Виновник",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
-     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+     "li_subtitle": "Виновник",
+     "li_title": "<a href=\"/blog/dtp-bez-osago-u-vinovnika\">ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб</a>"
     },
     {
-     "Страховая": "Страховая",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
-     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+     "li_subtitle": "Страховая",
+     "li_title": "<a href=\"/blog/malo-vyplatili-po-osago\">Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать</a>"
     }
    ]
   }
@@ -77,14 +73,12 @@
    "beforeid": "$h38121450",
    "items": [
     {
-     "Страховая": "Страховая",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
-     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+     "li_subtitle": "Страховая",
+     "li_title": "<a href=\"/blog/malo-vyplatili-po-osago\">Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать</a>"
     },
     {
-     "Страховая": "Виновник",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
-     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+     "li_subtitle": "Виновник",
+     "li_title": "<a href=\"/blog/dtp-bez-osago-u-vinovnika\">ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб</a>"
     }
    ]
   }
@@ -101,20 +95,27 @@
    "beforeid": 540933415,
    "items": [
     {
-     "Страховая": "Виновник",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
-     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+     "li_subtitle": "Виновник",
+     "li_title": "<a href=\"/blog/dtp-bez-osago-u-vinovnika\">ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб</a>"
     },
     {
-     "Страховая": "Страховая",
-     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
-     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+     "li_subtitle": "Страховая",
+     "li_title": "<a href=\"/blog/malo-vyplatili-po-osago\">Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать</a>"
     }
    ],
    "content": {
     "title": "Статьи"
    }
   }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056,
+   "recordid": 540933415
+  },
+  "expect": "y"
  },
  {
   "tool": "publish_page",

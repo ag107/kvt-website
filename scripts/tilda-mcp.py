@@ -245,6 +245,8 @@ def main():
                     items = []
                     for m in a["items"]:
                         it = _cp.deepcopy(tmpl)
+                        if set(m) <= set(tmpl):  # поля карточки напрямую
+                            it.update(m); it.pop("lid", None); items.append(it); continue
                         hit = set()
                         nz = lambda x: " ".join(x.replace("&nbsp;", " ").replace("\u00a0", " ").split())
                         for k, v in it.items():

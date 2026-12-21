@@ -1,0 +1,458 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": 6940944501
+  },
+  "as": "p0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p0",
+   "tab": "content",
+   "fields": {
+    "title": "Сколько стоит независимая экспертиза после ДТП?",
+    "text": "<p>В КВ-Техно — 12 000 ₽ для частных клиентов на легковой: это цена со скидкой 20 %, полная — 15 000 ₽. Платите в две части: 6 000 ₽ при выезде и осмотре и 6 000 ₽ при выдаче заключения. Два заключения — по ОСАГО и по рынку — 18 000 ₽. Заключение готово за 5 рабочих дней, выезд в пределах МКАД входит в цену.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p0",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": 6940944501
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": 6940945201
+  },
+  "as": "p1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p1",
+   "tab": "content",
+   "fields": {
+    "title": "Сколько стоит экспертиза автомобиля для суда?",
+    "text": "<p>Заключение о стоимости ремонта для иска — тоже 12 000 ₽ для частных клиентов, 15 000 ₽ для организаций. Даём гарантию приёма заключения в суде. Если экспертизу назначил суд, сумму назовёт менеджер: от 50 000 ₽, она зависит от вопросов суда.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p1",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": 6940945201
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": 6940946101
+  },
+  "as": "p2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p2",
+   "tab": "content",
+   "fields": {
+    "title": "Сколько стоит оценка автомобиля для суда?",
+    "text": "<p>По документам — 5 000 ₽, отчёт за 1–2 рабочих дня, одна оплата. С осмотром — 10 000 ₽: 5 000 ₽ при выезде и осмотре и 5 000 ₽ при выдаче отчёта.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p2",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": 6940946101
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": 6940947401
+  },
+  "as": "p3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p3",
+   "tab": "content",
+   "fields": {
+    "title": "Почему оплата в две части?",
+    "text": "<p>Первую часть платите при осмотре: эксперт приезжает, осматривает машину и считает ущерб. Вторую — когда получаете заключение. Всё сразу платить не нужно, и вы видите работу до полной оплаты. Ссылку на оплату пришлёт менеджер.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$p3",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": 6940947401
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103678701
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103679601
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103681001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103683001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103684301
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103685001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103686101
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103687401
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103688001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103690301
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103691201
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103692001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103693101
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103694501
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103695201
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103696601
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103698901
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103700001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103701001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103703001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103707701
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103710001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103712001
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103714001
+  },
+  "expect": "y"
+ }
+]

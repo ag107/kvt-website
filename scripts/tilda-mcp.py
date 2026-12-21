@@ -286,6 +286,14 @@ def main():
                                              "tab": "content", "fields": fields})
                     print(f"    карточек {len(items)} в блоке {rid}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
+                elif op["tool"] == "copy_fields":  # скопировать значения полей из одного блока в другой
+                    a = sub(op["args"])
+                    src = json.loads(c.call("edit_record", {"pageid": a["src_pageid"], "projectid": a["projectid"],
+                                                            "recordid": a["src_recordid"], "tab": a["tab"]})["content"][0]["text"])["record"]
+                    f = {k: src.get(k, "") for k in a["fields"]}
+                    print(f"    {f}")
+                    res = c.call("update_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"],
+                                                   "tab": a["tab"], "fields": f})
                 elif op["tool"] == "set_img":  # загрузить фото и записать ссылку в поле блока
                     a = sub(op["args"])
                     import re as _rx

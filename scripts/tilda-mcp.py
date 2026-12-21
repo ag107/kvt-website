@@ -286,6 +286,20 @@ def main():
                                              "tab": "content", "fields": fields})
                     print(f"    карточек {len(items)} в блоке {rid}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
+                elif op["tool"] == "set_img":  # загрузить фото и записать ссылку в поле блока
+                    a = sub(op["args"])
+                    import re as _rx
+                    up = c.call("upload_image", {"projectid": a["projectid"], "images": [{"image_url": a["image_url"]}]})
+                    utxt = " ".join(x.get("text", "") for x in up.get("content", [])).replace("\\/", "/")
+                    m = _rx.search(r"https://static\.tildacdn\.com/[^\"\s\\]+", utxt)
+                    if not m:
+                        raise RuntimeError(f"upload_image без ссылки: {utxt[:200]}")
+                    print(f"    фото: {m.group(0)}")
+                    f = {a.get("field", "img"): m.group(0)}
+                    if a.get("alt"):
+                        f[a.get("alt_field", "img_alt")] = a["alt"]
+                    res = c.call("update_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"],
+                                                   "tab": "content", "fields": f})
                 elif op["tool"] == "card_img":  # загрузить фото и поставить в карточки, где li_title содержит match
                     a = sub(op["args"])
                     import re as _rx

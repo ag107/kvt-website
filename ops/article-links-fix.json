@@ -1,0 +1,69 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "recordid": 7112217501,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "recordid": 7112217801,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056,
+   "recordid": 7112218401,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056,
+   "recordid": 7112218401,
+   "tab": "content"
+  },
+  "save": "blog_cards_after.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056
+  }
+ }
+]

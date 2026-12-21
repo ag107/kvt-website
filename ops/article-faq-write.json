@@ -1,0 +1,226 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 6517690901
+  },
+  "as": "h"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$h",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103677001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$h"
+  },
+  "as": "q18"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q18",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105843401
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q18"
+  },
+  "as": "q19"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q19",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105843601
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q19"
+  },
+  "as": "q17"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q17",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105839601
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q17"
+  },
+  "as": "q24"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q24",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105847101
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q24"
+  },
+  "as": "q5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105831801
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q5"
+  },
+  "as": "q9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105835001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$q9"
+  },
+  "as": "q10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$q10",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7105835201
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$q10"
+  },
+  "as": "end"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$end",
+   "tab": "content",
+   "fields": {
+    "text": "<p>Не нашли свой вопрос — напишите в <a href=\"#chat\">чат</a>.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "recordid": "$end",
+   "tab": "settings",
+   "fields": {
+    "margintop": "24px",
+    "marginbottom": "75px",
+    "margintop_res_480": "16px",
+    "marginbottom_res_480": "45px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

@@ -246,10 +246,15 @@ def main():
                     for m in a["items"]:
                         it = _cp.deepcopy(tmpl)
                         hit = set()
+                        nz = lambda x: " ".join(x.replace("&nbsp;", " ").replace("\u00a0", " ").split())
                         for k, v in it.items():
-                            if isinstance(v, str) and v in m:
-                                it[k] = m[v]; hit.add(v)
+                            if not isinstance(v, str):
+                                continue
+                            for key, val in m.items():
+                                if nz(v) == nz(key) or (key.startswith("/") and nz(v).endswith(key)):
+                                    it[k] = val; hit.add(key)
                         if hit != set(m):
+                            save("cards_tmpl.json", tmpl)
                             raise RuntimeError(f"в образце не найдено: {set(m) - hit}")
                         items.append(it)
                     fields = {lf: json.dumps(items, ensure_ascii=False)}

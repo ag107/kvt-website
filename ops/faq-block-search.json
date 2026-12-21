@@ -1,0 +1,28 @@
+[
+ {
+  "tool": "tpls_categories",
+  "args": {},
+  "save": "tpls_categories.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "query": "FQ"
+  },
+  "save": "tpls_fq.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "query": "FAQ"
+  },
+  "save": "tpls_faq.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "query": "card"
+  },
+  "save": "tpls_card.json"
+ }
+]

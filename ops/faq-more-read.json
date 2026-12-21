@@ -1,0 +1,29 @@
+[
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "recs_html_429078809.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "recs_html_67221911.json"
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 441979509,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "recs_html_441979509.json"
+ }
+]

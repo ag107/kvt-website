@@ -1,0 +1,46 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": 7104619001,
+   "tab": "settings",
+   "fields": {
+    "title_tag": "h3"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": 7104621801,
+   "tab": "settings",
+   "fields": {
+    "title_tag": "h3"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": 7104623601,
+   "tab": "settings",
+   "fields": {
+    "title_tag": "h3"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

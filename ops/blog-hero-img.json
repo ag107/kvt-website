@@ -1,0 +1,29 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7114899201,
+   "tab": "settings",
+   "set": {
+    "width": "12",
+    "img_borderradius": "24px",
+    "img_borderradius_res_480": "16px",
+    "checkbox1": "y",
+    "margintop": "24px",
+    "margintop_res_480": "16px",
+    "marginbottom": "0px",
+    "marginbottom_res_480": "0px",
+    "animationoff": "on"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ }
+]

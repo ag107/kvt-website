@@ -1,0 +1,3475 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": 6986933701
+  },
+  "as": "fh"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$fh",
+   "tab": "content",
+   "fields": {
+    "title": "Частые вопросы",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$fh",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "40px",
+    "align": "left",
+    "blockbackground": "#FFFFFF",
+    "columns": "8",
+    "animationoff": "on",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\":\"vLEXyJZ5x3df\"}",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "24px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$fh",
+   "only_field": "rec_anchor",
+   "rec_anchor": "faq",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$fh"
+  },
+  "as": "s1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s1",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Чем поможет автоюрист?</h3><p>Добьётся, чтобы вам заплатили виновник ДТП, страховая или автосервис. Сначала юрист за 1–2 рабочих дня пишет претензию. Если она не помогла, дальше всё зависит от того, кто должен:</p><ul><li>страховая — юрист объяснит, как подать заявление финансовому уполномоченному: подаёте его вы сами, через Госуслуги;</li><li>виновник или автосервис — юрист подаёт иск и ведёт дело до решения суда.</li></ul>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s1",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s1",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s1"
+  },
+  "as": "s2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s2",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Консультация юриста бесплатная?</h3><p>Да. После экспертизы юрист бесплатно разберёт ваш случай по заключению эксперта. Если шансов нет, он так и скажет и дело не возьмёт. Хотите поговорить с юристом до экспертизы — расскажите о ситуации менеджеру. Если разговор имеет смысл, он свяжет вас с юристом.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s2",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s2",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s2"
+  },
+  "as": "s3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s3",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Стоит ли игра свеч? Какие шансы?</h3><p>Проверьте свой случай в чате на сайте: там разобрано большинство ситуаций. Точнее шансы бесплатно оценит юрист, когда прочитает заключение эксперта. Результат заранее не обещаем.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s3",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s3",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s3"
+  },
+  "as": "s4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s4",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Можно обойтись без суда?</h3><p>Чаще всего да: 75 % дел юрист решает без суда. Обычно хватает претензии с суммой из заключения эксперта.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s4",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s4",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s4"
+  },
+  "as": "s5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s5",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Хочу подать в суд сам. Чем поможете?</h3><p>Экспертизой: эксперт посчитает ущерб, и с его заключением вы подадите иск. Если нужно, юрист отдельно напишет претензию или правовую позицию — что требовать и на что ссылаться.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s5",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s5",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s5"
+  },
+  "as": "s6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s6",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Юристы ваши или партнёры?</h3><p>Юрист работает в нашем офисе, поэтому носить бумаги между ним и экспертом не придётся: заключение он получит сам. При этом они не зависят друг от друга: эксперт пишет заключение, юрист по нему готовит претензию и иск.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s6",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s6",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s6"
+  },
+  "as": "s7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s7",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Нужно ли мне ходить в суд?</h3><p>Нет. На заседания вместо вас ходит юрист по доверенности.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s7",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s7",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s7"
+  },
+  "as": "s8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s8",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Сколько длится суд?</h3><p>Обычно от полугода до года, иногда дольше.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s8",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s8",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s8"
+  },
+  "as": "s9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s9",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Вернут ли деньги за экспертизу и юриста?</h3><p>Да, если выиграете суд. Расходы на экспертизу суд взыщет с проигравшей стороны, а расходы на юриста — частично (ст. 98, 100 ГПК РФ).</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s9",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s9",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s9"
+  },
+  "as": "s10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s10",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Суд выиграли, а деньги не платят. Что делать?</h3><p>Получить исполнительный лист. Суд выдаёт его после решения, и по нему деньги со счетов должника списывает банк или взыскивают приставы. С листом поможет юрист. Входит ли эта работа в цену, вы договоритесь с ним, когда будете заключать договор.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s10",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s10",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s10"
+  },
+  "as": "s11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s11",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Ремонт делал частный мастер без договора. Можно вернуть деньги?</h3><p>Скорее всего, нет. Без документов на ремонт суд обычно не поможет, а значит, и экспертиза не пригодится. Полиция считает такие споры гражданскими и, как правило, не вмешивается.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s11",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s11",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s11"
+  },
+  "as": "s12"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s12",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Какие документы нужны для претензии?</h3><p>Обычно паспорт, документы о ДТП из ГИБДД, полис, документы о выплате страховой и заключение эксперта. Для претензии автосервису — заказ-наряд, акт выполненных работ и чек. Точный список для вашего случая скажет менеджер.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s12",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s12",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s12"
+  },
+  "as": "s13"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s13",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Работаете с юридическими лицами?</h3><p>Да. Напишите в чат о задаче — пришлём коммерческое предложение. Работаем по договору и счёту, участвуем в тендерах, даём закрывающие документы.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s13",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s13",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s13"
+  },
+  "as": "s14"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s14",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Как получить готовый документ?</h3><p>В офисе: пн–чт с 9:00 до 18:00, пт с 9:00 до 17:00. Ещё можно заказать курьера или получить документ в электронном виде с цифровой подписью.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s14",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s14",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s14"
+  },
+  "as": "s15"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s15",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Можно просто приехать в офис?</h3><p>Только по записи: юрист часто бывает на заседаниях в суде. Позвоните или напишите в чат — вам назначат время.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s15",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s15",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s15"
+  },
+  "as": "s16"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s16",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Сколько максимум заплатит страховая по ОСАГО?</h3><p>До 400 000 ₽ за машину, если ДТП оформляла полиция. Если оформили сами, без полиции (европротокол):</p><ul><li>без фото в приложении — до 100 000 ₽;</li><li>с фото, но со спором о вине или повреждениях — до 200 000 ₽;</li><li>с фото и без спора — до 400 000 ₽.</li></ul><p>Всё, что дороже, платит виновник.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s16",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s16",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s16"
+  },
+  "as": "s17"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s17",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Виновник говорит, что для того и покупал полис, чтобы не платить. Он должен доплатить?</h3><p>Да, если ремонт по рыночным ценам дороже, чем заплатила страховая. Страховая платит по своим расценкам, а разницу закон возлагает на виновника (ст. 1072 ГК РФ). Как её получить:</p><ol><li>Дождитесь выплаты страховой.</li><li>Закажите экспертизу. Эксперт посчитает ремонт по рыночным ценам, а виновника мы пригласим на осмотр телеграммой.</li><li>Отправьте виновнику претензию с суммой из заключения. Не заплатит — подавайте иск.</li></ol>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s17",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s17",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s17"
+  },
+  "as": "s18"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s18",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>У виновника нет ОСАГО. Кто заплатит?</h3><p>Сам виновник или владелец машины (ст. 1064, 1079 ГК РФ): по ОСАГО здесь не платит ни его страховая, ни ваша. Свою страховую всё равно предупредите о ДТП письменно. Если у вас есть КАСКО, это обязательно, а если полис виновника потом найдётся, уведомление защитит вас от отказа. Закажите экспертизу — эксперт посчитает ремонт по рыночным ценам — и с заключением подавайте иск.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s18",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s18",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s18"
+  },
+  "as": "s19"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s19",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>С кого взыскивать: с водителя или с владельца машины? А если машина фирмы?</h3><p>Обычно иск подают к владельцу машины. Если по закону платить должен водитель или фирма, где он работает, суд с вашего согласия заменит ответчика или добавит второго (ст. 41 ГПК РФ). Начинать заново не придётся.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s19",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s19",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s19"
+  },
+  "as": "s20"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s20",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Вызовут ли эксперта в суд?</h3><p>Только если его вызовет сам суд. Выезд платный, цена указана в договоре.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s20",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s20",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s20"
+  },
+  "as": "s21"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s21",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>А если виновник закажет судебную экспертизу?</h3><p>Тогда суд будет опираться в первую очередь на неё. Наш эксперт может дать к своему заключению письменные пояснения.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s21",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s21",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s21"
+  },
+  "as": "s22"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s22",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Я виновник ДТП. Сколько мне положено по ОСАГО?</h3><p>За свою машину — ничего. ОСАГО платит не вам, а тому, кому вы причинили ущерб. Свою машину вы ремонтируете за свой счёт или по КАСКО, если оно есть. А если ремонт машины потерпевшего по рыночным ценам дороже выплаты, разницу он может потребовать с вас.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s22",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s22",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s22"
+  },
+  "as": "s23"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s23",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>У меня нет своего ОСАГО, виновник застрахован. Мне заплатят?</h3><p>Да. Обращайтесь в страховую виновника: платит его полис.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s23",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s23",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$s23"
+  },
+  "as": "s24"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s24",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Прошло много времени. Не поздно подать в суд на виновника?</h3><p>Скорее всего, нет: на иск есть три года, обычно со дня ДТП (ст. 196 ГК РФ). Если срок на исходе, напишите в чат.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s24",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s24",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$s24",
+   "tab": "content"
+  },
+  "expect": "196",
+  "show": true
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": 6705744301,
+   "tab": "content",
+   "replace": [
+    [
+     "descr",
+     "Сумму требования считает наш эксперт-техник — заключение и юрист в одной компании.",
+     "Сумму требования считает наш эксперт-техник, а заключение юрист получит сам — бумаги носить не придётся."
+    ]
+   ]
+  },
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 615915927
+  },
+  "as": "p0h"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0h",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$fh"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0h"
+  },
+  "as": "p0a1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s1"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a1"
+  },
+  "as": "p0a2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s2"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a2"
+  },
+  "as": "p0a3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s3"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a3"
+  },
+  "as": "p0a4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s4"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a4"
+  },
+  "as": "p0a5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s5"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a5"
+  },
+  "as": "p0a6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a6",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s6"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a6"
+  },
+  "as": "p0a7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a7",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s7"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a7"
+  },
+  "as": "p0a8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a8",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s8"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a8"
+  },
+  "as": "p0a9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s9"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a9"
+  },
+  "as": "p0a10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a10",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s10"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a10"
+  },
+  "as": "p0a11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a11",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s11"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a11"
+  },
+  "as": "p0a12"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a12",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s12"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a12"
+  },
+  "as": "p0a13"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a13",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s13"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a13"
+  },
+  "as": "p0a14"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a14",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s14"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a14"
+  },
+  "as": "p0a15"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a15",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s15"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a15"
+  },
+  "as": "p0a16"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a16",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s16"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a16"
+  },
+  "as": "p0a17"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a17",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s17"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a17"
+  },
+  "as": "p0a18"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a18",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s18"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a18"
+  },
+  "as": "p0a19"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a19",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s19"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a19"
+  },
+  "as": "p0a20"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a20",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s20"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a20"
+  },
+  "as": "p0a21"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a21",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s21"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a21"
+  },
+  "as": "p0a22"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a22",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s22"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a22"
+  },
+  "as": "p0a23"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a23",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s23"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p0a23"
+  },
+  "as": "p0a24"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0a24",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s24"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p0a24"
+  },
+  "as": "p0end"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0end",
+   "tab": "content",
+   "fields": {
+    "text": "<p>Не нашли свой вопрос — напишите в <a href=\"#chat\">чат</a>.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0end",
+   "tab": "settings",
+   "fields": {
+    "margintop": "24px",
+    "marginbottom": "75px",
+    "align": "left",
+    "columns": "8",
+    "prefix": "0",
+    "margintop_res_480": "16px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 605819694
+  },
+  "as": "p0o0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0o0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 608691296
+  },
+  "as": "p0o1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0o1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 608708741
+  },
+  "as": "p0o2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0o2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 608697440
+  },
+  "as": "p0o3"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0o3"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "aliasrecord": 615908204
+  },
+  "as": "p0o4"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": "$p0o4"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437,
+   "recordid": 615915927
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 615916161
+  },
+  "as": "p1h"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1h",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$fh"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1h"
+  },
+  "as": "p1a1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s1"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a1"
+  },
+  "as": "p1a2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s2"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a2"
+  },
+  "as": "p1a3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s3"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a3"
+  },
+  "as": "p1a4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s4"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a4"
+  },
+  "as": "p1a5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s5"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a5"
+  },
+  "as": "p1a6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a6",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s6"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a6"
+  },
+  "as": "p1a7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a7",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s7"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a7"
+  },
+  "as": "p1a8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a8",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s8"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a8"
+  },
+  "as": "p1a9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s9"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a9"
+  },
+  "as": "p1a10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a10",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s10"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a10"
+  },
+  "as": "p1a11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a11",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s11"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a11"
+  },
+  "as": "p1a12"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a12",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s12"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a12"
+  },
+  "as": "p1a13"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a13",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s13"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a13"
+  },
+  "as": "p1a14"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a14",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s14"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p1a14"
+  },
+  "as": "p1a15"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1a15",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s15"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p1a15"
+  },
+  "as": "p1q26"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q26",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Как написать претензию в автосервис за некачественный ремонт?</h3><p>Сначала закажите экспертизу. Эксперт проверит весь перечень работ сервиса и запишет недостатки в заключение. В претензии требуйте бесплатно исправить ремонт или вернуть деньги за исправление в другом сервисе (ст. 29 Закона о защите прав потребителей). Приложите заключение и документы на ремонт. Если не хотите писать сами, юрист составит и отправит претензию за 1–2 рабочих дня.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q26",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q26",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p1q26"
+  },
+  "as": "p1q27"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q27",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Автосервис отказывается переделывать ремонт. Что делать?</h3><p>Тогда остаётся суд. Если сервис отказал по претензии или не ответил, юрист подготовит иск по заключению эксперта и будет вести дело.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q27",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q27",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p1q27"
+  },
+  "as": "p1q28"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q28",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Дилер отказал в гарантийном ремонте. Что делать?</h3><p>Нужна экспертиза. Эксперт осмотрит машину и в заключении ответит, гарантийный это случай или нет. Если гарантийный, с заключением юрист пишет претензию дилеру, а если дилер снова откажет — подаёт иск.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q28",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q28",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p1q28"
+  },
+  "as": "p1q29"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q29",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Хочу исправить ремонт в другом сервисе, а потом подать иск. Что взять у первого сервиса?</h3><p>Заказ-наряд, акт выполненных работ и чек. И закажите экспертизу до того, как машину начнут исправлять: эксперт проверит перечень работ и запишет недостатки. После исправления доказать их будет нечем.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q29",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1q29",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p1q29"
+  },
+  "as": "p1end"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1end",
+   "tab": "content",
+   "fields": {
+    "text": "<p>Не нашли свой вопрос — напишите в <a href=\"#chat\">чат</a>.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1end",
+   "tab": "settings",
+   "fields": {
+    "margintop": "24px",
+    "marginbottom": "75px",
+    "align": "left",
+    "columns": "8",
+    "prefix": "0",
+    "margintop_res_480": "16px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 605819694
+  },
+  "as": "p1o0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1o0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 608691296
+  },
+  "as": "p1o1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1o1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 608708741
+  },
+  "as": "p1o2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1o2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 608697440
+  },
+  "as": "p1o3"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1o3"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "aliasrecord": 615908204
+  },
+  "as": "p1o4"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": "$p1o4"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437,
+   "recordid": 615916161
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 615980455
+  },
+  "as": "p2h"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2h",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$fh"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2h"
+  },
+  "as": "p2a1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s1"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a1"
+  },
+  "as": "p2a2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s2"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a2"
+  },
+  "as": "p2a3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s3"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a3"
+  },
+  "as": "p2a4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s4"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a4"
+  },
+  "as": "p2a5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s5"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a5"
+  },
+  "as": "p2a6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a6",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s6"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a6"
+  },
+  "as": "p2a7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a7",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s7"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a7"
+  },
+  "as": "p2a8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a8",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s8"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a8"
+  },
+  "as": "p2a9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s9"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a9"
+  },
+  "as": "p2a10"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a10",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s10"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a10"
+  },
+  "as": "p2a11"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a11",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s11"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a11"
+  },
+  "as": "p2a12"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a12",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s12"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a12"
+  },
+  "as": "p2a13"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a13",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s13"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a13"
+  },
+  "as": "p2a14"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a14",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s14"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a14"
+  },
+  "as": "p2a15"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a15",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s15"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a15"
+  },
+  "as": "p2a16"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a16",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s16"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a16"
+  },
+  "as": "p2a17"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a17",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s17"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a17"
+  },
+  "as": "p2a18"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a18",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s18"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a18"
+  },
+  "as": "p2a19"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a19",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s19"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a19"
+  },
+  "as": "p2a20"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a20",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s20"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a20"
+  },
+  "as": "p2a21"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a21",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s21"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a21"
+  },
+  "as": "p2a22"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a22",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s22"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a22"
+  },
+  "as": "p2a23"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a23",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s23"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$p2a23"
+  },
+  "as": "p2a24"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2a24",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$s24"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p2a24"
+  },
+  "as": "p2q25"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2q25",
+   "tab": "content",
+   "fields": {
+    "text": "<h3>Страховая насчитала мало по ОСАГО. Что делать?</h3><p>Недоплату по ОСАГО требуйте со страховой, а разницу до рыночной цены — с виновника. По шагам:</p><ol><li>Дождитесь решения страховой: у неё есть 20 календарных дней, праздники не считаются. Соглашение о сумме сразу не подписывайте.</li><li>Закажите экспертизу. Эксперт посчитает ремонт и по правилам ОСАГО, и по рыночным ценам. Два заключения вместе дешевле, чем по отдельности.</li><li>Если страховая недоплатила, юрист напишет ей претензию. Если она откажет, юрист объяснит, как подать заявление финансовому уполномоченному: подаёте его вы сами, через Госуслуги.</li><li>Разницу до рыночной цены требуйте с виновника.</li></ol>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2q25",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "align": "left",
+    "columns": "12",
+    "prefix": "0",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2q25",
+   "only_field": "rec_anchor",
+   "rec_anchor": "kv-faq-open",
+   "fields": {}
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "tplid": 106,
+   "afterid": "$p2q25"
+  },
+  "as": "p2end"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2end",
+   "tab": "content",
+   "fields": {
+    "text": "<p>Не нашли свой вопрос — напишите в <a href=\"#chat\">чат</a>.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2end",
+   "tab": "settings",
+   "fields": {
+    "margintop": "24px",
+    "marginbottom": "75px",
+    "align": "left",
+    "columns": "8",
+    "prefix": "0",
+    "margintop_res_480": "16px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 605819694
+  },
+  "as": "p2o0"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2o0"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 608691296
+  },
+  "as": "p2o1"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2o1"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 608708741
+  },
+  "as": "p2o2"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2o2"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 608697440
+  },
+  "as": "p2o3"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2o3"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "aliasrecord": 615908204
+  },
+  "as": "p2o4"
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": "$p2o4"
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437,
+   "recordid": 615980455
+  },
+  "expect": "y",
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

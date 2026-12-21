@@ -183,6 +183,57 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "page_typograf":  # типограф во всех своих блоках страницы; write=false — только отчёт
+                    a = sub(op["args"])
+                    sys.path.insert(0, os.path.join(ROOT, "scripts", "arch"))
+                    from typograf import typograf, to_entities
+                    import re as _re
+                    CYR = _re.compile(r"[А-Яа-яЁё]")
+                    SKIP = ("link", "url", "img", "alt", "typo", "style", "tag", "anchor", "color", "code", "css", "html")
+                    def tp(v):
+                        return to_entities(typograf(v))
+                    def fix_val(k, v):
+                        if not isinstance(v, str) or not CYR.search(v) or any(s in k.lower() for s in SKIP) or "{{" in v:
+                            return v
+                        if v.lstrip().startswith("[{"):
+                            try:
+                                lst = json.loads(v)
+                            except ValueError:
+                                return v
+                            for it in lst:
+                                if isinstance(it, dict):
+                                    for kk, vv in list(it.items()):
+                                        it[kk] = fix_val(kk, vv)
+                            nv = json.dumps(lst, ensure_ascii=False)
+                            return nv if nv != v and json.loads(nv) != json.loads(v) else v
+                        if v.lstrip().startswith("{"):
+                            return v
+                        return tp(v)
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    cur = c.call("get_page_records", pg)
+                    recs = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
+                    report, aliases = [], []
+                    for r in recs:
+                        if r.get("aliasrecord"):
+                            aliases.append(str(r["aliasrecord"]))
+                            continue
+                        if str(r.get("off", "")) == "y":
+                            continue
+                        base = dict(pg, recordid=r["recordid"])
+                        e = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])
+                        fields = {k: fix_val(k, v) for k, v in e["record"].items()}
+                        fields = {k: v for k, v in fields.items() if v != e["record"][k]}
+                        if not fields:
+                            continue
+                        report.append({"recordid": r["recordid"], "tplid": r.get("tplid"),
+                                       "fields": {k: [e["record"][k], v] for k, v in fields.items()}})
+                        if a.get("write"):
+                            c.call("update_record", dict(base, tab="content", fields=fields))
+                    save(f"typograf_{'write' if a.get('write') else 'dry'}_{a['pageid']}.json",
+                         {"blocks": report, "aliases": aliases})
+                    print(f"    {a['pageid']}: блоков с правкой {len(report)}, полей "
+                          f"{sum(len(b['fields']) for b in report)}, Alias пропущено {len(aliases)}")
+                    res = {"content": [{"type": "text", "text": "ok"}]}
                 elif op["tool"] == "post_typograf":  # неразрывные пробелы в посте ленты, остальное как было
                     a = sub(op["args"])
                     sys.path.insert(0, os.path.join(ROOT, "scripts", "arch"))

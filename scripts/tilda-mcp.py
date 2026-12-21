@@ -183,6 +183,37 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "post_typograf":  # неразрывные пробелы в посте ленты, остальное как было
+                    a = sub(op["args"])
+                    sys.path.insert(0, os.path.join(ROOT, "scripts", "arch"))
+                    from typograf import typograf, to_entities
+                    base = {"projectid": a["projectid"], "postuid": a["postuid"]}
+                    cur = c.call("feeds_get_post", base)
+                    save(f"post_before_{a['postuid']}.json", cur)
+                    p = json.loads(cur["content"][0]["text"])
+                    cf, n = {}, 0
+                    for f in p.get("fields", []):
+                        lid = str(f["lid"])
+                        v = p.get(lid)
+                        if v is None:
+                            continue
+                        if isinstance(v, str) and v.startswith("[{"):  # тело поста: блоки с HTML в "te"
+                            bl = json.loads(v)
+                            for b in bl:
+                                if isinstance(b.get("te"), str):
+                                    b["te"] = to_entities(typograf(b["te"]))
+                            nv = json.dumps(bl, ensure_ascii=False)
+                        elif isinstance(v, str):
+                            nv = typograf(v)
+                        else:
+                            nv = v
+                        n += nv != v
+                        cf[lid] = nv
+                    args = dict(base, title=typograf(p["title"]), visibility=p.get("active", "y"),
+                                mediatype=p.get("mediatype", ""), image=p.get("image", ""),
+                                imagealt=p.get("imagealt", ""), custom_fields=cf)
+                    res = c.call("feeds_update_post", args)
+                    print(f"    {a['postuid']}: полей изменено {n + (args['title'] != p['title'])}")
                 elif op["tool"] == "list_texts":  # заменить тексты карточек в list, иконки и прочее сохранить
                     a = sub(op["args"])
                     base = {k: a[k] for k in ("pageid", "recordid", "projectid")}

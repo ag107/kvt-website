@@ -1,0 +1,66 @@
+[
+ {
+  "tool": "post_typograf",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "i47hfhanb1"
+  }
+ },
+ {
+  "tool": "post_typograf",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "pughosnfx1"
+  }
+ },
+ {
+  "tool": "post_typograf",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "2j9b1neks1"
+  }
+ },
+ {
+  "tool": "post_typograf",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "fbid9lx1s1"
+  }
+ },
+ {
+  "tool": "feeds_get_post",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "i47hfhanb1"
+  },
+  "save": "post_after_i47hfhanb1.json",
+  "expect": "101 900 ₽"
+ },
+ {
+  "tool": "feeds_get_post",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "pughosnfx1"
+  },
+  "save": "post_after_pughosnfx1.json",
+  "expect": "210 000 ₽"
+ },
+ {
+  "tool": "feeds_get_post",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "2j9b1neks1"
+  },
+  "save": "post_after_2j9b1neks1.json",
+  "expect": "100 000 ₽"
+ },
+ {
+  "tool": "feeds_get_post",
+  "args": {
+   "projectid": 3181437,
+   "postuid": "fbid9lx1s1"
+  },
+  "save": "post_after_fbid9lx1s1.json",
+  "expect": "78 750 ₽"
+ }
+]

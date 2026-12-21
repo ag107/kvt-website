@@ -1,0 +1,29 @@
+[
+ {
+  "tool": "get_record_html",
+  "args": {
+   "pageid": 38117774,
+   "recordid": 615915927,
+   "projectid": 3181437
+  },
+  "save": "faq_v1_615915927.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "pageid": 38117786,
+   "recordid": 615916161,
+   "projectid": 3181437
+  },
+  "save": "faq_v1_615916161.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "pageid": 38121450,
+   "recordid": 615980455,
+   "projectid": 3181437
+  },
+  "save": "faq_v1_615980455.json"
+ }
+]

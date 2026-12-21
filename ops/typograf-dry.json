@@ -46,5 +46,14 @@
    "pageid": 19013450,
    "write": false
   }
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "recordid": 6476652301
+  },
+  "save": "cases_record_html.json"
  }
 ]

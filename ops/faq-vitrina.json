@@ -1,0 +1,398 @@
+[
+ {
+  "tool": "add_blank_page",
+  "args": {
+   "projectid": 3181437,
+   "folderid": 10338709
+  },
+  "as": "pg"
+ },
+ {
+  "tool": "update_page_settings",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "title": "SYS · витрина · FAQ-карточки 21.12",
+   "comment": "Витрина кандидатов для FAQ открытыми карточками с фоном полем (поиск 21.12). Не удалять."
+  },
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43
+  },
+  "as": "l1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l1",
+   "tab": "content",
+   "fields": {
+    "title": "1 · 664 · TX17N Вопросы и ответы в рамках",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 664,
+   "afterid": "$l1"
+  },
+  "as": "c1"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c1",
+   "tab": "content"
+  },
+  "save": "vit_664_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c1",
+   "tab": "settings"
+  },
+  "save": "vit_664_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c1"
+  },
+  "as": "l2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l2",
+   "tab": "content",
+   "fields": {
+    "title": "2 · 665 · TX18N Вопросы и ответы в облачках",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 665,
+   "afterid": "$l2"
+  },
+  "as": "c2"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c2",
+   "tab": "content"
+  },
+  "save": "vit_665_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c2",
+   "tab": "settings"
+  },
+  "save": "vit_665_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c2"
+  },
+  "as": "l3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l3",
+   "tab": "content",
+   "fields": {
+    "title": "3 · 248 · TX13 Текст на серой карточке",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": "$l3"
+  },
+  "as": "c3"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c3",
+   "tab": "content"
+  },
+  "save": "vit_248_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c3",
+   "tab": "settings"
+  },
+  "save": "vit_248_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c3"
+  },
+  "as": "l4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l4",
+   "tab": "content",
+   "fields": {
+    "title": "4 · 672 · IP102 Текст на карточке",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 672,
+   "afterid": "$l4"
+  },
+  "as": "c4"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c4",
+   "tab": "content"
+  },
+  "save": "vit_672_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c4",
+   "tab": "settings"
+  },
+  "save": "vit_672_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c4"
+  },
+  "as": "l5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l5",
+   "tab": "content",
+   "fields": {
+    "title": "5 · 673 · IP103 Текст на карточке с рамкой",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 673,
+   "afterid": "$l5"
+  },
+  "as": "c5"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c5",
+   "tab": "content"
+  },
+  "save": "vit_673_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c5",
+   "tab": "settings"
+  },
+  "save": "vit_673_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c5"
+  },
+  "as": "l6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l6",
+   "tab": "content",
+   "fields": {
+    "title": "6 · 650 · TE600 Карточки с фоном",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 650,
+   "afterid": "$l6"
+  },
+  "as": "c6"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c6",
+   "tab": "content"
+  },
+  "save": "vit_650_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c6",
+   "tab": "settings"
+  },
+  "save": "vit_650_settings.json"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$c6"
+  },
+  "as": "l7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$l7",
+   "tab": "content",
+   "fields": {
+    "title": "7 · 850 · SV203 Карточки с фоном",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "tplid": 850,
+   "afterid": "$l7"
+  },
+  "as": "c7"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c7",
+   "tab": "content"
+  },
+  "save": "vit_850_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437,
+   "recordid": "$c7",
+   "tab": "settings"
+  },
+  "save": "vit_850_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": "$pg",
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

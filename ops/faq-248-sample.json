@@ -1,0 +1,201 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": 7104619001
+  },
+  "as": "lab"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$lab",
+   "tab": "content",
+   "fields": {
+    "title": "3а · 248 · образец в нашем виде",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": "$lab"
+  },
+  "as": "x0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x0",
+   "tab": "content",
+   "fields": {
+    "title": "Виновник говорит, что для того и покупал полис, чтобы не платить. Он должен доплатить?",
+    "text": "<p>Да, если ремонт по рыночным ценам дороже, чем заплатила страховая. Страховая платит по своим расценкам, а разницу закон возлагает на виновника (ст. 1072 ГК РФ). Как её получить:</p><ol><li>Дождитесь выплаты страховой.</li><li>Закажите экспертизу. Эксперт посчитает ремонт по рыночным ценам, а виновника мы пригласим на осмотр телеграммой.</li><li>Отправьте виновнику претензию с суммой из заключения. Не заплатит — подавайте иск.</li></ol>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x0",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": "$x0"
+  },
+  "as": "x1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x1",
+   "tab": "content",
+   "fields": {
+    "title": "Нужно ли мне ходить в суд?",
+    "text": "<p>Нет. На заседания вместо вас ходит юрист по доверенности.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x1",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "tplid": 248,
+   "afterid": "$x1"
+  },
+  "as": "x2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x2",
+   "tab": "content",
+   "fields": {
+    "title": "Какие документы нужны для претензии?",
+    "text": "<p>Обычно паспорт, документы о ДТП из ГИБДД, полис, документы о выплате страховой и заключение эксперта. Для претензии автосервису — заказ-наряд, акт выполненных работ и чек. Точный список для вашего случая скажет менеджер.</p>"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x2",
+   "tab": "settings",
+   "fields": {
+    "margintop": "0px",
+    "marginbottom": "12px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "8px",
+    "columns": "8",
+    "prefix": "0",
+    "align": "left",
+    "bgcolor": "#F4F5F7",
+    "bordersize": "0",
+    "borderradius": "16px",
+    "borderradius_res_480": "16px",
+    "shadow": "",
+    "title_tag": "h3",
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x0",
+   "tab": "content"
+  },
+  "expect": "<li>",
+  "show": true
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437,
+   "recordid": "$x0",
+   "tab": "settings"
+  },
+  "save": "vit_248_sample_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 490984209,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

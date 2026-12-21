@@ -1,0 +1,22 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": 6476652301,
+   "tab": "settings"
+  },
+  "save": "cases_slider_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 6302065601,
+   "tab": "settings"
+  },
+  "save": "ref_1148_settings.json"
+ }
+]

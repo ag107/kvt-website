@@ -1,0 +1,57 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 7114674101,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 7114680701,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 7114683401,
+   "tab": "content",
+   "fields": {
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 887637121,
+   "tab": "content",
+   "fields": {
+    "title": "Как оформить заявку"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835
+  }
+ }
+]

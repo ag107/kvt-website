@@ -1,0 +1,104 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111931501,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111931901,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111932001,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111932501,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111932701,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111933001,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111933501,
+   "tab": "settings",
+   "set": {
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7111931501,
+   "tab": "settings"
+  },
+  "save": "a01_s0_settings.json",
+  "expect": "RtEJhxvF"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ }
+]

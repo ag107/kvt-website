@@ -1,0 +1,29 @@
+[
+ {
+  "tool": "find_own",
+  "as": "fend",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "tplid": 106,
+   "contains": "Не нашли",
+   "after": 7106848301
+  }
+ },
+ {
+  "tool": "toggle_page_block_visibility",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": "$fend"
+  },
+  "expect": "y"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ }
+]

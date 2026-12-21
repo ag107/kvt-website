@@ -207,6 +207,10 @@ def main():
                     if isinstance(recs, dict):
                         recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
                     hit = []
+                    if a.get("after"):  # только блок сразу после указанного
+                        ids_ = [str(r["recordid"]) for r in recs]
+                        j = ids_.index(str(a["after"])) + 1
+                        recs = recs[j:j + 1]
                     for r in recs:
                         if r.get("aliasrecord") or (a.get("tplid") and str(r.get("tplid")) != str(a["tplid"])):
                             continue

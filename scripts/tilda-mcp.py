@@ -230,7 +230,14 @@ def main():
                         return json.loads(c.call("edit_record", {"pageid": pg, "projectid": a["projectid"], "recordid": rid,
                                                                  "tab": tab})["content"][0]["text"])["record"]
                     srcc = rd(a["src_pageid"], a["src_recordid"], "content")
-                    lf = [k for k, v in srcc.items() if isinstance(v, str) and v.lstrip().startswith("[{") and a["src_marker"] in v]
+                    def _has(v):
+                        try:
+                            return a["src_marker"] in json.dumps(json.loads(v), ensure_ascii=False)
+                        except ValueError:
+                            return a["src_marker"] in v
+                    lf = [k for k, v in srcc.items() if isinstance(v, str) and v.lstrip().startswith("[") and _has(v)]
+                    if not lf:
+                        save("cards_src_content.json", srcc)
                     if len(lf) != 1:
                         raise RuntimeError(f"поле списка с «{a['src_marker']}»: {lf}")
                     lf = lf[0]

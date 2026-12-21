@@ -1,0 +1,76 @@
+[
+ {
+  "tool": "apply_style",
+  "args": {
+   "projectid": 3181437,
+   "style_name": "KV · Лид",
+   "targets": [
+    [
+     441979509,
+     6517690901,
+     "descr_typo"
+    ],
+    [
+     64298835,
+     6630280701,
+     "descr_typo"
+    ],
+    [
+     64298835,
+     879228325,
+     "descr_typo"
+    ],
+    [
+     38117774,
+     7112217501,
+     "bdescr_typo"
+    ],
+    [
+     38121450,
+     7112217801,
+     "bdescr_typo"
+    ],
+    [
+     15162056,
+     7112218401,
+     "bdescr_typo"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056
+  }
+ }
+]

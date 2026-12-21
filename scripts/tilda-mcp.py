@@ -286,6 +286,27 @@ def main():
                                              "tab": "content", "fields": fields})
                     print(f"    карточек {len(items)} в блоке {rid}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
+                elif op["tool"] == "apply_style":  # найти стиль проекта по имени и поставить его styleid в поля *_typo
+                    a = sub(op["args"])
+                    ps = json.loads(c.call("get_project_settings", {"projectid": a["projectid"]})["content"][0]["text"])
+                    hit = [g for g in ps.get("globalstyles_json", []) if g.get("name", "").strip() == a["style_name"]]
+                    if len(hit) != 1:
+                        raise RuntimeError(f"стиль «{a['style_name']}»: найдено {len(hit)}")
+                    sid = hit[0]["id"]
+                    print(f"    {a['style_name']} = {sid}")
+                    for pg, rid, field in a["targets"]:
+                        base = {"pageid": pg, "projectid": a["projectid"], "recordid": rid}
+                        rec = json.loads(c.call("edit_record", dict(base, tab="settings"))["content"][0]["text"])
+                        if field not in rec.get("fields", {}) and field not in rec["record"]:
+                            raise RuntimeError(f"{rid}: нет поля {field}")
+                        try:
+                            cur = json.loads(rec["record"].get(field) or "{}")
+                        except ValueError:
+                            cur = {}
+                        cur = {k: v for k, v in cur.items() if k in ("widthpx",)}  # ширину строки сохраняем, остальное — из стиля
+                        cur["styleid"] = sid
+                        c.call("update_record", dict(base, tab="settings", fields={field: json.dumps(cur, ensure_ascii=False)}))
+                    res = {"content": [{"type": "text", "text": sid}]}
                 elif op["tool"] == "copy_fields":  # скопировать значения полей из одного блока в другой
                     a = sub(op["args"])
                     src = json.loads(c.call("edit_record", {"pageid": a["src_pageid"], "projectid": a["projectid"],

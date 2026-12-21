@@ -14,7 +14,7 @@ ops.json: [{"tool": "...", "args": {...}, "save": "имя.json"?}, ...]
   tool "patch": args pageid, recordid, projectid, tab, set {поле: значение}, replace [[поле, было, стало]] — читает блок и пишет только при точном совпадении
 Итог — одна строка на вызов; полные ответы — в site_v2/sonnet/data/tilda/.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 
 URL = "https://tilda.ru/api/mcp/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -183,6 +183,42 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "add_like":  # новый блок с настройками образца: src_pageid/src_recordid -> $as
+                    a = sub(op["args"])
+                    src = json.loads(c.call("edit_record", {"pageid": a["src_pageid"], "projectid": a["projectid"],
+                                                            "recordid": a["src_recordid"], "tab": "settings"})["content"][0]["text"])["record"]
+                    st = {k: v for k, v in src.items() if k not in ("recordid", "pageid", "projectid", "tplid", "id")}
+                    st.update(a.get("settings", {}))
+                    add = {"pageid": a["pageid"], "projectid": a["projectid"], "tplid": a["tplid"]}
+                    if a.get("afterid"):
+                        add["afterid"] = int(a["afterid"])
+                    r0 = c.call("add_record", add)
+                    import re as _rx
+                    m = _rx.search(r"\d{6,}", " ".join(x.get("text", "") for x in r0.get("content", [])))
+                    rid = int(m.group(0))
+                    base = {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": rid}
+                    c.call("update_record", dict(base, tab="settings", fields=st))
+                    res = c.call("update_record", dict(base, tab="content", fields=a["content"]))
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
+                elif op["tool"] == "find_own":  # свой блок страницы, в тексте которого есть contains -> $as
+                    a = sub(op["args"])
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", pg).get("content", [])))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    hit = []
+                    for r in recs:
+                        if r.get("aliasrecord") or (a.get("tplid") and str(r.get("tplid")) != str(a["tplid"])):
+                            continue
+                        try:
+                            e = c.call("edit_record", dict(pg, recordid=r["recordid"], tab="content"))["content"][0]["text"]
+                        except Exception:
+                            continue
+                        if a["contains"] in json.loads(e).get("record", {}).__str__():
+                            hit.append(r["recordid"])
+                    if len(hit) != 1:
+                        raise RuntimeError(f"«{a['contains']}» на {a['pageid']}: блоков {len(hit)}")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
                 elif op["tool"] == "page_texts":  # все тексты своих блоков страницы -> page_texts_<id>.md
                     a = sub(op["args"])
                     import re as _re, html as _h

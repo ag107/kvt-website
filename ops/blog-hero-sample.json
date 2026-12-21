@@ -1,0 +1,79 @@
+[
+ {
+  "tool": "add_record",
+  "as": "img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "tplid": 3,
+   "afterid": 6517690901
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": "$img",
+   "tab": "content",
+   "fields": {
+    "img": "https://static.tildacdn.com/tila3334-3237-4565-b966-623132633363/IMG_0302.jpg",
+    "img_alt": "Эксперт КВ-Техно осматривает повреждённую машину после ДТП"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": "$img",
+   "tab": "settings"
+  },
+  "save": "img3_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": "$img",
+   "tab": "content"
+  },
+  "save": "img3_content.json",
+  "expect": "IMG_0302"
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "content",
+   "set": {
+    "uptitle": "Блог · Виновник",
+    "buttontitle": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "settings",
+   "set": {
+    "height": "420px",
+    "uptitle_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ }
+]

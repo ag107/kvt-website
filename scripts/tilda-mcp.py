@@ -183,6 +183,43 @@ def main():
             try:
                 if op["tool"] == "patch":
                     res = patch(sub(op["args"]))
+                elif op["tool"] == "page_texts":  # все тексты своих блоков страницы -> page_texts_<id>.md
+                    a = sub(op["args"])
+                    import re as _re, html as _h
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    cur = c.call("get_page_records", pg)
+                    recs = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    out = []
+                    def clean(v):
+                        v = _re.sub(r"<br\s*/?>", "\n", v)
+                        return _h.unescape(_re.sub(r"<[^>]+>", "", v)).strip()
+                    for r in recs:
+                        if r.get("aliasrecord"):
+                            out.append(f"## rec{r['recordid']} — Alias на {r['aliasrecord']}")
+                            continue
+                        try:
+                            e = json.loads(c.call("edit_record", dict(pg, recordid=r["recordid"], tab="content"))["content"][0]["text"])["record"]
+                        except Exception as ex:
+                            out.append(f"## rec{r['recordid']} — не прочитан"); continue
+                        out.append(f"## rec{r['recordid']} tpl{r.get('tplid','')}")
+                        for k, v in e.items():
+                            if isinstance(v, str) and _re.search(r"[А-Яа-яЁё]", v) and not k.endswith("typo"):
+                                if v.lstrip().startswith("[{"):
+                                    try:
+                                        for it in json.loads(v):
+                                            for kk, vv in it.items():
+                                                if isinstance(vv, str) and _re.search(r"[А-Яа-яЁё]", vv):
+                                                    out.append(f"- {k}.{kk}: {clean(vv)}")
+                                        continue
+                                    except ValueError:
+                                        pass
+                                out.append(f"**{k}:** {clean(v)}")
+                    fn = os.path.join(OUT, f"page_texts_{a['pageid']}.md")
+                    open(fn, "w", encoding="utf-8").write("\n\n".join(out))
+                    print(f"    {a['pageid']}: блоков {len(recs)} -> {fn}")
+                    res = {"content": [{"type": "text", "text": "ok"}]}
                 elif op["tool"] == "page_typograf":  # типограф во всех своих блоках страницы; write=false — только отчёт
                     a = sub(op["args"])
                     sys.path.insert(0, os.path.join(ROOT, "scripts", "arch"))

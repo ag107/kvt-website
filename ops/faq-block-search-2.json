@@ -1,0 +1,37 @@
+[
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 44
+  },
+  "save": "tpls_cat44.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 2
+  },
+  "save": "tpls_cat2.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 16
+  },
+  "save": "tpls_cat16.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 26
+  },
+  "save": "tpls_cat26.json"
+ },
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 12
+  },
+  "save": "tpls_cat12.json"
+ }
+]

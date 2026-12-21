@@ -9,6 +9,7 @@
   python3 scripts/tilda-mcp.py run <ops.json>       # пачка вызовов по порядку, стоп на первой ошибке
 
 ops.json: [{"tool": "...", "args": {...}, "save": "имя.json"?}, ...]
+  tool "css_remove": args projectid, start, until — вырезает из CSS проекта текст от start до until (until остаётся); иначе стоп
   tool "patch": args pageid, recordid, projectid, tab, set {поле: значение}, replace [[поле, было, стало]] — читает блок и пишет только при точном совпадении
 Итог — одна строка на вызов; полные ответы — в site_v2/sonnet/data/tilda/.
 """
@@ -232,6 +233,18 @@ def main():
                         data = [{"url_from": x["url_from"], "url_to": x["url_to"]} for x in lst] + new
                         res = c.call("update_project_redirects_301", {"projectid": a["projectid"], "data": data})
                         print(f"    добавлено {len(new)}, всего {len(data)}")
+                elif op["tool"] == "css_remove":  # вырезать из custom.css кусок от start до until (until остаётся)
+                    a = sub(op["args"])
+                    cur = c.call("get_project_css_code", {"projectid": a["projectid"]})
+                    d = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
+                    css = next((v for v in (d.get(k) or (d.get("project") or {}).get(k) for k in ("csscode", "css", "code")) if isinstance(v, str)), None)
+                    save("custom_css_before.css.json", cur)
+                    if css is None:
+                        raise RuntimeError("не понял ответ get_project_css_code — ничего не записал")
+                    if css.count(a["start"]) != 1 or css.count(a["until"]) != 1 or css.index(a["start"]) > css.index(a["until"]):
+                        raise RuntimeError("start/until не найдены ровно по одному разу в нужном порядке — ничего не записал")
+                    i, j = css.index(a["start"]), css.index(a["until"])
+                    res = c.call("update_project_css_code", {"projectid": a["projectid"], "csscode": css[:i] + css[j:]})
                 elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет
                     a = sub(op["args"])
                     cur = c.call("get_project_css_code", {"projectid": a["projectid"]})

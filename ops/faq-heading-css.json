@@ -1,0 +1,149 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": 7103677001,
+   "tab": "settings",
+   "fields": {
+    "prefix": "0"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": 6374219401,
+   "tab": "settings",
+   "fields": {
+    "prefix": "0"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": 7018631101,
+   "tab": "settings",
+   "fields": {
+    "prefix": "0"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": 6940943801,
+   "tab": "settings",
+   "fields": {
+    "prefix": "0"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "css_remove",
+  "args": {
+   "projectid": 3181437,
+   "start": "/* uc-kv-faq-open · 106 открытые карточки FAQ",
+   "until": "/* kv-cards-white-rows-2"
+  },
+  "show": true
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

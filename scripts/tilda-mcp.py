@@ -285,7 +285,10 @@ def main():
                 elif op["tool"] == "card_img":  # загрузить фото и поставить в карточки, где li_title содержит match
                     a = sub(op["args"])
                     import re as _rx
-                    up = c.call("upload_image", {"projectid": a["projectid"], "images": [{"image_url": a["image_url"]}]})
+                    if a.get("url"):
+                        up = {"content": [{"type": "text", "text": a["url"]}]}
+                    else:
+                        up = c.call("upload_image", {"projectid": a["projectid"], "images": [{"image_url": a["image_url"]}]})
                     utxt = " ".join(x.get("text", "") for x in up.get("content", []))
                     m = _rx.search(r"https://static\.tildacdn\.com/[^\"\s\\]+", utxt.replace("\\/", "/"))
                     if not m:

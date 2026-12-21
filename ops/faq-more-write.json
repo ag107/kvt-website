@@ -1,0 +1,282 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 6630582401
+  },
+  "as": "d1_0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d1_0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103696601
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 6630582601
+  },
+  "as": "d2_0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103698901
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2_0"
+  },
+  "as": "d2_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103700001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2_1"
+  },
+  "as": "d2_2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103701001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2_2"
+  },
+  "as": "d2_3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103710001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2_3"
+  },
+  "as": "d2_4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103712001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2_4"
+  },
+  "as": "d2_5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d2_5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103714001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 6630583001
+  },
+  "as": "d3_0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d3_0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103703001
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d3_0"
+  },
+  "as": "d3_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": "$d3_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103707701
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437
+  },
+  "show": true
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 7018639201
+  },
+  "as": "r_0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$r_0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103764901
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$r_0"
+  },
+  "as": "r_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$r_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103765401
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$r_1"
+  },
+  "as": "r_2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437,
+   "recordid": "$r_2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": 7103767101
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  },
+  "show": true
+ }
+]

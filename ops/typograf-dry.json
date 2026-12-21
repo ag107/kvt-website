@@ -55,5 +55,13 @@
    "recordid": 6476652301
   },
   "save": "cases_record_html.json"
+ },
+ {
+  "tool": "feeds_get_feed",
+  "args": {
+   "projectid": 3181437,
+   "feeduid": "201696362491"
+  },
+  "save": "cases_feed.json"
  }
 ]

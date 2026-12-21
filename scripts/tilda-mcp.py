@@ -211,8 +211,15 @@ def main():
                         return tp(v)
                     pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
                     cur = c.call("get_page_records", pg)
-                    recs = json.loads(" ".join(x.get("text", "") for x in cur.get("content", [])))
-                    report, aliases = [], []
+                    save(f"typograf_recs_{a['pageid']}.json", cur)
+                    raw = " ".join(x.get("text", "") for x in cur.get("content", []))
+                    try:
+                        recs = json.loads(raw)
+                    except ValueError:
+                        raise RuntimeError(f"get_page_records не JSON: {raw[:120]!r}")
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    report, aliases, errors = [], [], []
                     for r in recs:
                         if r.get("aliasrecord"):
                             aliases.append(str(r["aliasrecord"]))
@@ -220,7 +227,12 @@ def main():
                         if str(r.get("off", "")) == "y":
                             continue
                         base = dict(pg, recordid=r["recordid"])
-                        e = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])
+                        er = c.call("edit_record", dict(base, tab="content"))
+                        try:
+                            e = json.loads(er["content"][0]["text"])
+                        except (ValueError, KeyError, IndexError):
+                            errors.append({"recordid": r["recordid"], "raw": str(er)[:300]})
+                            continue
                         fields = {k: fix_val(k, v) for k, v in e["record"].items()}
                         fields = {k: v for k, v in fields.items() if v != e["record"][k]}
                         if not fields:
@@ -230,9 +242,9 @@ def main():
                         if a.get("write"):
                             c.call("update_record", dict(base, tab="content", fields=fields))
                     save(f"typograf_{'write' if a.get('write') else 'dry'}_{a['pageid']}.json",
-                         {"blocks": report, "aliases": aliases})
+                         {"blocks": report, "aliases": aliases, "errors": errors})
                     print(f"    {a['pageid']}: блоков с правкой {len(report)}, полей "
-                          f"{sum(len(b['fields']) for b in report)}, Alias пропущено {len(aliases)}")
+                          f"{sum(len(b['fields']) for b in report)}, Alias пропущено {len(aliases)}, не прочитано {len(errors)}")
                     res = {"content": [{"type": "text", "text": "ok"}]}
                 elif op["tool"] == "post_typograf":  # неразрывные пробелы в посте ленты, остальное как было
                     a = sub(op["args"])

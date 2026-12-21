@@ -223,6 +223,51 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"«{a['contains']}» на {a['pageid']}: блоков {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "cards":  # карточки-ссылки по образцу первой карточки блока src; новый блок или существующий
+                    a = sub(op["args"])
+                    import copy as _cp
+                    def rd(pg, rid, tab):
+                        return json.loads(c.call("edit_record", {"pageid": pg, "projectid": a["projectid"], "recordid": rid,
+                                                                 "tab": tab})["content"][0]["text"])["record"]
+                    srcc = rd(a["src_pageid"], a["src_recordid"], "content")
+                    lf = [k for k, v in srcc.items() if isinstance(v, str) and v.lstrip().startswith("[{") and a["src_marker"] in v]
+                    if len(lf) != 1:
+                        raise RuntimeError(f"поле списка с «{a['src_marker']}»: {lf}")
+                    lf = lf[0]
+                    tmpl = json.loads(srcc[lf])[0]
+                    items = []
+                    for m in a["items"]:
+                        it = _cp.deepcopy(tmpl)
+                        hit = set()
+                        for k, v in it.items():
+                            if isinstance(v, str) and v in m:
+                                it[k] = m[v]; hit.add(v)
+                        if hit != set(m):
+                            raise RuntimeError(f"в образце не найдено: {set(m) - hit}")
+                        items.append(it)
+                    fields = {lf: json.dumps(items, ensure_ascii=False)}
+                    fields.update(a.get("content", {}))
+                    if a.get("recordid"):
+                        rid = int(a["recordid"])
+                    else:
+                        st = rd(a["src_pageid"], a["src_recordid"], "settings")
+                        st = {k: v for k, v in st.items() if k not in ("recordid", "pageid", "projectid", "tplid", "id")}
+                        st.update(a.get("settings", {}))
+                        add = {"pageid": a["pageid"], "projectid": a["projectid"], "tplid": a["tplid"]}
+                        for k in ("afterid", "beforeid"):
+                            if a.get(k):
+                                add[k] = int(a[k])
+                        r0 = c.call("add_record", add)
+                        import re as _rx
+                        rid = int(_rx.search(r"\d{6,}", " ".join(x.get("text", "") for x in r0.get("content", []))).group(0))
+                        c.call("update_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": rid,
+                                                 "tab": "settings", "fields": st})
+                        srcf = {k: v for k, v in srcc.items() if k != lf and k not in ("recordid", "pageid", "projectid", "tplid", "id")}
+                        fields = dict(srcf, **fields)
+                    c.call("update_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": rid,
+                                             "tab": "content", "fields": fields})
+                    print(f"    карточек {len(items)} в блоке {rid}")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "page_texts":  # все тексты своих блоков страницы -> page_texts_<id>.md
                     a = sub(op["args"])
                     import re as _re, html as _h

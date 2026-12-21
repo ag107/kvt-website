@@ -1,0 +1,147 @@
+[
+ {
+  "tool": "cards",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 429078809,
+   "src_recordid": 6364772001,
+   "src_marker": "/blog/malo-vyplatili-po-osago",
+   "tplid": 649,
+   "pageid": 429078809,
+   "recordid": 6364772001,
+   "items": [
+    {
+     "Страховая": "Страховая",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
+     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+    },
+    {
+     "Страховая": "Виновник",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
+     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "find_alias",
+  "as": "h38117774",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "aliasrecord": 7103677001
+  }
+ },
+ {
+  "tool": "cards",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 429078809,
+   "src_recordid": 6364772001,
+   "src_marker": "/blog/malo-vyplatili-po-osago",
+   "tplid": 649,
+   "pageid": 38117774,
+   "beforeid": "$h38117774",
+   "items": [
+    {
+     "Страховая": "Виновник",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
+     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+    },
+    {
+     "Страховая": "Страховая",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
+     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "find_alias",
+  "as": "h38121450",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "aliasrecord": 7103677001
+  }
+ },
+ {
+  "tool": "cards",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 429078809,
+   "src_recordid": 6364772001,
+   "src_marker": "/blog/malo-vyplatili-po-osago",
+   "tplid": 649,
+   "pageid": 38121450,
+   "beforeid": "$h38121450",
+   "items": [
+    {
+     "Страховая": "Страховая",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
+     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+    },
+    {
+     "Страховая": "Виновник",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
+     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "cards",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 429078809,
+   "src_recordid": 6364772001,
+   "src_marker": "/blog/malo-vyplatili-po-osago",
+   "tplid": 649,
+   "pageid": 15162056,
+   "beforeid": 540933415,
+   "items": [
+    {
+     "Страховая": "Виновник",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "ДТП без&nbsp;ОСАГО у&nbsp;виновника: как&nbsp;получить ущерб",
+     "/blog/malo-vyplatili-po-osago": "/blog/dtp-bez-osago-u-vinovnika"
+    },
+    {
+     "Страховая": "Страховая",
+     "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать": "Страховая насчитала мало по&nbsp;ОСАГО: что&nbsp;делать",
+     "/blog/malo-vyplatili-po-osago": "/blog/malo-vyplatili-po-osago"
+    }
+   ],
+   "content": {
+    "title": "Статьи"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056
+  }
+ }
+]

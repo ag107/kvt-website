@@ -1,0 +1,9 @@
+[
+ {
+  "tool": "tpls_list",
+  "args": {
+   "category_id": 10
+  },
+  "save": "tpls_cat10.json"
+ }
+]

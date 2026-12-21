@@ -198,7 +198,11 @@ def main():
                     rid = int(m.group(0))
                     base = {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": rid}
                     c.call("update_record", dict(base, tab="settings", fields=st))
-                    res = c.call("update_record", dict(base, tab="content", fields=a["content"]))
+                    srcc = json.loads(c.call("edit_record", {"pageid": a["src_pageid"], "projectid": a["projectid"],
+                                                             "recordid": a["src_recordid"], "tab": "content"})["content"][0]["text"])
+                    cf = {k: "" for k in srcc.get("fields", {}) if k not in a["content"] and not srcc["record"].get(k)}
+                    cf.update(a["content"])  # пустые поля образца тоже пустые: без текста-заглушки Tilda
+                    res = c.call("update_record", dict(base, tab="content", fields=cf))
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "find_own":  # свой блок страницы, в тексте которого есть contains -> $as
                     a = sub(op["args"])

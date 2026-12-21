@@ -282,6 +282,31 @@ def main():
                                              "tab": "content", "fields": fields})
                     print(f"    карточек {len(items)} в блоке {rid}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
+                elif op["tool"] == "card_img":  # загрузить фото и поставить в карточки, где li_title содержит match
+                    a = sub(op["args"])
+                    import re as _rx
+                    up = c.call("upload_image", {"projectid": a["projectid"], "images": [{"image_url": a["image_url"]}]})
+                    utxt = " ".join(x.get("text", "") for x in up.get("content", []))
+                    m = _rx.search(r"https://static\.tildacdn\.com/[^\"\s\\]+", utxt.replace("\\/", "/"))
+                    if not m:
+                        raise RuntimeError(f"upload_image без ссылки: {utxt[:200]}")
+                    url = m.group(0)
+                    print(f"    фото: {url}")
+                    for pg, rid, match in a["targets"]:
+                        base = {"pageid": pg, "projectid": a["projectid"], "recordid": rid}
+                        rec = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])["record"]
+                        done = 0
+                        for k, v in rec.items():
+                            if isinstance(v, str) and v.lstrip().startswith("[") and "li_title" in v:
+                                lst = json.loads(v)
+                                for it in lst:
+                                    if match in it.get("li_title", "").replace("&nbsp;", " ").replace("\u00a0", " "):
+                                        it["li_img"] = url; it["li_imgalt"] = a.get("alt", ""); done += 1
+                                if done:
+                                    c.call("update_record", dict(base, tab="content", fields={k: json.dumps(lst, ensure_ascii=False)}))
+                        if done != 1:
+                            raise RuntimeError(f"{rid}: карточек с «{match}» — {done}")
+                    res = {"content": [{"type": "text", "text": url}]}
                 elif op["tool"] == "page_texts":  # все тексты своих блоков страницы -> page_texts_<id>.md
                     a = sub(op["args"])
                     import re as _re, html as _h

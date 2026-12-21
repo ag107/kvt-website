@@ -1,0 +1,39 @@
+[
+ {
+  "tool": "card_img",
+  "args": {
+   "projectid": 3181437,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/IMG_0302.jpg",
+   "alt": "Эксперт КВ-Техно осматривает повреждённую машину после ДТП",
+   "targets": [
+    [
+     15162056,
+     7112218401,
+     "ДТП без ОСАГО"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "card_img",
+  "args": {
+   "projectid": 3181437,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/IMG_0021.jpg",
+   "alt": "Эксперт КВ-Техно составляет акт осмотра машины в сервисе",
+   "targets": [
+    [
+     15162056,
+     7112218401,
+     "Страховая насчитала мало"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15162056
+  }
+ }
+]

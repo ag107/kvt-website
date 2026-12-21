@@ -1052,9 +1052,7 @@ a[name="kv-plate-dark"] + .t-rec:has(+ a[name="kv-plate-dark-note"]) .t580 { pad
    заголовок и текст карточки по левому краю фото (было 24 px отступа внутри).
    На 360 лента остаётся в столбик, без налезания. */
 a[name="kv-cases"] + .t-rec .t-cms__card__cell_txt { padding-left: 0 !important; padding-right: 0 !important; }
-@media screen and (min-width: 961px) {
-  a[name="kv-cases"] + .t-rec .t2823__items { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 24px !important; }
-}
+/* 21.12: сетка 3 колонки через CSS убрана — ломала слайдер; ряд и зазор задаются настройками блока (blocks=3, columns_padd=24). */
 
 /* uc-kv-stages · 513 без цены: «Как получить возмещение» на заливе — вертикальный список,
    одна строка на всю ширину, номер и заголовок, под ним текст до 620 px · 08.12 */

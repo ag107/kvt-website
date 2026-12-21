@@ -1,0 +1,130 @@
+[
+ {
+  "tool": "head_remove_rules",
+  "args": {
+   "projectid": 3181437,
+   "prefix": "a[name=\"kv-cases\"] + .t-rec .t2823__items",
+   "expect_min": 1
+  },
+  "show": true
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": 6476652301,
+   "tab": "settings",
+   "fields": {
+    "input1": "6",
+    "arw_color": "#14213D",
+    "arw_colorhover": "#14213D",
+    "arw_bgcolorhover": "#F09A0C",
+    "arw_bgopacity": "100",
+    "arw_bgopacityhover": "100"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437,
+   "recordid": 6476652301,
+   "tab": "settings"
+  },
+  "expect": "F09A0C",
+  "save": "cases_slider_after.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 429078809,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 15092144,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117774,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117786,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38146035,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446728,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446732,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446750,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446756,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38446758,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38465811,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67221911,
+   "projectid": 3181437
+  }
+ }
+]

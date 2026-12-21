@@ -1,0 +1,117 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "settings",
+   "set": {
+    "height": "280px",
+    "valign": "bottom",
+    "blockbackground": "#FFFFFF",
+    "margintop_res_480": "56px",
+    "uptitle_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509,
+   "recordid": 7114899201,
+   "tab": "settings",
+   "set": {
+    "width": "12",
+    "img_borderradius": "24px",
+    "img_borderradius_res_480": "16px",
+    "checkbox1": "y",
+    "margintop": "0px",
+    "margintop_res_480": "8px",
+    "marginbottom": "0px",
+    "marginbottom_res_480": "0px",
+    "animationoff": "on"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 6630280701,
+   "tab": "content",
+   "set": {
+    "uptitle": "Блог · Страховая",
+    "buttontitle": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": 6630280701,
+   "tab": "settings",
+   "set": {
+    "height": "280px",
+    "valign": "bottom",
+    "blockbackground": "#FFFFFF",
+    "margintop_res_480": "56px",
+    "uptitle_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_like",
+  "as": "img2",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "tplid": 3,
+   "afterid": 6630280701,
+   "src_pageid": 441979509,
+   "src_recordid": 7114899201,
+   "settings": {
+    "width": "12",
+    "img_borderradius": "24px",
+    "img_borderradius_res_480": "16px",
+    "checkbox1": "y",
+    "margintop": "0px",
+    "margintop_res_480": "8px",
+    "marginbottom": "0px",
+    "marginbottom_res_480": "0px",
+    "animationoff": "on"
+   },
+   "content": {
+    "img_alt": "Эксперт КВ-Техно осматривает разбитую переднюю часть машины"
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835,
+   "recordid": "$img2",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/IMG_0006_wide.jpg",
+   "alt": "Эксперт КВ-Техно осматривает разбитую переднюю часть машины"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 64298835
+  }
+ }
+]

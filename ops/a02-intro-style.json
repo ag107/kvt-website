@@ -1,5 +1,26 @@
 [
  {
+  "tool": "copy_fields",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 64298835,
+   "src_recordid": 6630280701,
+   "pageid": 441979509,
+   "recordid": 6517690901,
+   "tab": "settings",
+   "fields": [
+    "margintop_res_480"
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979509
+  }
+ },
+ {
   "tool": "edit_record",
   "args": {
    "projectid": 3181437,
@@ -34,31 +55,10 @@
   }
  },
  {
-  "tool": "copy_fields",
-  "args": {
-   "projectid": 3181437,
-   "src_pageid": 64298835,
-   "src_recordid": 6630280701,
-   "pageid": 441979509,
-   "recordid": 6517690901,
-   "tab": "settings",
-   "fields": [
-    "margintop_res_480"
-   ]
-  }
- },
- {
   "tool": "publish_page",
   "args": {
    "projectid": 3181437,
    "pageid": 64298835
-  }
- },
- {
-  "tool": "publish_page",
-  "args": {
-   "projectid": 3181437,
-   "pageid": 441979509
   }
  }
 ]

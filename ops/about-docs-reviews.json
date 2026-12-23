@@ -1,0 +1,259 @@
+[
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437
+  },
+  "save": "about_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": 254303613,
+   "tab": "content"
+  },
+  "save": "about_spravka_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": 254303613,
+   "tab": "settings"
+  },
+  "save": "about_spravka_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": 6630274801,
+   "tab": "content"
+  },
+  "save": "about_hero_content.json"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "aliasrecord": 747749883
+  },
+  "as": "docs"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "aliasrecord": 823013495
+  },
+  "as": "rev"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$docs"
+  },
+  "as": "d0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302115301"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d0"
+  },
+  "as": "d1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302125401"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d1"
+  },
+  "as": "d2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302127301"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d2"
+  },
+  "as": "d3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302131001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d3"
+  },
+  "as": "d4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302132801"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$d4"
+  },
+  "as": "d5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$d5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6302138201"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$rev"
+  },
+  "as": "r0"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$r0",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "6351401801"
+   }
+  }
+ },
+ {
+  "tool": "repoint_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "source_pageid": 415637809,
+   "match": "vladimir-gorobets-kv.jpg",
+   "to": 6503227401
+  }
+ },
+ {
+  "tool": "hide_blocks",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "records": [
+    308559395
+   ],
+   "aliases": [
+    383136700,
+    416110067,
+    826531983,
+    747731027,
+    747746890,
+    747748476,
+    747744539,
+    747749883,
+    823013495
+   ]
+  }
+ },
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "about_after.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437
+  }
+ }
+]

@@ -512,6 +512,54 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"Alias на {a['aliasrecord']} на странице {a['pageid']}: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]["recordid"]})}]}
+                elif op["tool"] == "hide_blocks":  # скрыть блоки: по recordid (records) и по оригиналу Alias (aliases); уже скрытые остаются скрытыми
+                    a = sub(op["args"])
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", pg).get("content", [])))
+                    todo = []
+                    for rid in a.get("records", []):
+                        if not any(str(r["recordid"]) == str(rid) for r in recs):
+                            print(f"    {rid}: блока на странице нет — пропуск")
+                            continue
+                        todo.append((rid, int(rid)))
+                    for al in a.get("aliases", []):
+                        hit = [r for r in recs if str(r.get("aliasrecord")) == str(al)]
+                        if not hit:
+                            print(f"    Alias на {al}: на странице нет — пропуск")
+                        todo += [(al, int(r["recordid"])) for r in hit]
+                    done = []
+                    for name, rid in todo:
+                        for step in (1, 2):  # инструмент — переключатель: вернул n, значит блок был скрыт — переключаем обратно
+                            t = " ".join(x.get("text", "") for x in c.call("toggle_page_block_visibility", dict(pg, recordid=rid)).get("content", []))
+                            st = re.findall(r'(?<![A-Za-z0-9])[yn](?![A-Za-z0-9])', t)
+                            if len(st) != 1:
+                                raise RuntimeError(f"{rid}: непонятный ответ переключателя: {t[:150]}")
+                            if st[0] == "y":
+                                break
+                        else:
+                            raise RuntimeError(f"{rid}: не удалось скрыть")
+                        done.append({"original": str(name), "recordid": rid, "was_hidden": step == 2})
+                        print(f"    скрыт {rid} ({name})" + (" — был скрыт и раньше" if step == 2 else ""))
+                    res = {"content": [{"type": "text", "text": json.dumps(done)}]}
+                elif op["tool"] == "repoint_alias":  # Alias, чей оригинал содержит match в content, перевести на другой оригинал (to)
+                    a = sub(op["args"])
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", pg).get("content", [])))
+                    hit = []
+                    for r in recs:
+                        if not r.get("aliasrecord"):
+                            continue
+                        try:
+                            e = c.call("edit_record", {"pageid": a["source_pageid"], "projectid": a["projectid"], "recordid": int(r["aliasrecord"]), "tab": "content"})
+                            e = json.loads(e["content"][0]["text"])["record"]
+                        except (RuntimeError, ValueError, KeyError):
+                            continue  # оригинал на другой странице
+                        if str(e.get("pageid")) == str(a["source_pageid"]) and a["match"] in json.dumps(e, ensure_ascii=False).replace("\\/", "/"):
+                            hit.append(r)
+                    if len(hit) != 1:
+                        raise RuntimeError(f"Alias с «{a['match']}» на странице {a['pageid']}: найдено {len(hit)}")
+                    print(f"    Alias {hit[0]['recordid']}: {hit[0]['aliasrecord']} -> {a['to']}")
+                    res = c.call("update_record", dict(pg, recordid=int(hit[0]["recordid"]), tab="content", fields={"aliasrecord": str(a["to"])}))
                 elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
                     a = sub(op["args"])
                     cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})

@@ -1,0 +1,46 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637709,
+   "recordid": 6265530101,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     "page:location.pathname})",
+     "page:location.pathname,ym:(document.cookie.match(/(?:^|; )_ym_uid=(\\d+)/)||[])[1]||\"\"})"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637709
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 19013450
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 14999744
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809
+  }
+ }
+]

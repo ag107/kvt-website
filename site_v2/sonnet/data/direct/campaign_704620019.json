@@ -1,0 +1,424 @@
+{
+ "campaign": {
+  "Campaigns": [
+   {
+    "TimeZone": "Europe/Moscow",
+    "Id": 704620019,
+    "Name": "Организация в Поиске КВ-ТЕХНО ЕПК №25 от 04-11-2025",
+    "StartDate": "2025-11-04",
+    "Type": "TEXT_CAMPAIGN",
+    "Status": "ACCEPTED",
+    "State": "ON",
+    "StatusClarification": "Идут показы",
+    "Statistics": {
+     "Clicks": 303,
+     "Impressions": 71456
+    },
+    "DailyBudget": null,
+    "EndDate": null,
+    "NegativeKeywords": null,
+    "BlockedIps": null,
+    "ExcludedSites": null,
+    "TextCampaign": {
+     "BiddingStrategy": {
+      "Search": {
+       "BiddingStrategyType": "PAY_FOR_CONVERSION_MULTIPLE_GOALS",
+       "PayForConversionMultipleGoals": {
+        "WeeklySpendLimit": 5000000000,
+        "BudgetType": "WEEKLY_BUDGET"
+       }
+      },
+      "Network": {
+       "BiddingStrategyType": "SERVING_OFF"
+      }
+     },
+     "Settings": [
+      {
+       "Option": "ADD_METRICA_TAG",
+       "Value": "NO"
+      },
+      {
+       "Option": "ADD_OPENSTAT_TAG",
+       "Value": "NO"
+      },
+      {
+       "Option": "ADD_TO_FAVORITES",
+       "Value": "NO"
+      },
+      {
+       "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "DAILY_BUDGET_ALLOWED",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_COMPANY_INFO",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_EXTENDED_AD_TITLE",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_SITE_MONITORING",
+       "Value": "NO"
+      },
+      {
+       "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+       "Value": "NO"
+      },
+      {
+       "Option": "MAINTAIN_NETWORK_CPC",
+       "Value": "NO"
+      },
+      {
+       "Option": "REQUIRE_SERVICING",
+       "Value": "NO"
+      },
+      {
+       "Option": "SHARED_ACCOUNT_ENABLED",
+       "Value": "YES"
+      },
+      {
+       "Option": "ALTERNATIVE_TEXTS_ENABLED",
+       "Value": "YES"
+      }
+     ],
+     "TrackingParams": "type={source_type}&source={source}&block={position_type}&pos={position}&key={keyword}&campaign={campaign_id}&name={campaign_name}&name_lat={campaign_name_lat}&retargeting={retargeting_id}&ad={ad_id}&phrase={phrase_id}&gbid={gbid}&device={device_type}&region={region_id}&region_name={region_name}",
+     "PriorityGoals": {
+      "Items": [
+       {
+        "GoalId": 310872405,
+        "Value": 500000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343018669,
+        "Value": 50000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343018670,
+        "Value": 20000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343018671,
+        "Value": 50000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343018674,
+        "Value": 10000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343125177,
+        "Value": 70000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 343125178,
+        "Value": 70000000,
+        "IsMetrikaSourceOfValue": "NO"
+       }
+      ]
+     },
+     "CounterIds": {
+      "Items": [
+       69311524,
+       98189971
+      ]
+     },
+     "RelevantKeywords": null,
+     "AttributionModel": "AUTO"
+    },
+    "TimeTargeting": {
+     "HolidaysSchedule": {
+      "SuspendOnHolidays": "YES"
+     },
+     "Schedule": {
+      "Items": [
+       "1,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "2,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "3,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "4,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "5,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "6,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100",
+       "7,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100"
+      ]
+     },
+     "ConsiderWorkingWeekends": "YES"
+    }
+   }
+  ]
+ },
+ "adgroups": {
+  "AdGroups": [
+   {
+    "Id": 5674673702,
+    "Name": "Новая группа",
+    "Status": "ACCEPTED",
+    "Type": "TEXT_AD_GROUP",
+    "ServingStatus": "ELIGIBLE",
+    "RegionIds": [
+     1
+    ],
+    "NegativeKeywords": null
+   }
+  ]
+ },
+ "ads": {
+  "Ads": [
+   {
+    "Id": 17389538726,
+    "AdGroupId": 5674673702,
+    "Status": "ACCEPTED",
+    "State": "ON",
+    "StatusClarification": "Идут показы.",
+    "Type": "TEXT_AD",
+    "Subtype": "NONE",
+    "TextAd": {
+     "Text": "17 лет в независимой экспертизе, онлайн консультация по документам и фото от 0 руб.",
+     "Title": "Независимая экспертиза автомобиля в Москве",
+     "Title2": null,
+     "Href": "https://kv-techno.ru/",
+     "DisplayUrlPath": null,
+     "BusinessId": 84879313897,
+     "PreferVCardOverBusiness": "NO",
+     "VCardId": null,
+     "SitelinkSetId": null,
+     "AdExtensions": []
+    }
+   }
+  ]
+ },
+ "keywords": {
+  "Keywords": [
+   {
+    "Id": 55971182491,
+    "Keyword": "автоэкспертиза",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182492,
+    "Keyword": "независимая экспертиза автомобиля после дтп москва",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182493,
+    "Keyword": "независимая экспертиза автомобиля после дтп",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182494,
+    "Keyword": "независимая экспертиза после дтп",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182495,
+    "Keyword": "независимая экспертиза в москве",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182496,
+    "Keyword": "независимая экспертиза автомобиля",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182497,
+    "Keyword": "независимая оценка ущерба",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182498,
+    "Keyword": "оценка ущерба квартиры",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182499,
+    "Keyword": "оценка авто для нотариуса",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182500,
+    "Keyword": "экспертиза двигателя автомобиля",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182501,
+    "Keyword": "приемка автомобиля из ремонта",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182502,
+    "Keyword": "проверка выплат по осаго",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182503,
+    "Keyword": "автоюрист москва",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182504,
+    "Keyword": "автоюрист по дтп",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182505,
+    "Keyword": "автоюрист по дтп в москве",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182506,
+    "Keyword": "экспертиза упавшее дерево",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182507,
+    "Keyword": "техническая экспертиза оборудования",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182508,
+    "Keyword": "экспертиза спецтехники",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182509,
+    "Keyword": "независимая экспертиза автомобиля для суда",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182510,
+    "Keyword": "экспертиза мотоцикла",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182511,
+    "Keyword": "экспертиза грузовых автомобилей",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182512,
+    "Keyword": "экспертиза полуприцепов",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182513,
+    "Keyword": "экспертиза тракторов",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182514,
+    "Keyword": "экспертиза после дтп",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 55971182515,
+    "Keyword": "оценка после дтп",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   },
+   {
+    "Id": 205674673702,
+    "Keyword": "---autotargeting",
+    "AdGroupId": 5674673702,
+    "State": "ON",
+    "Status": "ACCEPTED",
+    "ServingStatus": "ELIGIBLE"
+   }
+  ]
+ },
+ "goals_used_in_report": [
+  310872405,
+  343018669,
+  343018670,
+  343018671,
+  343018674,
+  343125177,
+  343125178
+ ],
+ "errors": {}
+}

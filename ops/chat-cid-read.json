@@ -1,0 +1,21 @@
+[
+ {
+  "tool": "find_own",
+  "as": "chat2",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637709,
+   "contains": "web-chat-slots"
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637709,
+   "recordid": "$chat2",
+   "tab": "content"
+  },
+  "save": "chat2_content.json"
+ }
+]

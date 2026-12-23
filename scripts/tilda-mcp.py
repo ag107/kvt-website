@@ -560,6 +560,21 @@ def main():
                         raise RuntimeError(f"Alias с «{a['match']}» на странице {a['pageid']}: найдено {len(hit)}")
                     print(f"    Alias {hit[0]['recordid']}: {hit[0]['aliasrecord']} -> {a['to']}")
                     res = c.call("update_record", dict(pg, recordid=int(hit[0]["recordid"]), tab="content", fields={"aliasrecord": str(a["to"])}))
+                elif op["tool"] == "find_original":  # оригинал со страницы source_pageid, чей Alias стоит на pageid и чей content содержит match -> $as
+                    a = sub(op["args"])
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]}).get("content", [])))
+                    hit = []
+                    for al in sorted({str(r["aliasrecord"]) for r in recs if r.get("aliasrecord")}):
+                        try:
+                            e = c.call("edit_record", {"pageid": a["source_pageid"], "projectid": a["projectid"], "recordid": int(al), "tab": "content"})
+                            e = json.loads(e["content"][0]["text"])["record"]
+                        except (RuntimeError, ValueError, KeyError):
+                            continue  # оригинал на другой странице
+                        if str(e.get("pageid")) == str(a["source_pageid"]) and a["match"] in json.dumps(e, ensure_ascii=False).replace("\\/", "/"):
+                            hit.append(al)
+                    if len(hit) != 1:
+                        raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
                 elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
                     a = sub(op["args"])
                     cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})

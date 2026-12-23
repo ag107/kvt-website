@@ -19,6 +19,7 @@ args = sys.argv[1:]
 def arg(name, default=None):
     return args[args.index(name) + 1] if name in args and args.index(name) + 1 < len(args) else default
 D1, D2 = arg("--from", "2026-09-22"), arg("--to", "2026-12-20")
+PREFIX = arg("--prefix", "tracking")  # другой счётчик — другой префикс файлов, чтобы не затереть основные
 
 env = {}
 for fn in (arg("--env") or "~/mcp/yandex-ads-mcp/.env", ".env.local"):
@@ -59,6 +60,7 @@ os.makedirs(OUT, exist_ok=True)
 MGMT = "https://api-metrika.yandex.net/management/v1/counter/%s" % COUNTER
 
 def write(name, header, rows):
+    name = name.replace("tracking", PREFIX, 1)
     with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(header)
@@ -132,6 +134,6 @@ info = {"error": err} if err else {k: (c or {}).get("counter", {}).get(k) for k 
         ("id", "site", "status", "offline_options", "code_options", "webvisor", "time_zone_name")}
 up, err = get(MGMT + "/offline_conversions/uploadings")
 info["offline_uploadings"] = {"error": err} if err else len((up or {}).get("uploadings", []))
-with open(os.path.join(OUT, "tracking_counter.json"), "w", encoding="utf-8") as f:
+with open(os.path.join(OUT, PREFIX + "_counter.json"), "w", encoding="utf-8") as f:
     json.dump(info, f, ensure_ascii=False, indent=1)
-print("tracking_counter.json: офлайн-загрузок —", info["offline_uploadings"])
+print(PREFIX + "_counter.json: офлайн-загрузок —", info["offline_uploadings"])

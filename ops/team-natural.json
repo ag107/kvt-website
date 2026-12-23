@@ -17,7 +17,7 @@
    "recordid": 6351401701,
    "tab": "content"
   },
-  "save": "team_kan_content_before_color.json"
+  "save": "team_kan_content_before_natural.json"
  },
  {
   "tool": "edit_record",
@@ -27,7 +27,7 @@
    "recordid": 6351401701,
    "tab": "settings"
   },
-  "save": "team_kan_settings_before_color.json"
+  "save": "team_kan_settings_before_natural.json"
  },
  {
   "tool": "edit_record",
@@ -37,7 +37,7 @@
    "recordid": "$law",
    "tab": "content"
   },
-  "save": "team_law_content_before_color.json"
+  "save": "team_law_content_before_natural.json"
  },
  {
   "tool": "edit_record",
@@ -47,7 +47,7 @@
    "recordid": "$law",
    "tab": "settings"
   },
-  "save": "team_law_settings_before_color.json"
+  "save": "team_law_settings_before_natural.json"
  },
  {
   "tool": "edit_record",
@@ -57,7 +57,7 @@
    "recordid": 6503227401,
    "tab": "content"
   },
-  "save": "team_gor_content_before_color.json"
+  "save": "team_gor_content_before_natural.json"
  },
  {
   "tool": "edit_record",
@@ -67,7 +67,7 @@
    "recordid": 6503227401,
    "tab": "settings"
   },
-  "save": "team_gor_settings_before_color.json"
+  "save": "team_gor_settings_before_natural.json"
  },
  {
   "tool": "patch",
@@ -120,7 +120,7 @@
    "projectid": 3181437,
    "pageid": 415637809,
    "recordid": 6351401701,
-   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-color.jpg",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-natural.jpg",
    "alt": "Виктор Канушин"
   }
  },
@@ -132,7 +132,7 @@
    "recordid": 6351401701,
    "tab": "content"
   },
-  "expect": "team-kanushin-color"
+  "expect": "team-kanushin-natural"
  },
  {
   "tool": "set_img",
@@ -140,7 +140,7 @@
    "projectid": 3181437,
    "pageid": 415637809,
    "recordid": "$law",
-   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-color.jpg",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-natural.jpg",
    "alt": "Игорь Озеров"
   }
  },
@@ -152,7 +152,7 @@
    "recordid": "$law",
    "tab": "content"
   },
-  "expect": "team-ozerov-color"
+  "expect": "team-ozerov-natural"
  },
  {
   "tool": "set_img",
@@ -160,7 +160,7 @@
    "projectid": 3181437,
    "pageid": 415637809,
    "recordid": 6503227401,
-   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-color.jpg",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-natural.jpg",
    "alt": "Владимир Горобец"
   }
  },
@@ -172,7 +172,7 @@
    "recordid": 6503227401,
    "tab": "content"
   },
-  "expect": "team-gorobets-color"
+  "expect": "team-gorobets-natural"
  },
  {
   "tool": "publish_page",

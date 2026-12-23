@@ -1,0 +1,184 @@
+[
+ {
+  "tool": "get_page_records",
+  "args": {
+   "pageid": 448749009,
+   "projectid": 3181437,
+   "include_html": true
+  },
+  "save": "home_v5_records.json"
+ },
+ {
+  "tool": "get_page_settings",
+  "args": {
+   "pageid": 448749009,
+   "projectid": 3181437
+  },
+  "save": "home_v5_settings.json"
+ },
+ {
+  "tool": "get_page_settings",
+  "args": {
+   "pageid": 19013450,
+   "projectid": 3181437
+  },
+  "save": "home_live_settings.json"
+ },
+ {
+  "tool": "get_project_settings",
+  "args": {
+   "projectid": 3181437
+  },
+  "save": "home_project_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593292301,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "home_v5_6593292301_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593292301,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593292301_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593302401,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "home_v5_6593302401_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593302401,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593302401_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593303001,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "home_v5_6593303001_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593303001,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593303001_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593311901,
+   "projectid": 3181437,
+   "tab": "content"
+  },
+  "save": "home_v5_6593311901_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593311901,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593311901_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593292701,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593292701_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593298901,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593298901_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593302301,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593302301_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593302801,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593302801_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593304001,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593304001_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593305301,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593305301_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 448749009,
+   "recordid": 6593296601,
+   "projectid": 3181437,
+   "tab": "settings"
+  },
+  "save": "home_v5_6593296601_settings.json"
+ }
+]

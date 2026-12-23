@@ -8,14 +8,16 @@
     python3 scripts/direct-apply.py --apply    # записать
 
 Что меняется:
-  1. цель стратегии «Чат: заявка отправлена» (714781435) — 500 ₽; остальные цели и недельный бюджет 5 000 ₽ не трогаются;
-  2. текст объявления 17389538726: «17 лет» → «18 лет» (объявление уйдёт на модерацию).
-Быстрые ссылки — позже, после проверки посадочных. Результат: site_v2/sonnet/data/direct/apply_<время>.json
+  1. цель стратегии «Чат: заявка отправлена» (714781435) — 200 ₽; остальные цели и недельный бюджет 5 000 ₽ не трогаются;
+  2. объявление 17389538726: второй заголовок и новый текст с ценой (уйдёт на модерацию); ссылка «/» не меняется;
+  3. разметка ссылок для Метрики (yclid) — включить. Результат: site_v2/sonnet/data/direct/apply_<время>.json
 """
 import json, os, subprocess, sys, tempfile, time
 
 CID, AD_ID = 704620019, 17389538726
-GOAL_CHAT, GOAL_VALUE_RUB = 714781435, 500
+GOAL_CHAT, GOAL_VALUE_RUB = 714781435, 200  # Шеф 23.12: «можно и меньше, 150-250 ₽, это не звонок»
+NEW_TITLE2 = "Заключение от 12 000 ₽"
+NEW_TEXT = "18 лет опыта. Заключение для претензии и суда. Платите в два этапа по 6 000 ₽."
 APPLY = "--apply" in sys.argv
 OUT = "site_v2/sonnet/data/direct"
 
@@ -65,12 +67,12 @@ def check_results(res, key):
 
 # Текущее состояние
 camp = call("campaigns", "get", {"SelectionCriteria": {"Ids": [CID]}, "FieldNames": ["Id", "Name"],
-            "TextCampaignFieldNames": ["PriorityGoals", "BiddingStrategy", "CounterIds"]})["Campaigns"][0]
+            "TextCampaignFieldNames": ["PriorityGoals", "BiddingStrategy", "CounterIds", "Settings"]})["Campaigns"][0]
 tc = camp["TextCampaign"]
 goals = {g["GoalId"]: g["Value"] / 1e6 for g in (tc.get("PriorityGoals") or {}).get("Items", [])}
 weekly = tc["BiddingStrategy"]["Search"].get("PayForConversionMultipleGoals", {}).get("WeeklySpendLimit")
 ad = call("ads", "get", {"SelectionCriteria": {"Ids": [AD_ID]}, "FieldNames": ["Id", "Status"],
-          "TextAdFieldNames": ["Title", "Text"]})["Ads"][0]
+          "TextAdFieldNames": ["Title", "Title2", "Text"]})["Ads"][0]
 text = ad["TextAd"]["Text"]
 
 print("Кампания:", camp["Name"])
@@ -82,15 +84,17 @@ if goals.get(GOAL_CHAT) == GOAL_VALUE_RUB:
 else:
     plan.append("goal")
     print("  + цель %s «Чат: заявка отправлена» = %d ₽" % (GOAL_CHAT, GOAL_VALUE_RUB))
-print("Объявление:", text)
-if "18 лет" in text:
-    print("  «18 лет» уже стоит — пропуск")
-elif text.count("17 лет") == 1:
-    new_text = text.replace("17 лет", "18 лет")
-    plan.append("text")
-    print("  станет:   ", new_text, "(%d знаков)" % len(new_text))
+print("Объявление:", ad["TextAd"]["Title"], "|", ad["TextAd"].get("Title2"), "|", text)
+if text == NEW_TEXT and ad["TextAd"].get("Title2") == NEW_TITLE2:
+    print("  текст уже новый — пропуск")
 else:
-    print("  «17 лет» в тексте не найдено ровно один раз — текст не трогаю")
+    plan.append("text")
+    print("  станет:   ", ad["TextAd"]["Title"], "|", NEW_TITLE2, "|", NEW_TEXT)
+metrica_tag = {o["Option"]: o["Value"] for o in tc.get("Settings", [])}.get("ADD_METRICA_TAG")
+print("Разметка для Метрики (yclid):", metrica_tag)
+if metrica_tag != "YES":
+    plan.append("tag")
+    print("  станет: YES")
 
 if not APPLY:
     print("\nПроверка. Чтобы записать: python3 scripts/direct-apply.py --apply")
@@ -106,10 +110,16 @@ if "goal" in plan:
     log["done"].append("goal %s = %d" % (GOAL_CHAT, GOAL_VALUE_RUB))
     print("OK цель добавлена")
 if "text" in plan:
-    res = call("ads", "update", {"Ads": [{"Id": AD_ID, "TextAd": {"Text": new_text}}]})
+    res = call("ads", "update", {"Ads": [{"Id": AD_ID, "TextAd": {"Title2": NEW_TITLE2, "Text": NEW_TEXT}}]})
     check_results(res, "UpdateResults")
-    log["done"].append("text 18 лет")
+    log["done"].append("title2 + text")
     print("OK текст обновлён — объявление на модерации")
+if "tag" in plan:
+    res = call("campaigns", "update", {"Campaigns": [{"Id": CID, "TextCampaign": {"Settings": [
+        {"Option": "ADD_METRICA_TAG", "Value": "YES"}]}}]})
+    check_results(res, "UpdateResults")
+    log["done"].append("ADD_METRICA_TAG YES")
+    print("OK разметка для Метрики включена")
 after = call("campaigns", "get", {"SelectionCriteria": {"Ids": [CID]}, "FieldNames": ["Id"],
              "TextCampaignFieldNames": ["PriorityGoals"]})["Campaigns"][0]
 log["after_goals"] = {g["GoalId"]: g["Value"] / 1e6 for g in after["TextCampaign"]["PriorityGoals"]["Items"]}

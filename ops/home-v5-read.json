@@ -25,13 +25,6 @@
   "save": "home_live_settings.json"
  },
  {
-  "tool": "get_project_settings",
-  "args": {
-   "projectid": 3181437
-  },
-  "save": "home_project_settings.json"
- },
- {
   "tool": "edit_record",
   "args": {
    "pageid": 448749009,

@@ -1,0 +1,363 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 415637809,
+   "recordid": 7238679001,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "color": "#FCA311",
+    "opacity": "100",
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px",
+    "animationoff": "on"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bprefix": "1",
+    "bcolumns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 246511730,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "margintop_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 6710198201
+  },
+  "as": "l1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 511580561
+  },
+  "as": "l2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 936948536
+  },
+  "as": "l3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 936956256
+  },
+  "as": "l4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 386153131
+  },
+  "as": "l5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 936979496
+  },
+  "as": "l6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l6",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": 936990771
+  },
+  "as": "l7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$l7",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "7238679001"
+   }
+  }
+ },
+ {
+  "tool": "hide_blocks",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "records": [
+    386153131
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437
+  }
+ }
+]

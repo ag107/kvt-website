@@ -575,6 +575,22 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "team_text":  # заменить тексты людей в блоке команды по имени; фото и прочее сохранить
+                    a = sub(op["args"])
+                    base = {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"]}
+                    rec = json.loads(c.call("edit_record", dict(base, tab="content"))["content"][0]["text"])["record"]
+                    keys = [k for k, v in rec.items() if isinstance(v, str) and v.lstrip().startswith("[") and "li_persname" in v]
+                    if len(keys) != 1:
+                        raise RuntimeError(f"список людей не найден: {keys}")
+                    lst = json.loads(rec[keys[0]])
+                    for name, txt in a["texts"].items():
+                        hit = [it for it in lst if it.get("li_persname", "").strip() == name]
+                        if len(hit) != 1:
+                            raise RuntimeError(f"«{name}»: найдено {len(hit)}")
+                        hit[0]["li_text"] = txt
+                    save("team_text_before.json", rec)
+                    res = c.call("update_record", dict(base, tab="content", fields=dict(a.get("content", {}), **{keys[0]: json.dumps(lst, ensure_ascii=False)})))
+                    print(f"    обновлено людей: {len(a['texts'])}")
                 elif op["tool"] == "team_block":  # блок команды: образец tplid на странице -> после него подпись и блок с нашими людьми
                     a = sub(op["args"])
                     import re as _rx

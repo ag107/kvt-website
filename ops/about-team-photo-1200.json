@@ -1,0 +1,39 @@
+[
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-3x4-1200.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261401,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-3x4-1200.jpg",
+   "alt": "Игорь Озеров"
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261101,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-3x4-1200.jpg",
+   "alt": "Владимир Горобец"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

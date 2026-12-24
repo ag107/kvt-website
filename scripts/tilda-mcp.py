@@ -585,8 +585,9 @@ def main():
                     recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": a["pageid"], "projectid": pj}).get("content", [])))
                     if isinstance(recs, dict):
                         recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
-                    if any(str(r.get("tplid")) == str(tpl) for r in recs):
-                        raise RuntimeError(f"на странице уже есть блок {tpl} — пачка, похоже, запускалась; ничего не записал")
+                    old_ = [str(r["recordid"]) for r in recs if str(r.get("tplid")) == str(tpl)]
+                    if old_ != ([str(a["resume"])] if a.get("resume") else []):  # resume — блок от прерванного запуска: дописать его, второй не создавать
+                        raise RuntimeError(f"блоки {tpl} на странице: {old_ or 'нет'}, ждал {a.get('resume') or 'ни одного'}; ничего не записал")
                     cf = {k: v for k, v in ct["record"].items() if k not in drop}
                     for f, old, new in a.get("replace", []):
                         if cf.get(f, "").count(old) != 1:
@@ -598,14 +599,30 @@ def main():
                         print(f"    ширина {', '.join(f'{f}={sf.get(f)!r}' for f in fs)}" + (f" -> {hit[0]}={new}" if hit else " — не менял"))
                         if hit:
                             sf[hit[0]] = new
-                    r0 = c.call("add_record", {"pageid": a["pageid"], "projectid": pj, "tplid": tpl, "beforeid": int(a["beforeid"])})
-                    rid = int(re.search(r"\d{6,}", " ".join(x.get("text", "") for x in r0.get("content", []))).group(0))
+                    if a.get("resume"):
+                        rid = int(a["resume"])
+                    else:
+                        r0 = c.call("add_record", {"pageid": a["pageid"], "projectid": pj, "tplid": tpl, "beforeid": int(a["beforeid"])})
+                        rid = int(re.search(r"\d{6,}", " ".join(x.get("text", "") for x in r0.get("content", []))).group(0))
                     for tab, f in (("content", cf), ("settings", sf)):
                         c.call("update_record", {"pageid": a["pageid"], "projectid": pj, "recordid": rid, "tab": tab, "fields": f})
-                    got = json.dumps(rd(a["pageid"], rid, "content")["record"], ensure_ascii=False)
+                    def dec(rec):  # списки Tilda отдаёт строкой JSON с \\uXXXX внутри — раскрыть перед сравнением
+                        out = {}
+                        for k, v in rec.items():
+                            try:
+                                out[k] = json.loads(v) if isinstance(v, str) and v.lstrip()[:1] in ("[", "{") else v
+                            except ValueError:
+                                out[k] = v
+                        return json.dumps(out, ensure_ascii=False)
+                    back = rd(a["pageid"], rid, "content")["record"]
+                    got = dec(back)
                     for m in a.get("must", []):
                         if m not in got:
-                            raise RuntimeError(f"в новом блоке {rid} нет «{m}» — страница не опубликована")
+                            save("copy_block_after.json", {"sent": cf, "got": back})
+                            print("    поля источника: " + ", ".join(f"{k}({len(str(v))})" for k, v in cf.items()))
+                            print("    поля в блоке:   " + ", ".join(f"{k}({len(str(v))})" for k, v in back.items()))
+                            raise RuntimeError(f"в блоке {rid} нет «{m}» — страница не опубликована")
+                    print("    проверено в блоке: " + ", ".join(a.get("must", [])))
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "team_text":  # заменить тексты людей в блоке команды по имени; фото и прочее сохранить
                     a = sub(op["args"])

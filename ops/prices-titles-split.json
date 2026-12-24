@@ -7,7 +7,7 @@
    "projectid": 3181437,
    "items": [
     {
-     "li_title": "Перерасчет нашей калькуляции на&nbsp;рыночные цены<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">По&nbsp;Методике Банка России (ОСАГО)&nbsp;— для&nbsp;претензий виновнику ДТП</span>"
+     "li_title": "Перерасчет нашей калькуляции<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">По&nbsp;Методике положения Банка России (Страхование ОСАГО)&nbsp;— на&nbsp;рыночные цены для&nbsp;претензий виновнику ДТП</span>"
     },
     {},
     {}
@@ -22,7 +22,7 @@
    "projectid": 3181437,
    "items": [
     {
-     "li_title": "Перерасчет на&nbsp;рыночные цены<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">По&nbsp;акту осмотра или&nbsp;экспертному заключению по&nbsp;ОСАГО&nbsp;— для&nbsp;претензий виновнику ДТП</span>"
+     "li_title": "Перерасчет на&nbsp;рыночные цены<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Для претензий виновнику ДТП по&nbsp;Акту осмотра или&nbsp;Экспертному заключению составленному в&nbsp;рамках ОСАГО.</span>"
     },
     {},
     {},
@@ -42,21 +42,11 @@
     {
      "li_title": "Выезд эксперта по&nbsp;Москве и&nbsp;Подмосковью<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Осмотр при&nbsp;разборе, изучение обстоятельств дела, предварительный расчет, судебные перспективы, консультация. Является составной частью процедуры проведения экспертизы и&nbsp;в&nbsp;дальнейшем отдельно не&nbsp;оплачивается.</span>"
     },
-    {
-     "li_title": "Экспертиза лакокрасочного покрытия (ЛКП)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
-    },
-    {
-     "li_title": "Экспертиза кузовного ремонта<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
-    },
-    {
-     "li_title": "Экспертиза двигателя (ДВС)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
-    },
-    {
-     "li_title": "Трансмиссия (АКПП, МКПП, редуктор)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
-    },
-    {
-     "li_title": "Рулевая рейка (грузовые автомобили)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
-    }
+    {},
+    {},
+    {},
+    {},
+    {}
    ]
   }
  },
@@ -71,12 +61,8 @@
     {
      "li_title": "Стоимость восстановительного ремонта<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Исследование транспортных средств в&nbsp;целях определения стоимости восстановительного ремонта и&nbsp;оценки ущерба</span>"
     },
-    {
-     "li_title": "Исследование обстоятельств ДТП"
-    },
-    {
-     "li_title": "Исследование технического состояния ТС"
-    },
+    {},
+    {},
     {
      "li_title": "Транспортно-трасологическая диагностика<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Исследование следов на&nbsp;транспортных средствах и&nbsp;месте дорожно-транспортного происшествия</span>"
     }

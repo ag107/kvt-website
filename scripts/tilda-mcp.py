@@ -504,6 +504,41 @@ def main():
                     fields = {a.get("field", "list"): json.dumps(lst, ensure_ascii=False)}
                     fields.update(a.get("also", {}))
                     res = c.call("update_record", dict(base, tab="content", fields=fields))
+                elif op["tool"] == "page_settings":  # опись страницы: видимые блоки по порядку + настройки (у Alias — оригинала) -> page_settings_<id>.json
+                    a = sub(op["args"])
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", dict(pg, include_html=True)).get("content", [])))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    def rd(pid, rid, tab):
+                        return json.loads(c.call("edit_record", {"pageid": int(pid), "projectid": a["projectid"], "recordid": int(rid), "tab": tab})["content"][0]["text"])["record"]
+                    rows, nvis = [], 0
+                    for n, r in enumerate(recs, 1):
+                        h = r.get("html", "") or ""
+                        off = str(r.get("off", "")) == "y" or 'off="y"' in h[:400]
+                        row = {"n": n, "rec": str(r["recordid"]), "tpl": str(r.get("tplid", "")), "off": off}
+                        if off and not a.get("with_hidden"):
+                            rows.append(row)
+                            continue
+                        nvis += 1
+                        txt = re.sub(r"\s+", " ", re.sub(r"<style.*?</style>|<script.*?</script>", " ", h, flags=re.S))
+                        row["text"] = re.sub(r"<[^>]+>", " ", txt).replace("&nbsp;", " ").strip()[:80]
+                        try:
+                            if r.get("aliasrecord"):
+                                al = rd(a["pageid"], r["recordid"], "content")
+                                row["alias"] = str(r["aliasrecord"])
+                                row["alias_page"] = str(al.get("aliasparentpageid", ""))
+                                st = rd(row["alias_page"], r["aliasrecord"], "settings") if row["alias_page"] else {}
+                            elif str(r.get("tplid")) == "396":
+                                st = {"zero": True}
+                            else:
+                                st = rd(a["pageid"], r["recordid"], "settings")
+                        except Exception as e:
+                            st = {"error": str(e)[:150]}
+                        row["set"] = {k: v for k, v in st.items() if v not in ("", None, "0") and k not in ("recordid", "pageid", "projectid", "id", "tplid")}
+                        rows.append(row)
+                    res = {"content": [{"type": "text", "text": f"блоков {len(recs)}, видимых {nvis}"}]}
+                    print("   ", save(f"page_settings_{a['pageid']}.json", rows), f"— блоков {len(recs)}, видимых {nvis}")
                 elif op["tool"] == "find_alias":  # найти на странице Alias на оригинал -> $as
                     a = sub(op["args"])
                     cur = c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]})

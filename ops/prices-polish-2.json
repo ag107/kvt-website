@@ -1,0 +1,63 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458093109,
+   "recordid": 6710027801,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 350486147,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "height": "300px"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458093109,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 441938809,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38121450,
+   "projectid": 3181437
+  }
+ }
+]

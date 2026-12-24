@@ -575,6 +575,62 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "showcase":  # витрина: страница со всеми блоками категорий библиотеки, как есть; перед каждым подпись
+                    a = sub(op["args"])
+                    import re as _rx
+                    def rid_(r):
+                        return int(_rx.search(r"\d{6,}", " ".join(x.get("text", "") for x in r.get("content", []))).group(0))
+                    pj = a["projectid"]
+                    tpl, seen = [], set()
+                    for q in [{"category_id": x} for x in a["categories"]] + [{}]:  # пустой запрос — вся библиотека, для extra
+                        if not q and not a.get("extra"):
+                            continue
+                        L = json.loads(c.call("tpls_list", q)["content"][0]["text"])
+                        for t in L:
+                            tid = str(t["id"])
+                            if tid in seen or (not q and tid not in [str(x) for x in a["extra"]]):
+                                continue
+                            if q and str(t.get("type")) != str(q["category_id"]):
+                                continue
+                            seen.add(tid); tpl.append(dict(t, _extra=not q))
+                    if not [t for t in tpl if not t["_extra"]]:
+                        raise RuntimeError("в категории нет блоков — страницу не создаю")
+                    lost = [str(x) for x in a.get("extra", []) if str(x) not in seen]
+                    if lost:
+                        print("    нет в библиотеке:", ", ".join(lost))
+                    kind = lambda t: {"": 0, "396": 1, "1370": 2}.get(str(t.get("parenttplid") or ""), 2)
+                    tpl.sort(key=kind)  # обычные блоки, потом собранные на Zero Block и Vibe
+                    cut = tpl[a.get("limit", 40):]
+                    tpl = tpl[:a.get("limit", 40)]
+                    pg = rid_(c.call("add_blank_page", {"projectid": pj, "folderid": a["folderid"]}))
+                    c.call("update_page_settings", dict({"pageid": pg, "projectid": pj, "title": a["title"], "comment": a["comment"]}, **a.get("page", {})))
+                    print(f"    страница {pg}, кандидатов {len(tpl)}")
+                    rep, n = [], 0
+                    for t in tpl:
+                        tid = str(t["id"])
+                        name = f"{tid} · {t.get('cod', '')} · {t.get('title', '')}" + ["", " · на Zero Block", " · Vibe"][kind(t)]
+                        try:
+                            r = rid_(c.call("add_record", {"pageid": pg, "projectid": pj, "tplid": int(tid) if tid.isdigit() else tid}))
+                        except Exception as ex:
+                            print(f"    — {name}: не добавился ({str(ex)[:80]})"); continue
+                        n += 1
+                        lb = rid_(c.call("add_record", {"pageid": pg, "projectid": pj, "tplid": 43, "beforeid": r}))
+                        c.call("update_record", {"pageid": pg, "projectid": pj, "recordid": lb, "tab": "content",
+                                                 "fields": {"title": f"№ {n} · {name}", "descr": ""}})
+                        row = {"n": n, "tplid": tid, "cod": t.get("cod"), "title": t.get("title"), "recordid": r}
+                        for tab in ("content", "settings"):
+                            try:
+                                row[tab] = json.loads(c.call("edit_record", {"pageid": pg, "projectid": pj, "recordid": r, "tab": tab})["content"][0]["text"])
+                            except Exception:
+                                row[tab] = None
+                        rep.append(row)
+                        print(f"    № {n} · {name}")
+                    if cut:
+                        print("    не вошли (предел):", ", ".join(f"{t['id']} {t.get('cod', '')}" for t in cut))
+                    save(a["save"], rep)
+                    res = c.call("publish_page", {"pageid": pg, "projectid": pj})
+                    m = _rx.search(r"https?://[^\s\"\\]+", " ".join(x.get("text", "") for x in res.get("content", [])).replace("\\/", "/"))
+                    print("    ВИТРИНА:", m.group(0) if m else f"https://kv-techno.ru/page{pg}.html")
                 elif op["tool"] == "check_img":  # скачать фото блока с CDN и сверить размер с width x height
                     a = sub(op["args"])
                     e = c.call("edit_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"], "tab": "content"})

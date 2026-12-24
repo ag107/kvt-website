@@ -1,0 +1,25 @@
+[
+ {
+  "tool": "showcase",
+  "args": {
+   "projectid": 3181437,
+   "folderid": 10338709,
+   "categories": [
+    29
+   ],
+   "extra": [
+    853,
+    195
+   ],
+   "limit": 40,
+   "title": "SYS · витрина · команда",
+   "comment": "Витрина блоков команды для «О компании» (Шеф 24.12). Блоки как есть, без настройки. Не удалять.",
+   "page": {
+    "nosearch": true,
+    "noheader": true,
+    "nofooter": true
+   },
+   "save": "vit_team.json"
+  }
+ }
+]

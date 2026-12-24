@@ -1,0 +1,223 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "tab": "content",
+   "set": {
+    "title": "Виктор Канушин",
+    "subtitle": "Судебный эксперт, руководитель КВ&#8209;Техно",
+    "descr": "Виктор Канушин 18&nbsp;лет занимается автотехнической экспертизой. Семь из&nbsp;них он&nbsp;работал в&nbsp;крупных страховых компаниях и&nbsp;изнутри знает, как там осматривают машину и&nbsp;считают выплату.<br /><br />Провёл больше 30 судебных экспертиз. Его назначали арбитражные суды Москвы, Московской и&nbsp;Калужской областей, Девятый арбитражный апелляционный суд.<br /><br />Состоит в&nbsp;государственном реестре экспертов-техников Минюста, №&nbsp;4126, имеет восемь сертификатов судебного эксперта. Инженер, окончил МАМИ.",
+    "buttontitle": "",
+    "buttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-portrait.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\": \"MPXMI\"}",
+    "title_tag": "h3",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\", \"color\": \"#37425a\", \"fontweight\": \"500\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "img_borderradius_res_480": "20px",
+    "margintop": "30px",
+    "marginbottom": "30px",
+    "margintop_res_480": "15px",
+    "marginbottom_res_480": "15px"
+   }
+  }
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701
+  },
+  "as": "gor"
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701
+  },
+  "as": "oze"
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$oze",
+   "tab": "content",
+   "set": {
+    "title": "Игорь Озеров",
+    "subtitle": "Юрист",
+    "descr": "Игорь Озеров ведёт юридическую практику 24&nbsp;года. Только с&nbsp;клиентами КВ&#8209;Техно у&nbsp;него больше 140 дел: споры с&nbsp;виновниками ДТП, страховыми и&nbsp;автосервисами.<br /><br />Три дела из&nbsp;четырёх заканчиваются без суда. Если до&nbsp;него доходит, Игорь представляет клиента по&nbsp;доверенности, и&nbsp;ходить на&nbsp;заседания не&nbsp;нужно.<br /><br />После экспертизы он&nbsp;бесплатно изучит заключение и&nbsp;скажет, возьмётся ли&nbsp;за&nbsp;дело.",
+    "buttontitle": "",
+    "buttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$oze",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-portrait.jpg",
+   "alt": "Игорь Озеров"
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$gor",
+   "tab": "content",
+   "set": {
+    "title": "Владимир Горобец",
+    "subtitle": "Оценщик, эксперт-товаровед",
+    "descr": "Владимир Горобец считает ущерб и&nbsp;оценивает имущество. На&nbsp;его&nbsp;счету больше 1600 расчётов: ущерб после ДТП и&nbsp;заливов, рыночная стоимость для&nbsp;нотариуса и&nbsp;суда.<br /><br />Состоит в&nbsp;СРО оценщиков «Экспертный совет», №&nbsp;2871. Его ответственность застрахована на&nbsp;1&nbsp;млн&nbsp;₽, ответственность компании&nbsp;— на&nbsp;10&nbsp;млн&nbsp;₽.<br /><br />Товаровед-эксперт, окончил Российский новый университет, прошёл переподготовку по&nbsp;оценке в&nbsp;«Синергии».",
+    "buttontitle": "",
+    "buttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$gor",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-portrait.jpg",
+   "alt": "Владимир Горобец"
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$gor",
+   "tab": "settings",
+   "set": {
+    "marginbottom": "75px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "find_own",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "tplid": 43,
+   "contains": "Дипломы и сертификаты"
+  },
+  "as": "docs"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "tplid": 43,
+   "src_pageid": 15520529,
+   "src_recordid": "$docs",
+   "afterid": 7201905201,
+   "content": {
+    "title": "Команда",
+    "descr": "С&nbsp;2019&nbsp;года выполнили больше 5500 заказов. Среди них около 60 автопарков и&nbsp;больше 120&nbsp;единиц спецтехники.<br /><br />Работали с&nbsp;Lamborghini Urus, Rolls-Royce Wraith, Aurus Senat и&nbsp;Nissan GT-R, с&nbsp;тягачом Scania, бульдозером Komatsu, комбайном Acros, гравийным грохотом McCloskey и&nbsp;партией из&nbsp;29 погрузчиков."
+   },
+   "settings": {
+    "margintop": "75px",
+    "marginbottom": "30px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "15px"
+   }
+  },
+  "as": "head"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$head",
+   "tab": "content"
+  },
+  "expect": "5500"
+ },
+ {
+  "tool": "move_selected_records",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$head",
+   "selects": [
+    7229852701,
+    "$oze",
+    "$gor"
+   ]
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$oze",
+   "tab": "content"
+  },
+  "expect": "Игорь Озеров"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$gor",
+   "tab": "content"
+  },
+  "expect": "Владимир Горобец"
+ },
+ {
+  "tool": "hide_blocks",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "records": [
+    7201905201
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

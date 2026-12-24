@@ -1,0 +1,31 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "tab": "content"
+  },
+  "save": "ab603_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "tab": "settings"
+  },
+  "save": "ab603_settings.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701
+  },
+  "save": "ab603_html.json"
+ }
+]

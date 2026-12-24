@@ -1,0 +1,54 @@
+[
+ {
+  "tool": "team_block",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 499046309,
+   "tplid": 531,
+   "label": "№ 5а · 531 · TM301 · наш вид",
+   "save": "vit_531.json",
+   "content": {
+    "btitle": "Команда",
+    "bdescr": ""
+   },
+   "settings": {
+    "btitle_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "title_typo": "{\"styleid\": \"MPXMI\"}",
+    "persname_typo": "{\"styleid\": \"MPXMI\"}",
+    "descr_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "persdescr_typo": "{\"styleid\": \"PnecGFutQQxx\"}",
+    "text_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "title_tag": "h2",
+    "balign": "left",
+    "img_borderradius": "20px",
+    "img_borderradius_res_480": "20px",
+    "borderradius": "20px",
+    "borderradius_res_480": "20px",
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px"
+   },
+   "people": [
+    {
+     "name": "Виктор Канушин",
+     "role": "Судебный эксперт, руководитель КВ&#8209;Техно",
+     "text": "Виктор&nbsp;— инженер, в&nbsp;2007&nbsp;году окончил МАМИ. Там&nbsp;же&nbsp;прошёл переподготовку по&nbsp;независимой технической экспертизе транспорта. В&nbsp;2017&nbsp;году учился находить недостатки после ремонта.<br /><br />В&nbsp;экспертизе он&nbsp;18&nbsp;лет, семь из&nbsp;них работал в&nbsp;страховых компаниях. Поэтому изнутри знает, как там осматривают машину и&nbsp;считают выплату.<br /><br />Считает стоимость ремонта, проверяет работу автосервисов, разбирает обстоятельства ДТП. Состоит в&nbsp;реестре экспертов-техников Минюста, №&nbsp;4126.",
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-list.jpg"
+    },
+    {
+     "name": "Игорь Озеров",
+     "role": "Юрист",
+     "text": "Игорь получил высшее юридическое образование в&nbsp;2002&nbsp;году и&nbsp;с&nbsp;тех пор ведёт практику, уже 24&nbsp;года.<br /><br />Занимается спорами о&nbsp;возмещении ущерба: пишет претензии, подаёт иски и&nbsp;представляет клиентов в&nbsp;суде по&nbsp;доверенности. Вам&nbsp;на&nbsp;заседания ходить не&nbsp;нужно.<br /><br />После&nbsp;экспертизы бесплатно посмотрит заключение и&nbsp;скажет, возьмётся ли&nbsp;за&nbsp;дело. В&nbsp;офисе бывает не&nbsp;всегда: ездит в&nbsp;суды. О встрече лучше договориться заранее.",
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-list.jpg"
+    },
+    {
+     "name": "Владимир Горобец",
+     "role": "Оценщик, эксперт-товаровед",
+     "text": "Владимир&nbsp;— товаровед-эксперт, диплом получил в&nbsp;2013&nbsp;году. В&nbsp;2018&nbsp;году окончил Российский новый университет, в&nbsp;2020-м прошёл переподготовку по&nbsp;оценке в&nbsp;«Синергии».<br /><br />Определяет рыночную стоимость машин и&nbsp;другого имущества для&nbsp;нотариуса и&nbsp;суда. После&nbsp;залива осматривает квартиру и&nbsp;считает ущерб отделке, мебели и&nbsp;технике.<br /><br />Состоит в&nbsp;СРО оценщиков «Экспертный совет», №&nbsp;2871. Его ответственность застрахована на&nbsp;1&nbsp;млн&nbsp;₽, ответственность компании&nbsp;— на&nbsp;10&nbsp;млн&nbsp;₽.",
+     "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-list.jpg"
+    }
+   ]
+  }
+ }
+]

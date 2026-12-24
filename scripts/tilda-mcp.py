@@ -575,6 +575,58 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "team_block":  # блок команды: образец tplid на странице -> после него подпись и блок с нашими людьми
+                    a = sub(op["args"])
+                    import re as _rx
+                    pj, pg = a["projectid"], a["pageid"]
+                    js = lambda r: json.loads(" ".join(x.get("text", "") for x in r.get("content", [])))
+                    rid_ = lambda r: int(_rx.search(r"\d{6,}", " ".join(x.get("text", "") for x in r.get("content", []))).group(0))
+                    recs = js(c.call("get_page_records", {"pageid": pg, "projectid": pj}))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    hit = [r["recordid"] for r in recs if str(r.get("tplid")) == str(a["tplid"])]
+                    if len(hit) != 1:
+                        raise RuntimeError(f"блоков {a['tplid']} на витрине {len(hit)}, ждал 1: возможно, пачка уже запускалась")
+                    rd = lambda tab: js(c.call("edit_record", {"pageid": pg, "projectid": pj, "recordid": hit[0], "tab": tab}))
+                    ct, st = rd("content"), rd("settings")
+                    save(a["save"], {"content": ct, "settings": st})
+                    lists = [(k, v) for k, v in ct["fields"].items() if v.get("type") == "json_list" and "li_img" in v.get("json_fields", [])]
+                    if len(lists) != 1:
+                        raise RuntimeError(f"не нашёл список людей; поля: {list(ct['fields'])}")
+                    key, spec = lists[0]
+                    have = spec["json_fields"]
+                    print("    поля карточки:", ", ".join(have))
+                    print("    настройки:", ", ".join(st["fields"]))
+                    fld = {}
+                    for what, opts in (("name", ["li_persname", "li_title", "li_name"]), ("role", ["li_persdescr", "li_descr", "li_subtitle"]), ("text", ["li_text", "li_perstext", "li_descr"])):
+                        f = [o for o in opts if o in have and o not in fld.values()]
+                        if not f:
+                            raise RuntimeError(f"нет поля для «{what}» — ничего не записал, пришлите строку «поля карточки»")
+                        fld[what] = f[0]
+                    items = []
+                    for m in a["people"]:
+                        up = " ".join(x.get("text", "") for x in c.call("upload_image", {"projectid": pj, "images": [{"image_url": m["image_url"]}]}).get("content", []))
+                        u = _rx.search(r"https://static\.tildacdn\.com/[^\"\s\\]+", up.replace("\\/", "/"))
+                        if not u:
+                            raise RuntimeError(f"upload_image без ссылки: {up[:200]}")
+                        it = {fld["name"]: m["name"], fld["role"]: m["role"], fld["text"]: m["text"], "li_img": u.group(0)}
+                        for k in ("li_imgalt", "li_img_alt"):
+                            if k in have:
+                                it[k] = m["name"]
+                        items.append(it)
+                        print(f"    {m['name']}: {u.group(0)}")
+                    lb = rid_(c.call("add_record", {"pageid": pg, "projectid": pj, "tplid": 43, "afterid": int(hit[0])}))
+                    c.call("update_record", {"pageid": pg, "projectid": pj, "recordid": lb, "tab": "content", "fields": {"title": a["label"], "descr": ""}})
+                    r = rid_(c.call("add_record", {"pageid": pg, "projectid": pj, "tplid": a["tplid"], "afterid": lb}))
+                    cf = {k: v for k, v in a["content"].items() if k in ct["fields"]}
+                    cf[spec.get("send_key") or key] = json.dumps(items, ensure_ascii=False)
+                    c.call("update_record", {"pageid": pg, "projectid": pj, "recordid": r, "tab": "content", "fields": cf})
+                    sf = {k: v for k, v in a["settings"].items() if k in st["fields"]}
+                    c.call("update_record", {"pageid": pg, "projectid": pj, "recordid": r, "tab": "settings", "fields": sf})
+                    print("    нет в блоке:", ", ".join(k for k in list(a["content"]) + list(a["settings"]) if k not in ct["fields"] and k not in st["fields"]) or "—")
+                    c.call("publish_page", {"pageid": pg, "projectid": pj})
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": r})}]}
+                    print(f"    блок {r}: https://kv-techno.ru/page{pg}.html#rec{r}")
                 elif op["tool"] == "showcase":  # витрина: страница со всеми блоками категорий библиотеки, как есть; перед каждым подпись
                     a = sub(op["args"])
                     import re as _rx

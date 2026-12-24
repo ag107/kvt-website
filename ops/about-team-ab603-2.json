@@ -1,0 +1,94 @@
+[
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-34.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261401,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-34.jpg",
+   "alt": "Игорь Озеров"
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261101,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-34.jpg",
+   "alt": "Владимир Горобец"
+  }
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "tplid": 43,
+   "src_pageid": 415637809,
+   "src_recordid": 6302115301,
+   "afterid": 7201905201,
+   "content": {
+    "title": "Команда",
+    "descr": "С&nbsp;2019&nbsp;года выполнили больше 5500 заказов. Среди них около 60 автопарков и&nbsp;больше 120&nbsp;единиц спецтехники.<br /><br />Работали с&nbsp;Lamborghini Urus, Rolls-Royce Wraith, Aurus Senat и&nbsp;Nissan GT-R, с&nbsp;тягачом Scania, бульдозером Komatsu, комбайном Acros, гравийным грохотом McCloskey и&nbsp;партией из&nbsp;29 погрузчиков."
+   },
+   "settings": {
+    "margintop": "75px",
+    "marginbottom": "30px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "15px"
+   }
+  },
+  "as": "head"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$head",
+   "tab": "content"
+  },
+  "expect": "5500"
+ },
+ {
+  "tool": "move_selected_records",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": "$head",
+   "selects": [
+    7229852701,
+    7230261401,
+    7230261101
+   ]
+  }
+ },
+ {
+  "tool": "hide_blocks",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "records": [
+    7201905201
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

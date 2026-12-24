@@ -1,0 +1,544 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458095009,
+   "recordid": 6710044301,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458095409,
+   "recordid": 6710055901,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458095909,
+   "recordid": 6710059101,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458096209,
+   "recordid": 6710064001,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458096409,
+   "recordid": 6710065901,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458096709,
+   "recordid": 6710068301,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458096909,
+   "recordid": 6710072201,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458097409,
+   "recordid": 6710073701,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458098109,
+   "recordid": 6710078201,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458099009,
+   "recordid": 6710080901,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458099109,
+   "recordid": 6710081701,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458099709,
+   "recordid": 6710084801,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458100009,
+   "recordid": 6710086601,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458100209,
+   "recordid": 6710089201,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458095009,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458095409,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458095909,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458096209,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458096409,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458096709,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458096909,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458097409,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458098109,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458099009,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458099109,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458099709,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458100009,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458100209,
+   "projectid": 3181437
+  }
+ }
+]

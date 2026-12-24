@@ -1,0 +1,1083 @@
+[
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980136,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b1"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980146,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b2"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980286,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b3"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980201,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b4"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980231,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b5"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980256,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b6"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980326,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b7"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980331,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b8"
+ },
+ {
+  "tool": "add_like",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "afterid": 964980321,
+   "src_pageid": 440771209,
+   "src_recordid": 6503274901,
+   "settings": {
+    "columns": "10",
+    "prefix": "1",
+    "align": "left",
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "button_styles": "{\"styleid\":\"GzesUkBVR\",\"size\":\"md\"}"
+   },
+   "content": {
+    "list": "[{\"lid\": \"1\", \"ls\": \"10\", \"loff\": \"\", \"li_buttontitle\": \"Рассчитать стоимость\", \"li_buttonicon\": \"\", \"li_buttoniconhover\": \"\", \"li_link\": \"#chat\", \"li_linktarget\": \"\"}]"
+   }
+  },
+  "as": "b9"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980136
+  },
+  "as": "t14999744_1"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_1"
+  },
+  "as": "a14999744_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b1"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980146
+  },
+  "as": "t14999744_2"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_2"
+  },
+  "as": "a14999744_2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_2",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b2"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980286
+  },
+  "as": "t14999744_3"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_3"
+  },
+  "as": "a14999744_3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_3",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b3"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980201
+  },
+  "as": "t14999744_4"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_4"
+  },
+  "as": "a14999744_4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b4"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980231
+  },
+  "as": "t14999744_5"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_5"
+  },
+  "as": "a14999744_5"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_5",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b5"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980256
+  },
+  "as": "t14999744_6"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_6"
+  },
+  "as": "a14999744_6"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_6",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b6"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980326
+  },
+  "as": "t14999744_7"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_7"
+  },
+  "as": "a14999744_7"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_7",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b7"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980331
+  },
+  "as": "t14999744_8"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_8"
+  },
+  "as": "a14999744_8"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_8",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b8"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "aliasrecord": 964980321
+  },
+  "as": "t14999744_9"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t14999744_9"
+  },
+  "as": "a14999744_9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437,
+   "recordid": "$a14999744_9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b9"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "aliasrecord": 964980136
+  },
+  "as": "t20957441_1"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t20957441_1"
+  },
+  "as": "a20957441_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "recordid": "$a20957441_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b1"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "aliasrecord": 964980201
+  },
+  "as": "t20957441_4"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t20957441_4"
+  },
+  "as": "a20957441_4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "recordid": "$a20957441_4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b4"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "aliasrecord": 964980321
+  },
+  "as": "t20957441_9"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t20957441_9"
+  },
+  "as": "a20957441_9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437,
+   "recordid": "$a20957441_9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b9"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "aliasrecord": 964980136
+  },
+  "as": "t21331957_1"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21331957_1"
+  },
+  "as": "a21331957_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "recordid": "$a21331957_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b1"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "aliasrecord": 964980201
+  },
+  "as": "t21331957_4"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21331957_4"
+  },
+  "as": "a21331957_4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "recordid": "$a21331957_4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b4"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "aliasrecord": 964980321
+  },
+  "as": "t21331957_9"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21331957_9"
+  },
+  "as": "a21331957_9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437,
+   "recordid": "$a21331957_9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b9"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "aliasrecord": 964980136
+  },
+  "as": "t21353582_1"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21353582_1"
+  },
+  "as": "a21353582_1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "recordid": "$a21353582_1",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b1"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "aliasrecord": 964980201
+  },
+  "as": "t21353582_4"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21353582_4"
+  },
+  "as": "a21353582_4"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "recordid": "$a21353582_4",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b4"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "aliasrecord": 964980321
+  },
+  "as": "t21353582_9"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t21353582_9"
+  },
+  "as": "a21353582_9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437,
+   "recordid": "$a21353582_9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b9"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "aliasrecord": 964980321
+  },
+  "as": "t38117754_9"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "tplid": 121,
+   "afterid": "$t38117754_9"
+  },
+  "as": "a38117754_9"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437,
+   "recordid": "$a38117754_9",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$b9"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "content",
+   "set": {
+    "bbuttontitle": "",
+    "bbuttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "marginbottom": "45px",
+    "marginbottom_res_480": "30px"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437
+  }
+ }
+]

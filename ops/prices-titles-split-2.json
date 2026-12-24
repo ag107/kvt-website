@@ -1,0 +1,35 @@
+[
+ {
+  "tool": "list_texts",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "items": [
+    {},
+    {},
+    {
+     "li_title": "Исследование обстоятельств ДТП <span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">(дорожно-транспортного происшествия)</span>"
+    },
+    {
+     "li_title": "Исследование технического состояния ТС <span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">(транспортных средств)</span>"
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

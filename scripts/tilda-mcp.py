@@ -189,7 +189,7 @@ def main():
                                                             "recordid": a["src_recordid"], "tab": "settings"})["content"][0]["text"])["record"]
                     st = {k: v for k, v in src.items() if k not in ("recordid", "pageid", "projectid", "tplid", "id")}
                     st.update(a.get("settings", {}))
-                    add = {"pageid": a["pageid"], "projectid": a["projectid"], "tplid": a["tplid"]}
+                    add = {"pageid": a["pageid"], "projectid": a["projectid"], "tplid": a.get("tplid") or int(src["tplid"])}
                     if a.get("afterid"):
                         add["afterid"] = int(a["afterid"])
                     r0 = c.call("add_record", add)
@@ -200,9 +200,11 @@ def main():
                     c.call("update_record", dict(base, tab="settings", fields=st))
                     srcc = json.loads(c.call("edit_record", {"pageid": a["src_pageid"], "projectid": a["projectid"],
                                                              "recordid": a["src_recordid"], "tab": "content"})["content"][0]["text"])
-                    cf = {k: "" for k in srcc.get("fields", {}) if k not in a["content"] and not srcc["record"].get(k)}
-                    cf.update(a["content"])  # пустые поля образца тоже пустые: без текста-заглушки Tilda
-                    res = c.call("update_record", dict(base, tab="content", fields=cf))
+                    cnt = a.get("content", {})
+                    cf = {k: "" for k in srcc.get("fields", {}) if k not in cnt and not srcc["record"].get(k)}
+                    cf.update(cnt)  # пустые поля образца тоже пустые: без текста-заглушки Tilda
+                    if cf:
+                        c.call("update_record", dict(base, tab="content", fields=cf))
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "find_own":  # свой блок страницы, в тексте которого есть contains -> $as
                     a = sub(op["args"])

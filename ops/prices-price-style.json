@@ -1,0 +1,98 @@
+[
+ {
+  "tool": "apply_style",
+  "args": {
+   "projectid": 3181437,
+   "style_name": "KV · Цена",
+   "targets": [
+    [
+     67209551,
+     964980136,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980146,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980286,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980201,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980231,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980256,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980326,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980331,
+     "text_typo"
+    ],
+    [
+     67209551,
+     964980321,
+     "text_typo"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437
+  }
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 458099109,
+   "projectid": 3181437,
+   "recordid": 6710081701,
+   "tab": "content"
+  },
+  "save": "html_6710081701_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 458099709,
+   "projectid": 3181437,
+   "recordid": 6710084801,
+   "tab": "content"
+  },
+  "save": "html_6710084801_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 458100009,
+   "projectid": 3181437,
+   "recordid": 6710086601,
+   "tab": "content"
+  },
+  "save": "html_6710086601_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 458100209,
+   "projectid": 3181437,
+   "recordid": 6710089201,
+   "tab": "content"
+  },
+  "save": "html_6710089201_content.json"
+ }
+]

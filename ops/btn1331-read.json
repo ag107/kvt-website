@@ -1,0 +1,4 @@
+[
+ {"tool": "edit_record", "args": {"pageid": 440771209, "projectid": 3181437, "recordid": 6503274901, "tab": "settings"}, "save": "btn1331_settings.json"},
+ {"tool": "edit_record", "args": {"pageid": 440771209, "projectid": 3181437, "recordid": 6503274901, "tab": "content"}, "save": "btn1331_content.json"}
+]

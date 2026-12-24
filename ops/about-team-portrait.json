@@ -1,0 +1,52 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "settings"
+  },
+  "save": "about_team_settings.json"
+ },
+ {
+  "tool": "get_record_html",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201
+  },
+  "save": "about_team_html.json"
+ },
+ {
+  "tool": "team_text",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "save": "about_team_content_before.json",
+   "images": {
+    "Виктор Канушин": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin-portrait.jpg",
+    "Игорь Озеров": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-portrait.jpg",
+    "Владимир Горобец": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-portrait.jpg"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "content"
+  },
+  "expect": "Владимир Горобец"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

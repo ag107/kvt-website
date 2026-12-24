@@ -633,14 +633,25 @@ def main():
                     if len(keys) != 1:
                         raise RuntimeError(f"список людей не найден: {keys}")
                     lst = json.loads(rec[keys[0]])
-                    for name, txt in a["texts"].items():
-                        hit = [it for it in lst if it.get("li_persname", "").strip() == name]
+                    def one(name):
+                        hit = [it for it in lst if it.get("li_persname", "").replace("&nbsp;", " ").strip() == name]
                         if len(hit) != 1:
                             raise RuntimeError(f"«{name}»: найдено {len(hit)}")
-                        hit[0]["li_text"] = txt
-                    save("team_text_before.json", rec)
+                        return hit[0]
+                    for name, txt in a.get("texts", {}).items():
+                        one(name)["li_text"] = txt
+                    import re as _rx
+                    for name, url in a.get("images", {}).items():  # фото людей: загрузить в Tilda и поставить в li_img (24.12)
+                        it = one(name)
+                        up = " ".join(x.get("text", "") for x in c.call("upload_image", {"projectid": a["projectid"], "images": [{"image_url": url}]}).get("content", []))
+                        u = _rx.search(r"https://static\.tildacdn\.com/[^\"\s\\]+", up.replace("\\/", "/"))
+                        if not u:
+                            raise RuntimeError(f"upload_image без ссылки: {up[:200]}")
+                        print(f"    {name}: было {it.get('li_img', '')[-40:]} → {u.group(0)}")
+                        it["li_img"] = u.group(0)
+                    save(a.get("save", "team_text_before.json"), rec)
                     res = c.call("update_record", dict(base, tab="content", fields=dict(a.get("content", {}), **{keys[0]: json.dumps(lst, ensure_ascii=False)})))
-                    print(f"    обновлено людей: {len(a['texts'])}")
+                    print(f"    обновлено людей: тексты {len(a.get('texts', {}))}, фото {len(a.get('images', {}))}")
                 elif op["tool"] == "team_block":  # блок команды: образец tplid на странице -> после него подпись и блок с нашими людьми
                     a = sub(op["args"])
                     import re as _rx

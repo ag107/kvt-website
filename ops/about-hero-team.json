@@ -1,0 +1,55 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "settings",
+   "set": {
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 6630274801,
+   "tab": "content",
+   "set": {
+    "descr": "Эксперт-техник из&nbsp;госреестра, оценщик и&nbsp;юрист. Готовим заключения и&nbsp;отчёты для&nbsp;претензии и&nbsp;суда."
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 6630274801,
+   "tab": "settings",
+   "set": {
+    "shadow": "0px 12px 32px rgba(20,33,61,0.1)"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 6630274801,
+   "tab": "content"
+  },
+  "expect": "юрист. Готовим"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

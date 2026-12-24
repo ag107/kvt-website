@@ -1,0 +1,59 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bdescr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "bdescr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 21505089,
+   "recordid": 348536920,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "btitle_typo": "{\"styleid\":\"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21505089,
+   "projectid": 3181437
+  }
+ }
+]

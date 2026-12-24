@@ -1,0 +1,399 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 751065206,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936915226,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "0px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "0px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 246511730,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "0px",
+    "marginbottom": "0px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "0px",
+    "prefix": "1",
+    "columns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352607577,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1",
+    "text_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 352729668,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"vLEXyJZ5x3df\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936984846,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "0px",
+    "marginbottom": "75px",
+    "margintop_res_480": "0px",
+    "marginbottom_res_480": "45px",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 6940943801,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 7106308701,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 7106309001,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 7106310201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 7106310701,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980136,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980146,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980286,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980201,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980256,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980326,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980331,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980321,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "10",
+    "prefix": "1"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 21505089,
+   "recordid": 366405512,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "prefix": "1",
+    "columns": "10"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 21505089,
+   "recordid": 348536920,
+   "projectid": 3181437,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\":\"MPXMI\"}",
+    "descr_typo": "{\"styleid\":\"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 14999744,
+   "recordid": 936984846,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "text",
+     "href=\"services/ocenka-rynochnoj-stoimosti-avtomobilya\"",
+     "href=\"/services/ocenka-rynochnoj-stoimosti-avtomobilya\""
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21505089,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 20957441,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21331957,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 21353582,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 38117754,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999541,
+   "projectid": 3181437
+  }
+ }
+]

@@ -593,7 +593,8 @@ def main():
                         if cf.get(f, "").count(old) != 1:
                             raise RuntimeError(f"{f}: «{old}» найдено {cf.get(f, '').count(old)} раз — ничего не записал")
                         cf[f] = cf[f].replace(old, new)
-                    sf = {k: v for k, v in st["record"].items() if k not in drop}
+                    sf = {k: "" for k in st.get("fields", {}) if k not in drop}  # пустое у источника — пустое и в копии, иначе встанет умолчание блока
+                    sf.update({k: v for k, v in st["record"].items() if k not in drop})
                     for fs, old, new in a.get("bump", []):  # первое из полей fs, где стоит old, получает new
                         hit = [f for f in fs if str(sf.get(f, "")) == old]
                         print(f"    ширина {', '.join(f'{f}={sf.get(f)!r}' for f in fs)}" + (f" -> {hit[0]}={new}" if hit else " — не менял"))

@@ -1,0 +1,21 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "settings",
+   "set": {
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

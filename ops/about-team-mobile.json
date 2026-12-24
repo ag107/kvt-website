@@ -1,0 +1,17 @@
+[
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-about-team · 24.12",
+   "css": "/* kv-about-team · 24.12: «Команда» 531 на «О компании». На телефоне блок сам ставит текст по центру и сужает колонки до 80 %; настройка alignlc на это не влияет (проверено Шефом 24.12). Текст и фото — по левому краю, на всю ширину колонки. */\n@media screen and (max-width: 480px) {\n  #rec7201905201 .t531__textwrapper { text-align: left !important; }\n  #rec7201905201 .t531__leftcol, #rec7201905201 .t531__rightcol { width: 100% !important; }\n  #rec7201905201 .t531__imgwrapper { margin-left: 0 !important; }\n}"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

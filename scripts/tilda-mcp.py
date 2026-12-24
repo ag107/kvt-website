@@ -575,6 +575,38 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "copy_block":  # скопировать блок (содержимое и настройки) на другую страницу перед beforeid -> $as
+                    a = sub(op["args"])
+                    pj = a["projectid"]
+                    rd = lambda pg, rid, tab: json.loads(c.call("edit_record", {"pageid": pg, "projectid": pj, "recordid": rid, "tab": tab})["content"][0]["text"])
+                    drop = ("id", "recordid", "pageid", "projectid", "tplid")
+                    ct, st = rd(a["src_pageid"], a["src_recordid"], "content"), rd(a["src_pageid"], a["src_recordid"], "settings")
+                    tpl = int(ct["record"]["tplid"])
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": a["pageid"], "projectid": pj}).get("content", [])))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    if any(str(r.get("tplid")) == str(tpl) for r in recs):
+                        raise RuntimeError(f"на странице уже есть блок {tpl} — пачка, похоже, запускалась; ничего не записал")
+                    cf = {k: v for k, v in ct["record"].items() if k not in drop}
+                    for f, old, new in a.get("replace", []):
+                        if cf.get(f, "").count(old) != 1:
+                            raise RuntimeError(f"{f}: «{old}» найдено {cf.get(f, '').count(old)} раз — ничего не записал")
+                        cf[f] = cf[f].replace(old, new)
+                    sf = {k: v for k, v in st["record"].items() if k not in drop}
+                    for fs, old, new in a.get("bump", []):  # первое из полей fs, где стоит old, получает new
+                        hit = [f for f in fs if str(sf.get(f, "")) == old]
+                        print(f"    ширина {', '.join(f'{f}={sf.get(f)!r}' for f in fs)}" + (f" -> {hit[0]}={new}" if hit else " — не менял"))
+                        if hit:
+                            sf[hit[0]] = new
+                    r0 = c.call("add_record", {"pageid": a["pageid"], "projectid": pj, "tplid": tpl, "beforeid": int(a["beforeid"])})
+                    rid = int(re.search(r"\d{6,}", " ".join(x.get("text", "") for x in r0.get("content", []))).group(0))
+                    for tab, f in (("content", cf), ("settings", sf)):
+                        c.call("update_record", {"pageid": a["pageid"], "projectid": pj, "recordid": rid, "tab": tab, "fields": f})
+                    got = json.dumps(rd(a["pageid"], rid, "content")["record"], ensure_ascii=False)
+                    for m in a.get("must", []):
+                        if m not in got:
+                            raise RuntimeError(f"в новом блоке {rid} нет «{m}» — страница не опубликована")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "team_text":  # заменить тексты людей в блоке команды по имени; фото и прочее сохранить
                     a = sub(op["args"])
                     base = {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"]}

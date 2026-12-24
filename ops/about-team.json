@@ -1,0 +1,96 @@
+[
+ {
+  "tool": "find_original",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "source_pageid": 415637809,
+   "match": "team-kanushin.jpg"
+  },
+  "as": "kan"
+ },
+ {
+  "tool": "find_original",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "source_pageid": 415637809,
+   "match": "team-ozerov.jpg"
+  },
+  "as": "law"
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "aliasrecord": "$kan"
+  },
+  "as": "kal"
+ },
+ {
+  "tool": "copy_block",
+  "args": {
+   "projectid": 3181437,
+   "src_pageid": 499046309,
+   "src_recordid": 7201545701,
+   "pageid": 15520529,
+   "beforeid": "$kal",
+   "replace": [
+    [
+     "bdescr",
+     "Rolls-Royce Wraith, Bentley Continental, Aurus Senat",
+     "Rolls-Royce Wraith, Aurus Senat"
+    ],
+    [
+     "bdescr",
+     "комбайном Acros, трактором «Кировец», гравийным",
+     "комбайном Acros, гравийным"
+    ]
+   ],
+   "bump": [
+    [
+     [
+      "columns",
+      "columns2"
+     ],
+     "5",
+     "7"
+    ],
+    [
+     [
+      "bcolumns"
+     ],
+     "6",
+     "8"
+    ]
+   ],
+   "must": [
+    "Виктор Канушин",
+    "Игорь Озеров",
+    "Владимир Горобец",
+    "team-kanushin-list.jpg"
+   ]
+  },
+  "as": "team"
+ },
+ {
+  "tool": "hide_blocks",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "aliases": [
+    "$kan",
+    "$law",
+    6503227401
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

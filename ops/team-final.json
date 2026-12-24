@@ -1,0 +1,395 @@
+[
+ {
+  "tool": "find_original",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "source_pageid": 415637809,
+   "match": "sudebni-urist-igor-o.jpg"
+  },
+  "as": "law"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6351401701,
+   "tab": "content"
+  },
+  "save": "team_kan_content_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6351401701,
+   "tab": "settings"
+  },
+  "save": "team_kan_settings_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$law",
+   "tab": "content"
+  },
+  "save": "team_law_content_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$law",
+   "tab": "settings"
+  },
+  "save": "team_law_settings_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6503227401,
+   "tab": "content"
+  },
+  "save": "team_gor_content_before.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6503227401,
+   "tab": "settings"
+  },
+  "save": "team_gor_settings_before.json"
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6351401701
+  },
+  "as": "kan"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kan",
+   "tab": "content"
+  },
+  "expect": "Виктор Канушин"
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kan",
+   "tab": "settings",
+   "set": {
+    "columns2": "5",
+    "prefix2": "2",
+    "height": "613px"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$law",
+   "tab": "settings",
+   "set": {
+    "columns2": "5",
+    "prefix2": "2",
+    "height": "613px"
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kan",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-kanushin.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "check_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kan",
+   "width": 920,
+   "height": 1227
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$law",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov.jpg",
+   "alt": "Игорь Озеров"
+  }
+ },
+ {
+  "tool": "check_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$law",
+   "width": 920,
+   "height": 1227
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6503227401,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets.jpg",
+   "alt": "Владимир Горобец"
+  }
+ },
+ {
+  "tool": "check_img",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6503227401,
+   "width": 920,
+   "height": 1227
+  }
+ },
+ {
+  "tool": "css_append",
+  "args": {
+   "projectid": 3181437,
+   "marker": "kv-team · 24.12",
+   "css": "/* kv-team · 24.12: карточки команды 544 (Канушин для «О компании», Озеров, Горобец). Стиль как у 6351401701 и якоря kv-expert:\n   у копий (Alias) якоря нет, поэтому по id оригиналов. Рамка 3:4: поле «Image height» держит её только от 961 px */\n:is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544__title { font-family: Unbounded, sans-serif !important; font-weight: 500 !important; font-size: 24px !important; line-height: 1.25 !important; color: #14213D !important; }\n:is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544__descr { font-family: Manrope, sans-serif !important; font-weight: 400 !important; font-size: 16px !important; line-height: 1.45 !important; color: #666F81 !important; }\n:is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544 .t544__text { font-family: Manrope, sans-serif !important; font-weight: 400 !important; font-size: 16px !important; line-height: 1.5 !important; color: #666F81 !important; }\n:is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544__text a { color: #14213D !important; font-family: Manrope, sans-serif; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; box-shadow: none !important; border-bottom: 0 !important; }\n#rec{{kan}} .t544 .t544__text em { display: inline-block; vertical-align: top; border-left: 3px solid #FCA311; padding-left: 20px; font-family: Manrope, sans-serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.45; color: #14213D; }\n:is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544__blockimg { height: auto !important; aspect-ratio: 3 / 4; max-width: 460px; margin-left: auto; margin-right: auto; }\n@media screen and (max-width: 640px) {\n  :is(#rec{{kan}}, #rec{{law}}, #rec6503227401) .t544__title { font-size: 20px !important; }\n  #rec{{kan}} .t544 .t544__text em { font-size: 18px; }\n}"
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "aliasrecord": 6351401701
+  },
+  "as": "kal"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "recordid": "$kal",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$kan"
+   }
+  }
+ },
+ {
+  "tool": "find_alias",
+  "args": {
+   "pageid": 15520529,
+   "projectid": 3181437,
+   "aliasrecord": "$kan"
+  },
+  "as": "kal2"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": 6351401701,
+   "tab": "content"
+  },
+  "expect": "victor-kanushin-prof"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441994409
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940109
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 440771209
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940009
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939709
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940309
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939909
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940409
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441363809
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939609
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940509
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940609
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 71714203
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146045
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146051
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146036
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38145200
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146041
+  }
+ }
+]

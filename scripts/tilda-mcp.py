@@ -575,6 +575,21 @@ def main():
                     if len(hit) != 1:
                         raise RuntimeError(f"оригинал с «{a['match']}»: найдено {len(hit)}")
                     res = {"content": [{"type": "text", "text": json.dumps({"recordid": hit[0]})}]}
+                elif op["tool"] == "check_img":  # скачать фото блока с CDN и сверить размер с width x height
+                    a = sub(op["args"])
+                    e = c.call("edit_record", {"pageid": a["pageid"], "projectid": a["projectid"], "recordid": a["recordid"], "tab": "content"})
+                    url = json.loads(e["content"][0]["text"])["record"].get("img", "").replace("\\/", "/")
+                    b = subprocess.run(["curl", "-sSL", "--max-time", "60", url], capture_output=True).stdout
+                    wh, i_ = None, 2
+                    while b[:2] == b"\xff\xd8" and i_ + 9 < len(b) and b[i_] == 0xFF:  # ищем в JPEG заголовок с размером
+                        if 0xC0 <= b[i_ + 1] <= 0xCF and b[i_ + 1] not in (0xC4, 0xC8, 0xCC):
+                            wh = (int.from_bytes(b[i_ + 7:i_ + 9], "big"), int.from_bytes(b[i_ + 5:i_ + 7], "big"))
+                            break
+                        i_ += 2 + int.from_bytes(b[i_ + 2:i_ + 4], "big")
+                    print(f"    на CDN: {wh}, {len(b) // 1024} КБ")
+                    if wh != (a["width"], a["height"]):
+                        raise RuntimeError(f"размер фото на CDN {wh}, ждали {a['width']}x{a['height']}: {url}")
+                    res = {"content": [{"type": "text", "text": "ok"}]}
                 elif op["tool"] == "redirects_add":  # дописать 301, не трогая существующие
                     a = sub(op["args"])
                     cur = c.call("get_redirect_301s", {"projectid": a["projectid"]})
@@ -635,8 +650,12 @@ def main():
                         raise RuntimeError("start/until не найдены ровно по одному разу в нужном порядке — ничего не записал")
                     i, j = css.index(a["start"]), css.index(a["until"])
                     res = c.call("update_project_css_code", {"projectid": a["projectid"], "csscode": css[:i] + css[j:]})
-                elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет
+                elif op["tool"] == "css_append":  # дописать в custom.css, если ещё нет; {{имя}} в css -> recordid из этой пачки
                     a = sub(op["args"])
+                    for k_, v_ in ids.items():
+                        a["css"] = a["css"].replace("{{" + k_ + "}}", str(v_))
+                    if "{{" in a["css"]:
+                        raise RuntimeError("в css осталось неподставленное {{имя}}")
                     cur = c.call("get_project_css_code", {"projectid": a["projectid"]})
                     txt0 = " ".join(x.get("text", "") for x in cur.get("content", []))
                     css = None

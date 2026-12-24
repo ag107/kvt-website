@@ -1,0 +1,81 @@
+[
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7231673701,
+   "tab": "settings"
+  },
+  "save": "about_team_head_settings_before.json"
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7229852701,
+   "tab": "settings",
+   "set": {
+    "checkbox1": "y"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261401,
+   "tab": "settings",
+   "set": {
+    "checkbox1": "y"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7230261101,
+   "tab": "settings",
+   "set": {
+    "checkbox1": "y"
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7231673701,
+   "tab": "settings",
+   "set": {
+    "blockbackground": "",
+    "prefix": ""
+   }
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7231673701,
+   "tab": "settings",
+   "set": {
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

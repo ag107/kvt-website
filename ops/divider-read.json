@@ -1,5 +1,41 @@
 [
- {"tool": "add_record", "args": {"pageid": 415637809, "projectid": 3181437, "tplid": 219}, "as": "d"},
- {"tool": "edit_record", "args": {"pageid": 415637809, "projectid": 3181437, "recordid": "$d", "tab": "settings"}, "save": "divider219_settings.json"},
- {"tool": "edit_record", "args": {"pageid": 415637809, "projectid": 3181437, "recordid": "$d", "tab": "content"}, "save": "divider219_content.json"}
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "tplid": 219
+  },
+  "as": "d"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$d",
+   "tab": "settings"
+  },
+  "save": "divider219_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 415637809,
+   "projectid": 3181437,
+   "recordid": "$d",
+   "tab": "content"
+  },
+  "save": "divider219_content.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437,
+   "recordid": 964980136,
+   "tab": "settings"
+  },
+  "save": "t792_964980136_settings.json"
+ }
 ]

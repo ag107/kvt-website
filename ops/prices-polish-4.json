@@ -1,0 +1,126 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458099709,
+   "recordid": 6710084801,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458100009,
+   "recordid": 6710086601,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "patch",
+  "args": {
+   "pageid": 458100209,
+   "recordid": 6710089201,
+   "projectid": 3181437,
+   "tab": "content",
+   "replace": [
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:19px",
+     ".uc-kv-prices .kv-prices__new{font-family:Unbounded,Arial,sans-serif;font-size:18px"
+    ],
+    [
+     "code",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}",
+     ".uc-kv-prices .kv-prices__name{font-size:18px;margin-bottom:0}\n.uc-kv-prices .kv-prices__new{font-size:17px}"
+    ]
+   ]
+  }
+ },
+ {
+  "tool": "list_texts",
+  "args": {
+   "pageid": 67209551,
+   "recordid": 964980231,
+   "projectid": 3181437,
+   "items": [
+    {},
+    {
+     "li_title": "Экспертиза лакокрасочного покрытия (ЛКП)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
+    },
+    {
+     "li_title": "Экспертиза кузовного ремонта<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
+    },
+    {
+     "li_title": "Экспертиза двигателя (ДВС)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
+    },
+    {
+     "li_title": "Трансмиссия (АКПП, МКПП, редуктор)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
+    },
+    {
+     "li_title": "Рулевая рейка (грузовые автомобили)<br /><span style=\"font-family:'Manrope',Arial,sans-serif;font-weight:400;font-size:16px;line-height:1.55;\">Заключение по&nbsp;результатам осмотра.</span>"
+    }
+   ]
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458099709,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458100009,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 458100209,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 67209551,
+   "projectid": 3181437
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 14999744,
+   "projectid": 3181437
+  }
+ }
+]

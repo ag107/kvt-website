@@ -13,11 +13,12 @@ from PIL import Image, ImageCms, ImageOps
 L = np.float32([.2126, .7152, .0722])
 
 # cx — центр лица по x, top — макушка, chin — подбородок (пиксели ИСХОДНИКА);
+# base — ширина исходника, по которой сняты точки: файл другого размера пересчитается сам
 # head — доля головы в высоте кадра, gap — отступ над макушкой (доля высоты);
 # ev — экспозиция в ступенях, wb — доля поправки баланса (0…1), wall — участок серой стены x0,y0,x1,y1
 PRESETS = {
-    "kanushin": dict(cx=831, top=95, chin=392, head=.338, gap=.060, ev=.62, wb=.35, wall=(300, 100, 600, 300)),
-    "ozerov":   dict(cx=790, top=193, chin=496, head=.338, gap=.060, ev=.95, wb=.45, wall=(200, 150, 520, 340)),
+    "kanushin": dict(base=1600, cx=831, top=95, chin=392, head=.338, gap=.060, ev=.62, wb=.35, wall=(300, 100, 600, 300)),
+    "ozerov":   dict(base=1600, cx=790, top=193, chin=496, head=.338, gap=.060, ev=.95, wb=.45, wall=(200, 150, 520, 340)),
     # media/IMG_9651.jpg: лицо в тени и красное — ещё calm_red и fill_face
     "gorobets": dict(cx=638*1.99, top=322*1.99, chin=664*1.99, head=.332, gap=.068, ev=.80, wb=.5,
                      wall=(200, 300, 800, 900), calm=.36, fill=True),
@@ -93,7 +94,10 @@ def main():
         sys.exit(__doc__)
     p = dict(PRESETS[sys.argv[1]]); calm = p.pop("calm", 0); fill = p.pop("fill", False)
     W, H = (int(sys.argv[4]), int(sys.argv[5])) if len(sys.argv) > 5 else (920, 1227)
-    s = frame(load(sys.argv[2]), W, H, **p)
+    im = load(sys.argv[2]); q = im.width/p.pop("base", im.width)
+    for n in ("cx", "top", "chin"): p[n] *= q
+    p["wall"] = tuple(round(v*q) for v in p["wall"])
+    s = frame(im, W, H, **p)
     if calm: s = calm_red(s, calm)
     if fill: s = fill_face(s)
     # один раз и без прореживания цвета (4:4:4): иначе мылятся губы, глаза, край рубашки

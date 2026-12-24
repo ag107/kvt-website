@@ -1,0 +1,34 @@
+[
+ {
+  "tool": "patch",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "settings",
+   "set": {
+    "heightpx": "480px",
+    "alignlc": "left",
+    "descr_typo": "{\"styleid\": \"PnecGFutQQxx\", \"color\": \"#37425a\", \"fontweight\": \"500\"}"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529,
+   "recordid": 7201905201,
+   "tab": "settings"
+  },
+  "expect": "480px",
+  "save": "about_team_settings_after.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15520529
+  }
+ }
+]

@@ -506,6 +506,7 @@ def main():
                     res = c.call("update_record", dict(base, tab="content", fields=fields))
                 elif op["tool"] == "page_settings":  # опись страницы: видимые блоки по порядку + настройки (у Alias — оригинала) -> page_settings_<id>.json
                     a = sub(op["args"])
+                    import re as _rp
                     pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
                     recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", dict(pg, include_html=True)).get("content", [])))
                     if isinstance(recs, dict):
@@ -521,8 +522,8 @@ def main():
                             rows.append(row)
                             continue
                         nvis += 1
-                        txt = re.sub(r"\s+", " ", re.sub(r"<style.*?</style>|<script.*?</script>", " ", h, flags=re.S))
-                        row["text"] = re.sub(r"<[^>]+>", " ", txt).replace("&nbsp;", " ").strip()[:80]
+                        txt = _rp.sub(r"\s+", " ", _rp.sub(r"<style.*?</style>|<script.*?</script>", " ", h, flags=_rp.S))
+                        row["text"] = _rp.sub(r"<[^>]+>", " ", txt).replace("&nbsp;", " ").strip()[:80]
                         try:
                             if r.get("aliasrecord"):
                                 al = rd(a["pageid"], r["recordid"], "content")

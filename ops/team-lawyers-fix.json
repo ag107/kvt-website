@@ -1,0 +1,77 @@
+[
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "from": 7269212901,
+   "to": 605564677
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "from": 6982578801,
+   "to": 7269212901
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "from": 7269212901,
+   "to": 605564677
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "from": 6982578801,
+   "to": 7269212901
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786,
+   "from": 7269212901,
+   "to": 605564677
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786,
+   "from": 6982578801,
+   "to": 7269212901
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786
+  }
+ }
+]

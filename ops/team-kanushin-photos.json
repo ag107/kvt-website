@@ -1,0 +1,109 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "content",
+   "fields": {
+    "descr": "18&nbsp;лет в&nbsp;автотехнической экспертизе, семь из&nbsp;них&nbsp;— в&nbsp;страховых компаниях. Провёл больше 30 судебных экспертиз для арбитражных судов Москвы, Московской и&nbsp;Калужской областей. Реестр экспертов-техников Минюста, №&nbsp;4126.<br /><br /><em>Работаем по&nbsp;методикам судебной экспертизы: выводы однозначные и&nbsp;обоснованные. Поэтому наши заключения трудно оспорить в&nbsp;суде.</em>",
+    "buttontitle": "",
+    "buttonlink": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "settings",
+   "fields": {
+    "widthpx": "340px",
+    "screenmin": "980px",
+    "screenmax": ""
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/expert-lending-2x1-1920x960.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$m",
+   "tab": "settings",
+   "fields": {
+    "screenmin": "",
+    "screenmax": "980px"
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$m",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/expert-lending-telefon-1200x1200.jpg",
+   "alt": "Виктор Канушин"
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "content"
+  },
+  "expect": "трудно оспорить"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "settings"
+  },
+  "save": "vit_k_desk_settings.json"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$m",
+   "tab": "settings"
+  },
+  "save": "vit_k_mob_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437
+  }
+ }
+]

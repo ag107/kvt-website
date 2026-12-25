@@ -1,0 +1,205 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": 7241557101
+  },
+  "as": "lo"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$lo",
+   "tab": "content",
+   "fields": {
+    "title": "Наш вариант · 478 AB605 · Озеров",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 478,
+   "afterid": "$lo"
+  },
+  "as": "o"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "content",
+   "fields": {
+    "title": "Игорь Озеров",
+    "descr": "Юрист, ведёт практику 24&nbsp;года. С&nbsp;клиентами КВ&#8209;Техно у&nbsp;него больше 140 дел, три из&nbsp;четырёх закончились без суда.<br /><br />После экспертизы бесплатно изучит заключение и&nbsp;скажет, возьмётся ли&nbsp;за&nbsp;дело.",
+    "img": "https://static.tildacdn.com/tila3339-6635-4030-b138-386233313663/team-ozerov-3x4-1200.jpg",
+    "img_alt": "Игорь Озеров",
+    "buttontitle": "Проверить мой случай",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "5",
+    "prefix": "",
+    "columns2": "5",
+    "prefix2": "2",
+    "valign": "middle",
+    "align": "left",
+    "height": "600px",
+    "img_borderradius": "20px",
+    "img_borderradius_res_480": "20px",
+    "color": "#FCA311",
+    "opacity": "100",
+    "checkbox1": "",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}",
+    "animationoff": "on"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "content"
+  },
+  "expect": "Озеров"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$o"
+  },
+  "as": "lg"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$lg",
+   "tab": "content",
+   "fields": {
+    "title": "Наш вариант · 478 AB605 · Горобец",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 478,
+   "afterid": "$lg"
+  },
+  "as": "g"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "content",
+   "fields": {
+    "title": "Владимир Горобец",
+    "descr": "Оценщик, эксперт-товаровед. Больше 1600 расчётов: ущерб после ДТП и&nbsp;заливов, рыночная стоимость для нотариуса и&nbsp;суда.<br /><br />Состоит в&nbsp;СРО оценщиков «Экспертный совет», №&nbsp;2871. Его ответственность застрахована на&nbsp;1&nbsp;млн&nbsp;₽, ответственность компании&nbsp;— на&nbsp;10&nbsp;млн&nbsp;₽.",
+    "img": "https://static.tildacdn.com/tila6237-3239-4835-b063-333235356232/team-gorobets-3x4-12.jpg",
+    "img_alt": "Владимир Горобец",
+    "buttontitle": "Рассчитать стоимость",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "columns": "5",
+    "prefix": "",
+    "columns2": "5",
+    "prefix2": "2",
+    "valign": "middle",
+    "align": "left",
+    "height": "600px",
+    "img_borderradius": "20px",
+    "img_borderradius_res_480": "20px",
+    "color": "#FCA311",
+    "opacity": "100",
+    "checkbox1": "",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}",
+    "animationoff": "on"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "content"
+  },
+  "expect": "Горобец"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "settings"
+  },
+  "save": "vit_team_478_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437
+  }
+ }
+]

@@ -3,24 +3,6 @@
   "tool": "hide_blocks",
   "args": {
    "projectid": 3181437,
-   "pageid": 15520529,
-   "records": [
-    "313321562",
-    "313532231"
-   ]
-  }
- },
- {
-  "tool": "publish_page",
-  "args": {
-   "projectid": 3181437,
-   "pageid": 15520529
-  }
- },
- {
-  "tool": "hide_blocks",
-  "args": {
-   "projectid": 3181437,
    "pageid": 38446750,
    "records": [
     "621395274",

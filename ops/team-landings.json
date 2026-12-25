@@ -1,5 +1,36 @@
 [
  {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 502342709,
+   "recordid": 7241556501,
+   "tab": "settings",
+   "fields": {
+    "widthpx": "360px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 502342709,
+   "recordid": 7268180301,
+   "tab": "settings",
+   "fields": {
+    "widthpx": "360px"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 502342709
+  }
+ },
+ {
   "tool": "copy_block",
   "args": {
    "projectid": 3181437,

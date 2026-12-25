@@ -1,0 +1,21 @@
+[
+ {
+  "tool": "showcase",
+  "args": {
+   "projectid": 3181437,
+   "folderid": 10338709,
+   "categories": [
+    25
+   ],
+   "limit": 40,
+   "title": "SYS · витрина · О проекте",
+   "comment": "Витрина блоков группы «О проекте» для блока сотрудников на лендингах (идея Шефа 24.12). Блоки как есть, без настройки. Не удалять.",
+   "page": {
+    "nosearch": true,
+    "noheader": true,
+    "nofooter": true
+   },
+   "save": "vit_about.json"
+  }
+ }
+]

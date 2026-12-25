@@ -642,6 +642,11 @@ def main():
                     if isinstance(recs, dict):
                         recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
                     old_ = [str(r["recordid"]) for r in recs if str(r.get("tplid")) == str(tpl)]
+                    if a.get("resume") == "auto":  # прерванный запуск: единственный блок этого типа на странице — наш, дописать его
+                        if len(old_) != 1:
+                            raise RuntimeError(f"resume auto: блоков {tpl} на странице {old_ or 'нет'}, ждал один; ничего не записал")
+                        a["resume"] = old_[0]
+                        print(f"    продолжаю блок {old_[0]}")
                     if old_ != ([str(a["resume"])] if a.get("resume") else []):  # resume — блок от прерванного запуска: дописать его, второй не создавать
                         raise RuntimeError(f"блоки {tpl} на странице: {old_ or 'нет'}, ждал {a.get('resume') or 'ни одного'}; ничего не записал")
                     cf = {k: v for k, v in ct["record"].items() if k not in drop}
@@ -940,7 +945,6 @@ def main():
                 print("Стоп. Лог:", save("run_log.json", log))
                 sys.exit(1)
             if op.get("as"):
-                import re
                 m = (re.search(r'"?recordid"?\s*[:=]\s*"?(\d{6,})', txt) or re.search(r'"?(?:postuid|uid)"?\s*[:=]\s*"?([A-Za-z0-9]{6,})', txt)
                      or re.search(r'(\d{9,})', txt))
                 if not m:

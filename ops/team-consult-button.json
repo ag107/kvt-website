@@ -1,0 +1,129 @@
+[
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "content",
+   "fields": {
+    "buttontitle": "Получить консультацию",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7268180301,
+   "tab": "content",
+   "fields": {
+    "buttontitle": "Получить консультацию",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7267969101,
+   "tab": "content",
+   "fields": {
+    "buttontitle": "Получить консультацию",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7267969701,
+   "tab": "content",
+   "fields": {
+    "buttontitle": "Получить консультацию",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "settings",
+   "fields": {
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7268180301,
+   "tab": "settings",
+   "fields": {
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}"
+   }
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7241556501,
+   "tab": "content"
+  },
+  "expect": "Получить консультацию"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7268180301,
+   "tab": "content"
+  },
+  "expect": "Получить консультацию"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7267969101,
+   "tab": "content"
+  },
+  "expect": "Получить консультацию"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": 7267969701,
+   "tab": "content"
+  },
+  "expect": "Получить консультацию"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437
+  }
+ }
+]

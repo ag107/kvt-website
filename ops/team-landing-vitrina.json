@@ -1,0 +1,303 @@
+[
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": 7241490601
+  },
+  "as": "l1"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$l1",
+   "tab": "content",
+   "fields": {
+    "title": "Наш вариант · 889 AB608 · Канушин, фото с лендингов",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 889,
+   "afterid": "$l1"
+  },
+  "as": "k"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$k",
+   "tab": "content",
+   "fields": {
+    "subtitle": "Судебный эксперт",
+    "title": "Виктор Канушин",
+    "descr": "18&nbsp;лет в&nbsp;автотехнической экспертизе, семь из&nbsp;них&nbsp;— в&nbsp;страховых компаниях. Провёл больше 30 судебных экспертиз для арбитражных судов Москвы, Московской и&nbsp;Калужской областей.<br /><br />Реестр экспертов-техников Минюста, №&nbsp;4126.",
+    "img": "https://static.tildacdn.com/tild6639-6437-4139-b264-343965666261/victor-kanushin-prof.jpg",
+    "img_alt": "Виктор Канушин",
+    "buttontitle": "Показать фото эксперту",
+    "buttonlink": "#chat-photo",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$k",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}",
+    "blockbackground": "#ffffff",
+    "bgcolor": "#F4F5F7",
+    "borderradius": "20px",
+    "img_borderradius": "20px",
+    "animationoff": "on",
+    "widthpx": "420px",
+    "subtitle_typo": "{\"styleid\": \"PnecGFutQQxx\"}"
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$k"
+  },
+  "as": "l2"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$l2",
+   "tab": "content",
+   "fields": {
+    "title": "Наш вариант · 814 AB607 · Озеров",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 814,
+   "afterid": "$l2"
+  },
+  "as": "o"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "content",
+   "fields": {
+    "title": "Игорь Озеров",
+    "descr": "Юрист, ведёт практику 24&nbsp;года. С&nbsp;клиентами КВ&#8209;Техно у&nbsp;него больше 140 дел, три из&nbsp;четырёх закончились без суда.<br /><br />После экспертизы бесплатно изучит заключение и&nbsp;скажет, возьмётся ли&nbsp;за&nbsp;дело.",
+    "buttontitle": "Проверить мой случай",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}",
+    "blockbackground": "#ffffff",
+    "bgcolor": "#F4F5F7",
+    "borderradius": "20px",
+    "img_borderradius": "20px",
+    "animationoff": "on",
+    "columns": "6",
+    "columns2": "5",
+    "height": "620px",
+    "color": "#FCA311",
+    "opacity": "100"
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-ozerov-3x4-1200.jpg",
+   "alt": "Игорь Озеров"
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 43,
+   "afterid": "$o"
+  },
+  "as": "l3"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$l3",
+   "tab": "content",
+   "fields": {
+    "title": "Наш вариант · 814 AB607 · Горобец",
+    "descr": ""
+   }
+  }
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "tplid": 814,
+   "afterid": "$l3"
+  },
+  "as": "g"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "content",
+   "fields": {
+    "title": "Владимир Горобец",
+    "descr": "Оценщик, эксперт-товаровед. Больше 1600 расчётов: ущерб после ДТП и&nbsp;заливов, рыночная стоимость для нотариуса и&nbsp;суда.<br /><br />Состоит в&nbsp;СРО оценщиков «Экспертный совет», №&nbsp;2871. Его ответственность застрахована на&nbsp;1&nbsp;млн&nbsp;₽, ответственность компании&nbsp;— на&nbsp;10&nbsp;млн&nbsp;₽.",
+    "buttontitle": "Рассчитать стоимость",
+    "buttonlink": "#chat",
+    "buttonlinktarget": ""
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "settings",
+   "fields": {
+    "margintop": "75px",
+    "marginbottom": "75px",
+    "margintop_res_480": "45px",
+    "marginbottom_res_480": "45px",
+    "title_tag": "h2",
+    "title_typo": "{\"styleid\": \"vLEXyJZ5x3df\"}",
+    "descr_typo": "{\"styleid\": \"RtEJhxvF\"}",
+    "button_styles": "{\"styleid\": \"GzesUkBVR\", \"size\": \"md\"}",
+    "blockbackground": "#ffffff",
+    "bgcolor": "#F4F5F7",
+    "borderradius": "20px",
+    "img_borderradius": "20px",
+    "animationoff": "on",
+    "columns": "6",
+    "columns2": "5",
+    "height": "620px",
+    "color": "#FCA311",
+    "opacity": "100"
+   }
+  }
+ },
+ {
+  "tool": "set_img",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "image_url": "https://raw.githubusercontent.com/ag107/kvt-website/main/media/team-gorobets-3x4-1200.jpg",
+   "alt": "Владимир Горобец"
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$k",
+   "tab": "content"
+  },
+  "expect": "Канушин"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "content"
+  },
+  "expect": "Озеров"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$g",
+   "tab": "content"
+  },
+  "expect": "Горобец"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437,
+   "recordid": "$o",
+   "tab": "settings"
+  },
+  "save": "vit_team_814_settings.json"
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "pageid": 502342709,
+   "projectid": 3181437
+  }
+ }
+]

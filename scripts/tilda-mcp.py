@@ -542,39 +542,6 @@ def main():
                         rows.append(row)
                     res = {"content": [{"type": "text", "text": f"блоков {len(recs)}, видимых {nvis}"}]}
                     print("   ", save(f"page_settings_{a['pageid']}.json", rows), f"— блоков {len(recs)}, видимых {nvis}")
-                elif op["tool"] == "alias_inventory":  # где стоят Alias на оригиналы: все страницы проекта -> CSV (url;pageid;title;rec;original;name;off)
-                    a = sub(op["args"])
-                    pj = a["projectid"]
-                    names = {str(k): v for k, v in a["originals"].items()}
-                    pages = json.loads(c.call("get_pages", {"projectid": pj})["content"][0]["text"])
-                    rows = []
-                    for p_ in pages:
-                        if p_.get("trash") or not p_.get("published"):
-                            continue
-                        try:
-                            recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": int(p_["id"]), "projectid": pj}).get("content", [])))
-                        except Exception as e:
-                            print(f"    {p_['id']}: {str(e)[:80]}"); continue
-                        if isinstance(recs, dict):
-                            recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
-                        hits = [r for r in recs if str(r.get("aliasrecord") or "") in names]
-                        if not hits:
-                            continue
-                        full = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": int(p_["id"]), "projectid": pj, "include_html": True}).get("content", [])))
-                        if isinstance(full, dict):
-                            full = full.get("records") or full.get("items") or list(full.values())[0]
-                        offs = {str(r["recordid"]): (str(r.get("off", "")) == "y" or 'off="y"' in (r.get("html", "") or "")[:400]) for r in full}
-                        for r in hits:
-                            o = str(r["aliasrecord"])
-                            rows.append(["/" + p_.get("alias", p_.get("url", "")), p_["id"], p_.get("title", ""), str(r["recordid"]), o, names[o], "скрыт" if offs.get(str(r["recordid"])) else "виден"])
-                    import csv as _csv, io as _io
-                    buf = _io.StringIO(); w = _csv.writer(buf, delimiter=";")
-                    w.writerow(["url", "pageid", "title", "rec", "original", "name", "off"]); w.writerows(rows)
-                    os.makedirs(OUT, exist_ok=True)
-                    with open(os.path.join(OUT, a["save"]), "w", encoding="utf-8") as f_:
-                        f_.write(buf.getvalue())
-                    print(f"    site_v2/sonnet/data/tilda/{a['save']} — страниц с Alias {len({r[1] for r in rows})}, Alias {len(rows)}")
-                    res = {"content": [{"type": "text", "text": str(len(rows))}]}
                 elif op["tool"] == "find_alias":  # найти на странице Alias на оригинал -> $as
                     a = sub(op["args"])
                     cur = c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]})

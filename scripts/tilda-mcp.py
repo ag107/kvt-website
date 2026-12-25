@@ -598,6 +598,24 @@ def main():
                         raise RuntimeError(f"Alias с «{a['match']}» на странице {a['pageid']}: найдено {len(hit)}")
                     print(f"    Alias {hit[0]['recordid']}: {hit[0]['aliasrecord']} -> {a['to']}")
                     res = c.call("update_record", dict(pg, recordid=int(hit[0]["recordid"]), tab="content", fields={"aliasrecord": str(a["to"])}))
+                elif op["tool"] == "repoint_id":  # Alias на оригинал from перевести на оригинал to (ровно один такой Alias на странице) -> $as = recordid Alias
+                    a = sub(op["args"])
+                    pg = {"pageid": a["pageid"], "projectid": a["projectid"]}
+                    recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", pg).get("content", [])))
+                    if isinstance(recs, dict):
+                        recs = recs.get("records") or recs.get("items") or list(recs.values())[0]
+                    hit = [r for r in recs if str(r.get("aliasrecord") or "") == str(a["from"])]
+                    if len(hit) != 1:
+                        raise RuntimeError(f"Alias на {a['from']} на странице {a['pageid']}: найдено {len(hit)}; ничего не записал")
+                    if any(str(r.get("aliasrecord") or "") == str(a["to"]) for r in recs):
+                        raise RuntimeError(f"на странице {a['pageid']} уже есть Alias на {a['to']}; ничего не записал")
+                    rid = int(hit[0]["recordid"])
+                    c.call("update_record", dict(pg, recordid=rid, tab="content", fields={"aliasrecord": str(a["to"])}))
+                    back = json.loads(c.call("edit_record", dict(pg, recordid=rid, tab="content"))["content"][0]["text"])["record"]
+                    if str(back.get("aliasrecord")) != str(a["to"]):
+                        raise RuntimeError(f"Alias {rid}: после записи aliasrecord={back.get('aliasrecord')}")
+                    print(f"    Alias {rid}: {a['from']} -> {a['to']}")
+                    res = {"content": [{"type": "text", "text": json.dumps({"recordid": rid})}]}
                 elif op["tool"] == "find_original":  # оригинал со страницы source_pageid, чей Alias стоит на pageid и чей content содержит match -> $as
                     a = sub(op["args"])
                     recs = json.loads(" ".join(x.get("text", "") for x in c.call("get_page_records", {"pageid": a["pageid"], "projectid": a["projectid"]}).get("content", [])))

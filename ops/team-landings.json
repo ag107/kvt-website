@@ -1,0 +1,1508 @@
+[
+ {
+  "tool": "copy_block",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "src_pageid": 502342709,
+   "src_recordid": 7241556501,
+   "beforeid": 6351401701,
+   "must": [
+    "Виктор Канушин",
+    "трудно оспорить",
+    "Получить консультацию"
+   ]
+  },
+  "as": "kd"
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kd"
+  },
+  "as": "km"
+ },
+ {
+  "tool": "copy_fields",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$km",
+   "src_pageid": 502342709,
+   "src_recordid": 7268180301,
+   "tab": "content",
+   "fields": [
+    "img",
+    "img_alt"
+   ]
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$km",
+   "tab": "settings",
+   "fields": {
+    "screenmin": "",
+    "screenmax": "980px"
+   }
+  }
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$kd",
+   "tab": "settings",
+   "fields": {
+    "screenmin": "980px",
+    "screenmax": ""
+   }
+  }
+ },
+ {
+  "tool": "copy_block",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "src_pageid": 502342709,
+   "src_recordid": 7267969101,
+   "beforeid": 6351401701,
+   "must": [
+    "Игорь Озеров",
+    "Получить консультацию"
+   ]
+  },
+  "as": "oz"
+ },
+ {
+  "tool": "duplicate_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$oz"
+  },
+  "as": "go"
+ },
+ {
+  "tool": "copy_fields",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$go",
+   "src_pageid": 502342709,
+   "src_recordid": 7267969701,
+   "tab": "content",
+   "fields": [
+    "title",
+    "descr",
+    "img",
+    "img_alt",
+    "buttontitle",
+    "buttonlink"
+   ]
+  }
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$go",
+   "tab": "content"
+  },
+  "expect": "Горобец"
+ },
+ {
+  "tool": "edit_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 415637809,
+   "recordid": "$km",
+   "tab": "settings"
+  },
+  "save": "team_orig_km_settings.json"
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446728,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446728,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446728,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446728
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938609,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938609,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938609,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938609
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446750,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446750,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446750,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446750
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938509,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938509,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938509,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938509
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446756,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446756,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446756,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446756
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38465811,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38465811,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38465811,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38465811
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446758,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446758,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446758,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446758
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446732,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446732,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446732,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38446732
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146035,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146035,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146035,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146035
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939309,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939309,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939309,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939309
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938909,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938909,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938909,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938909
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939109,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939109,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939109,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939109
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980309,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980309,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980309,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980309
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979709,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979709,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979709,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441979709
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980009,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980009,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980009,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980009
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980209,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980209,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980209,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980209
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980109,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980109,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980109,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441980109
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 429078809
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 67221911
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15092144,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15092144,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15092144,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 15092144
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938809,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938809,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938809,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441938809
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939409,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939409,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939409,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939409
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939009,
+   "from": 6351401701,
+   "to": "$kd"
+  },
+  "as": "a"
+ },
+ {
+  "tool": "add_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939009,
+   "tplid": 121,
+   "afterid": "$a"
+  },
+  "as": "m"
+ },
+ {
+  "tool": "update_record",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939009,
+   "recordid": "$m",
+   "tab": "content",
+   "fields": {
+    "aliasrecord": "$km"
+   }
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939009
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146036,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146036
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38145200,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38145200
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146041,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146041
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 71714203,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 71714203
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146045,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146045
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146051,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38146051
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441994409,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441994409
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940109,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940109
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 440771209,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 440771209
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939809,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939809
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940009,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940009
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939709,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939709
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940309,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940309
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939909,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939909
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940409,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940409
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441363809,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441363809
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939609,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441939609
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940509,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940509
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940609,
+   "from": 6503227401,
+   "to": "$go"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 441940609
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117774
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121450
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117786
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117760,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117760
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117762,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117762
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121279,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121279
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117785,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117785
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121278,
+   "from": 605564677,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38121278
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117754,
+   "from": 1665883331,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 38117754
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 20799704,
+   "from": 1665883331,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 20799704
+  }
+ },
+ {
+  "tool": "repoint_id",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 21331957,
+   "from": 1665883331,
+   "to": "$oz"
+  }
+ },
+ {
+  "tool": "publish_page",
+  "args": {
+   "projectid": 3181437,
+   "pageid": 21331957
+  }
+ }
+]
